@@ -1,7 +1,11 @@
 {
  "updated": "2026-12-30",
  "count": 35,
- "note": "Links added by scripts/find_similar.py from Hacker News and GitHub, using the bookmark interests.",
+ "last_run": {
+  "date": "2026-12-30",
+  "added": 35
+ },
+ "note": "Links added by scripts/find_similar.py from Hacker News, GitHub and Dev.to, using the bookmark interests.",
  "findings": [
   {
    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",

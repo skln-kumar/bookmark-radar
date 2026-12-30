@@ -64,7 +64,7 @@ def main():
                 "found": radar.get("found", ""),
                 "desc": e["d"],
             }
-            for k in ("points", "comments", "stars"):
+            for k in ("points", "comments", "stars", "reactions"):
                 if k in radar:
                     f[k] = radar[k]
             findings.append(f)
@@ -90,10 +90,13 @@ def main():
         key=lambda x: (x.get("found") or "", x.get("points") or x.get("stars") or 0),
         reverse=True,
     )
+    newest = max([x.get("found") or "" for x in findings] or [today])
+    added_last = sum(1 for x in findings if (x.get("found") or "") == newest)
     fpayload = {
-        "updated": max([x.get("found") or "" for x in findings] + [today]),
+        "updated": newest,
         "count": len(findings),
-        "note": "Links added by scripts/find_similar.py from Hacker News and GitHub, using the bookmark interests.",
+        "last_run": {"date": newest, "added": added_last},
+        "note": "Links added by scripts/find_similar.py from Hacker News, GitHub and Dev.to, using the bookmark interests.",
         "findings": findings,
     }
     with open(OUT_FINDINGS, "w", encoding="utf-8") as f:

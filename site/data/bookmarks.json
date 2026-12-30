@@ -524,7 +524,9 @@
    "cat": "Dev & GitHub",
    "tags": [
     "open-source",
-    "directory"
+    "directory",
+    "developer-tools",
+    "learning"
    ]
   },
   {
@@ -536,7 +538,8 @@
    "cat": "Dev & GitHub",
    "tags": [
     "github",
-    "trending"
+    "trending",
+    "developer-tools"
    ]
   },
   {
@@ -872,7 +875,8 @@
    "tags": [
     "github",
     "directory",
-    "ai"
+    "ai",
+    "developer-tools"
    ]
   },
   {
@@ -911,7 +915,8 @@
    "tags": [
     "github",
     "awesome",
-    "learning"
+    "learning",
+    "developer-tools"
    ]
   },
   {
@@ -1848,7 +1853,8 @@
    "tags": [
     "open-source",
     "community",
-    "github"
+    "github",
+    "developer-tools"
    ]
   },
   {
@@ -1915,7 +1921,8 @@
    "tags": [
     "github",
     "open-source",
-    "beginners"
+    "beginners",
+    "learning"
    ]
   },
   {
@@ -2108,7 +2115,9 @@
    "tags": [
     "open-source",
     "directory",
-    "alternatives"
+    "alternatives",
+    "developer-tools",
+    "self-hosted"
    ]
   },
   {
@@ -2183,7 +2192,8 @@
    "tags": [
     "github",
     "dev",
-    "cloud"
+    "cloud",
+    "developer-tools"
    ]
   },
   {
@@ -2284,7 +2294,8 @@
    "tags": [
     "github",
     "automation",
-    "instagram"
+    "instagram",
+    "developer-tools"
    ]
   },
   {

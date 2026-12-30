@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var state = { query: "", cat: "All", sort: "topic", topic: "All", radarAll: false };
+  var state = { query: "", cat: "All", sort: "topic", topic: "All", radarAll: false, radarOnly: false };
   var data = null;
   var findingsData = null;
   var RADAR_PREVIEW = 9;
@@ -67,6 +67,7 @@
     var words = q ? q.split(/\s+/) : [];
     var list = data.bookmarks.filter(function (b) {
       if (state.cat !== "All" && b.cat !== state.cat) return false;
+      if (state.radarOnly && !b.radar) return false;
       if (!words.length) return true;
       var hay = [b.title, b.desc, b.domain, b.cat, (b.tags || []).join(" ")].join(" ").toLowerCase();
       return words.every(function (w) { return hay.indexOf(w) !== -1; });
@@ -100,19 +101,28 @@
 
   function renderCatChips() {
     var all = data.categories.reduce(function (n, c) { return n + c.count; }, 0);
-    var html = chipHTML("cat", "All", "All", all, state.cat === "All");
+    var radarCount = data.bookmarks.filter(function (b) { return b.radar; }).length;
+    var html = chipHTML("cat", "All", "All", all, state.cat === "All" && !state.radarOnly);
+    html += '<button class="chip chip-radar" type="button" data-radar-only="1" aria-pressed="' + state.radarOnly + '">Radar only <b>' + radarCount + "</b></button>";
     html += data.categories.map(function (c) {
-      return chipHTML("cat", c.name, c.name, c.count, state.cat === c.name);
+      return chipHTML("cat", c.name, c.name, c.count, state.cat === c.name && !state.radarOnly);
     }).join("");
     $("cat-chips").innerHTML = html;
   }
 
   function findCardHTML(f) {
-    var isHN = f.source === "Hacker News";
-    var badge = isHN ? '<span class="badge hn">Hacker News</span>' : '<span class="badge gh">GitHub</span>';
-    var meta = isHN
-      ? "<span>▲ " + (f.points || 0) + " points</span><span>💬 " + (f.comments || 0) + " comments</span>"
-      : "<span>★ " + Number(f.stars || 0).toLocaleString() + " stars</span>";
+    var badge;
+    var meta;
+    if (f.source === "Hacker News") {
+      badge = '<span class="badge hn">Hacker News</span>';
+      meta = "<span>▲ " + (f.points || 0) + " points</span><span>💬 " + (f.comments || 0) + " comments</span>";
+    } else if (f.source === "Dev.to") {
+      badge = '<span class="badge dev">Dev.to</span>';
+      meta = "<span>♥ " + (f.reactions || 0) + " reactions</span>";
+    } else {
+      badge = '<span class="badge gh">GitHub</span>';
+      meta = "<span>★ " + Number(f.stars || 0).toLocaleString() + " stars</span>";
+    }
     var desc = (f.desc || "Found on " + f.source + ".").replace(/\.$/, "") + ".";
     return (
       '<a class="card find" href="' + esc(f.url) + '" target="_blank" rel="noopener" title="' + esc(f.title) + '">' +
@@ -169,9 +179,17 @@
       renderBookmarks();
     });
     $("cat-chips").addEventListener("click", function (e) {
+      var radarBtn = e.target.closest("[data-radar-only]");
+      if (radarBtn) {
+        state.radarOnly = !state.radarOnly;
+        renderCatChips();
+        renderBookmarks();
+        return;
+      }
       var btn = e.target.closest("[data-cat]");
       if (!btn) return;
       state.cat = btn.getAttribute("data-cat");
+      state.radarOnly = false;
       renderCatChips();
       renderBookmarks();
     });
@@ -214,6 +232,16 @@
       $("stat-finds").textContent = (findingsData.findings || []).length;
       var newest = [findingsData.updated || "", data.generated || ""].sort().pop();
       $("stat-updated").textContent = newest ? fmtDate(newest) : "—";
+      var run = findingsData.last_run || {};
+      var status = $("radar-status");
+      if (status) {
+        if (run.date) {
+          var n = run.added || 0;
+          status.textContent = "Last radar run: " + fmtDate(run.date) + " · " + n + (n === 1 ? " new find" : " new finds") + " added";
+        } else {
+          status.textContent = "No radar run yet.";
+        }
+      }
       renderCatChips();
       renderBookmarks();
       renderFindings();

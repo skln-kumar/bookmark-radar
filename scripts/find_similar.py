@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 """Radar job: read my interests from the bookmarks, find fresh links that match
-them on Hacker News and GitHub, and add the good ones to the bookmark store
-(data/curated.json). Links that are already saved (or close to one) are never
-added again.
+them on Hacker News, GitHub and Dev.to, and add the strong ones to the bookmark
+store (data/curated.json).
+
+Rules:
+- Links already saved, skipped, or close to one are never added again.
+- Strong links (good score, good age) go straight into the store.
+- Weak links that still match go into data/review.json for a later look.
+- data/skipped.json holds links I removed. The radar never adds them again.
 
 Run with --dry-run to print what would be added without saving it.
 """
@@ -20,11 +25,24 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CURATED = os.path.join(ROOT, "data", "curated.json")
+SKIPPED = os.path.join(ROOT, "data", "skipped.json")
+REVIEW = os.path.join(ROOT, "data", "review.json")
 TODAY = datetime.now(timezone.utc)
 DATE = TODAY.strftime("%Y-%m-%d")
 MAX_NEW_PER_RUN = 12
 MAX_PER_CAT = 2
 MAX_PER_CAT_SOURCE = 1
+MAX_REVIEW = 10
+REVIEW_DAYS = 45
+
+# Quality bar. Links above the strong bar go in at once. Links between the
+# low bar and the strong bar wait in the review list.
+HN_LOW, HN_STRONG = 40, 80
+GH_LOW, GH_STRONG = 200, 800
+DEV_LOW, DEV_STRONG = 10, 40
+HN_AGE_DAYS = 21
+GH_PUSH_DAYS = 45
+DEV_AGE_DAYS = 30
 
 # Tags that say nothing about an interest. They are skipped when the radar
 # builds search queries from the bookmarks.
@@ -42,7 +60,7 @@ STOP = {
     "from", "by", "at", "as", "new", "best", "app", "apps",
 }
 UA = {
-    "User-Agent": "bookmark-radar/1.1 (+https://github.com/skln-kumar/bookmark-radar)",
+    "User-Agent": "bookmark-radar/1.2 (+https://github.com/skln-kumar/bookmark-radar)",
     "Accept": "application/json",
 }
 
@@ -114,7 +132,7 @@ def build_interests(curated):
             if all(tuple(sorted(old.split())) != key for old in queries):
                 queries.append(q)
         if len(queries) >= 2:
-            interests.append({"name": cat, "queries": queries})
+            interests.append({"name": cat, "head": head, "queries": queries})
     return interests
 
 
@@ -139,7 +157,7 @@ def hn_search(query, since):
     url = (
         "https://hn.algolia.com/api/v1/search?"
         f"query={q}&tags=story&hitsPerPage=12"
-        f"&numericFilters=points%3E%3D40,created_at_i%3E{since}"
+        f"&numericFilters=points%3E%3D{HN_LOW},created_at_i%3E{since}"
     )
     data = get_json(url) or {}
     out = []
@@ -160,7 +178,7 @@ def hn_search(query, since):
 
 def gh_search(query, since_date):
     token = os.environ.get("GITHUB_TOKEN")
-    q = urllib.parse.quote(f"{query} stars:>200 pushed:>{since_date}")
+    q = urllib.parse.quote(f"{query} stars:>{GH_LOW} pushed:>{since_date}")
     url = f"https://api.github.com/search/repositories?q={q}&sort=stars&order=desc&per_page=8"
     hdr = {"Accept": "application/vnd.github+json"}
     if token:
@@ -179,6 +197,39 @@ def gh_search(query, since_date):
             "stars": int(r.get("stargazers_count") or 0),
             "desc": desc,
             "text": f"{r['full_name']} {desc} {topics}",
+        })
+    return out
+
+
+def devto_search(tag, since_date):
+    """Dev.to articles for one tag. Only recent posts with enough reactions."""
+    tag = re.sub(r"[^a-z0-9]", "", (tag or "").lower())
+    if len(tag) < 3:
+        return []
+    url = f"https://dev.to/api/articles?tag={urllib.parse.quote(tag)}&top={DEV_AGE_DAYS}&per_page=15"
+    data = get_json(url) or []
+    out = []
+    for a in data if isinstance(data, list) else []:
+        u = a.get("url")
+        title = (a.get("title") or "").strip()
+        if not u or not title:
+            continue
+        if (a.get("published_at") or "")[:10] < since_date:
+            continue
+        reactions = int(a.get("public_reactions_count") or 0)
+        if reactions < DEV_LOW:
+            continue
+        desc = (a.get("description") or "").strip()
+        tags = a.get("tag_list") or a.get("tags") or ""
+        if isinstance(tags, list):
+            tags = " ".join(tags)
+        out.append({
+            "title": title,
+            "url": u,
+            "source": "Dev.to",
+            "reactions": reactions,
+            "desc": desc,
+            "text": f"{title} {desc} {tags}",
         })
     return out
 
@@ -237,10 +288,34 @@ def make_desc(c):
     if c["source"] == "GitHub":
         desc = tidy_desc(c.get("desc"))
         return desc if len(desc) >= 20 else f"Open-source project on GitHub with a focus on {q}."
+    if c["source"] == "Dev.to":
+        desc = tidy_desc(c.get("desc"))
+        if len(desc) >= 20:
+            return desc
+        return f"Popular Dev.to article about {q}, with {c['reactions']} reactions."
     desc = tidy_desc(meta_description(c["url"]))
     if len(desc) >= 25:
         return desc
     return f"Popular link on Hacker News about {q}, with {c['points']} points."
+
+
+def quality(c):
+    """'strong' or 'weak' against the quality bar."""
+    if c["source"] == "Hacker News":
+        return "strong" if c["points"] >= HN_STRONG else "weak"
+    if c["source"] == "GitHub":
+        return "strong" if c["stars"] >= GH_STRONG else "weak"
+    return "strong" if c["reactions"] >= DEV_STRONG else "weak"
+
+
+def load_list(path):
+    try:
+        data = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return []
+    if isinstance(data, dict):
+        data = data.get("items", [])
+    return data if isinstance(data, list) else []
 
 
 def main():
@@ -254,11 +329,17 @@ def main():
         print("Radar: no interests found in the bookmarks")
         return
 
-    known_urls = {norm_url(e["u"]) for e in curated}
-    known_titles = [e["t"] for e in curated]
+    skipped = load_list(SKIPPED)
+    old_review = load_list(REVIEW)
 
-    since_ts = int((TODAY - timedelta(days=21)).timestamp())
-    since_date = (TODAY - timedelta(days=45)).strftime("%Y-%m-%d")
+    known_urls = {norm_url(e["u"]) for e in curated}
+    known_urls |= {norm_url(s.get("u") or s.get("url")) for s in skipped}
+    known_titles = [e["t"] for e in curated] + [s.get("t") or s.get("title") or "" for s in skipped]
+    review_urls = {norm_url(r.get("url")) for r in old_review}
+
+    since_ts = int((TODAY - timedelta(days=HN_AGE_DAYS)).timestamp())
+    gh_since = (TODAY - timedelta(days=GH_PUSH_DAYS)).strftime("%Y-%m-%d")
+    dev_since = (TODAY - timedelta(days=DEV_AGE_DAYS)).strftime("%Y-%m-%d")
 
     candidates = []
     seen_q = set()
@@ -278,19 +359,27 @@ def main():
             if key in seen_q:
                 continue
             seen_q.add(key)
-            for g in gh_search(q, since_date):
+            for g in gh_search(q, gh_since):
                 g["topic"] = topic["name"]
                 g["via"] = q
                 g["score"] = min(g["stars"], 30000) / 8000.0 + 1.0
                 candidates.append(g)
             time.sleep(1.2)  # stay under the GitHub search rate limit
+        for tag in dict.fromkeys([topic.get("head", ""), topic["queries"][0].split()[-1]]):
+            key = "dev:" + tag
+            if key in seen_q:
+                continue
+            seen_q.add(key)
+            for d in devto_search(tag, dev_since):
+                d["topic"] = topic["name"]
+                d["via"] = tag
+                d["score"] = min(d["reactions"], 400) / 100.0
+                candidates.append(d)
+            time.sleep(0.5)
 
     candidates.sort(key=lambda c: -c["score"])
-    new, seen_urls, per_topic = [], set(), {}
+    new, seen_urls, per_topic, review_new = [], set(), {}, []
     for c in candidates:
-        key = (c["topic"], c["source"])
-        if per_topic.get(c["topic"], 0) >= MAX_PER_CAT or per_topic.get(key, 0) >= MAX_PER_CAT_SOURCE:
-            continue
         nu = norm_url(c["url"])
         if not nu or nu in known_urls or nu in seen_urls:
             continue
@@ -304,45 +393,86 @@ def main():
         if not matches(c["via"], c["text"]):
             continue
         if any(similar_titles(c["title"], t) for t in known_titles) or \
-                any(similar_titles(c["title"], n["title"]) for n in new):
+                any(similar_titles(c["title"], n["title"]) for n in new) or \
+                any(similar_titles(c["title"], r["title"]) for r in review_new):
+            continue
+        c["tags"] = sorted(set(re.findall(r"[a-z0-9]+", c["via"].lower())))
+        c["desc"] = make_desc(c)
+        if quality(c) == "weak":
+            if len(review_new) < MAX_REVIEW and nu not in review_urls:
+                seen_urls.add(nu)
+                review_new.append({
+                    "title": c["title"],
+                    "url": c["url"],
+                    "topic": c["topic"],
+                    "source": c["source"],
+                    "via": c["via"],
+                    "desc": c["desc"],
+                    "tags": c["tags"],
+                    "found": DATE,
+                    **{k: c[k] for k in ("points", "comments", "stars", "reactions") if k in c},
+                })
+            continue
+        key = (c["topic"], c["source"])
+        if per_topic.get(c["topic"], 0) >= MAX_PER_CAT or per_topic.get(key, 0) >= MAX_PER_CAT_SOURCE:
+            if len(review_new) < MAX_REVIEW and nu not in review_urls:
+                seen_urls.add(nu)
+                review_new.append({
+                    "title": c["title"],
+                    "url": c["url"],
+                    "topic": c["topic"],
+                    "source": c["source"],
+                    "via": c["via"],
+                    "desc": c["desc"],
+                    "tags": c["tags"],
+                    "found": DATE,
+                    **{k: c[k] for k in ("points", "comments", "stars", "reactions") if k in c},
+                })
             continue
         seen_urls.add(nu)
         per_topic[c["topic"]] = per_topic.get(c["topic"], 0) + 1
         per_topic[key] = per_topic.get(key, 0) + 1
-        c["tags"] = sorted(set(re.findall(r"[a-z0-9]+", c["via"].lower())))
-        c["desc"] = make_desc(c)
         c["radar"] = {"src": c["source"], "found": DATE}
-        for k in ("points", "comments", "stars"):
+        for k in ("points", "comments", "stars", "reactions"):
             if k in c:
                 c["radar"][k] = c[k]
         new.append(c)
         if len(new) >= MAX_NEW_PER_RUN:
             break
 
-    if not new:
-        print(f"Radar: {len(candidates)} candidates, 0 new links")
-        return
-
     if args.dry_run:
         for c in new:
             print(f"DRY [{c['topic']}] {c['via']} | {c['title']} | {c['url']}\n    {c['desc']}")
-        print(f"Radar: {len(candidates)} candidates, {len(new)} would be added")
+        for r in review_new:
+            print(f"REVIEW [{r['topic']}] {r['source']} | {r['title']} | {r['url']}")
+        print(f"Radar: {len(candidates)} candidates, {len(new)} would be added, {len(review_new)} to review")
         return
 
-    for c in new:
-        curated.append({
-            "u": c["url"],
-            "t": c["title"],
-            "c": c["topic"],
-            "d": c["desc"],
-            "g": c["tags"],
-            "s": ["Radar"],
-            "radar": c["radar"],
-        })
-    with open(CURATED, "w", encoding="utf-8") as f:
-        json.dump(curated, f, ensure_ascii=False, indent=1)
+    if new:
+        for c in new:
+            curated.append({
+                "u": c["url"],
+                "t": c["title"],
+                "c": c["topic"],
+                "d": c["desc"],
+                "g": c["tags"],
+                "s": ["Radar"],
+                "radar": c["radar"],
+            })
+        with open(CURATED, "w", encoding="utf-8") as f:
+            json.dump(curated, f, ensure_ascii=False, indent=1)
+            f.write("\n")
+
+    keep = [r for r in old_review if (r.get("found") or "") >= (TODAY - timedelta(days=REVIEW_DAYS)).strftime("%Y-%m-%d")]
+    keep += review_new
+    with open(REVIEW, "w", encoding="utf-8") as f:
+        json.dump({"updated": DATE, "items": keep}, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print(f"Radar: {len(candidates)} candidates, {len(new)} new links added, {len(curated)} bookmarks now")
+
+    print(
+        f"Radar: {len(candidates)} candidates, {len(new)} new links added, "
+        f"{len(review_new)} to review ({len(keep)} waiting), {len(curated)} bookmarks now"
+    )
 
 
 if __name__ == "__main__":

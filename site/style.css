@@ -228,13 +228,14 @@ section { padding: 28px 24px; }
 }
 .chip b { font-weight: 500; color: var(--faint); font-variant-numeric: tabular-nums; }
 .chip:hover { border-color: var(--line-strong); color: var(--text); }
-.chip[aria-selected="true"] {
+.chip[aria-pressed="true"] {
   background: var(--lime);
   border-color: var(--lime);
   color: #0b0c0f;
   font-weight: 600;
 }
-.chip[aria-selected="true"] b { color: rgba(11, 12, 15, 0.6); }
+.chip[aria-pressed="true"] b { color: rgba(11, 12, 15, 0.6); }
+.chip-radar[aria-pressed="true"] { background: var(--coral); border-color: var(--coral); }
 
 /* Controls */
 .controls {
@@ -404,6 +405,13 @@ select:focus { outline: 2px solid rgba(216, 255, 87, 0.5); outline-offset: 1px; 
 .card.find:hover { background: #14161b; }
 .card.find .badge.hn { color: #ff9a62; border-color: rgba(255, 154, 98, 0.32); }
 .card.find .badge.gh { color: var(--violet); border-color: rgba(183, 162, 255, 0.32); }
+.card.find .badge.dev { color: #7fd6c2; border-color: rgba(127, 214, 194, 0.32); }
+.radar-status {
+  margin: 12px 0 0;
+  font-size: 0.8rem;
+  color: var(--lime);
+  font-variant-numeric: tabular-nums;
+}
 .card.find .topic {
   color: var(--lime);
   font-size: 0.7rem;

@@ -395,7 +395,9 @@
   "d": "A friendly community sharing interesting, entry-level open-source projects.",
   "g": [
    "open-source",
-   "directory"
+   "directory",
+   "developer-tools",
+   "learning"
   ]
  },
  {
@@ -405,7 +407,8 @@
   "d": "Live ranking of GitHub repositories by daily momentum.",
   "g": [
    "github",
-   "trending"
+   "trending",
+   "developer-tools"
   ]
  },
  {
@@ -689,7 +692,8 @@
   "g": [
    "github",
    "directory",
-   "ai"
+   "ai",
+   "developer-tools"
   ]
  },
  {
@@ -722,7 +726,8 @@
   "g": [
    "github",
    "awesome",
-   "learning"
+   "learning",
+   "developer-tools"
   ]
  },
  {
@@ -1555,7 +1560,8 @@
   "g": [
    "open-source",
    "community",
-   "github"
+   "github",
+   "developer-tools"
   ],
   "s": [
    "Brave"
@@ -1627,7 +1633,8 @@
   "g": [
    "github",
    "open-source",
-   "beginners"
+   "beginners",
+   "learning"
   ],
   "s": [
    "Brave"
@@ -1835,7 +1842,9 @@
   "g": [
    "open-source",
    "directory",
-   "alternatives"
+   "alternatives",
+   "developer-tools",
+   "self-hosted"
   ],
   "s": [
    "Brave"
@@ -1916,7 +1925,8 @@
   "g": [
    "github",
    "dev",
-   "cloud"
+   "cloud",
+   "developer-tools"
   ],
   "s": [
    "Brave"
@@ -2025,7 +2035,8 @@
   "g": [
    "github",
    "automation",
-   "instagram"
+   "instagram",
+   "developer-tools"
   ],
   "s": [
    "Brave"
