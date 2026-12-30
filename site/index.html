@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Link Radar — bookmarks &amp; fresh finds</title>
+<meta name="description" content="A personal library of good links from my browsers, sorted by topic and explained in one line, plus fresh finds picked up by a daily radar job.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0f'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23d8ff57' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23d8ff57'/%3E%3Cline x1='32' y1='32' x2='52' y2='14' stroke='%23d8ff57' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#top">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span>Link&nbsp;Radar</span>
+  </a>
+  <nav class="topnav" aria-label="Sections">
+    <a href="#radar">Radar finds</a>
+    <a href="#library">Library</a>
+    <a href="https://github.com/skln-kumar/bookmark-radar" target="_blank" rel="noopener">Source ↗</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">Bookmarks · analysed · still growing</p>
+    <h1>A shelf of <em>good links.</em></h1>
+    <p class="lede">Everything I saved in my browsers, cleaned up and sorted by topic, with a one-line note on why each page is worth a click. Below it, a small radar keeps looking for new pages that match these interests.</p>
+    <dl class="stats">
+      <div><dt>Links</dt><dd id="stat-links">—</dd></div>
+      <div><dt>Topics</dt><dd id="stat-cats">—</dd></div>
+      <div><dt>Radar finds</dt><dd id="stat-finds">—</dd></div>
+      <div><dt>Updated</dt><dd id="stat-updated">—</dd></div>
+    </dl>
+  </section>
+
+  <section id="radar" class="radar-section">
+    <div class="section-head">
+      <div>
+        <p class="kicker"><span class="pulse" aria-hidden="true"></span> Radar finds</p>
+        <h2>Found for me, <em>every day.</em></h2>
+        <p class="sub">A scheduled job reads my bookmark topics, searches Hacker News and GitHub for fresh pages with similar content, and drops the best ones here. It runs daily and never repeats a link.</p>
+      </div>
+    </div>
+    <div class="chips radar-chips" id="radar-chips" role="tablist" aria-label="Filter radar finds by topic"></div>
+    <div class="grid radar-grid" id="radar-grid"></div>
+    <p class="empty" id="radar-empty" hidden>No radar finds for this topic yet.</p>
+  </section>
+
+  <section id="library" class="library">
+    <div class="section-head">
+      <div>
+        <p class="kicker">The library</p>
+        <h2>All bookmarks, <em>sorted.</em></h2>
+      </div>
+    </div>
+
+    <div class="controls" id="controls">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        <input id="search" type="search" placeholder="Search titles, notes, tags or sites…" autocomplete="off" aria-label="Search bookmarks">
+        <kbd>/</kbd>
+      </div>
+      <select id="sort" aria-label="Sort bookmarks">
+        <option value="topic">Sort: by topic</option>
+        <option value="az">Sort: title A–Z</option>
+        <option value="za">Sort: title Z–A</option>
+      </select>
+    </div>
+
+    <div class="chips" id="cat-chips" role="tablist" aria-label="Filter by category"></div>
+
+    <p class="result-line"><span id="result-count"></span></p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Nothing matches that. Try a different word or clear the filters.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>Built from the bookmarks in Vivaldi and Brave. Curated by hand, kept fresh by <a href="https://github.com/skln-kumar/bookmark-radar" target="_blank" rel="noopener">bookmark-radar</a>.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

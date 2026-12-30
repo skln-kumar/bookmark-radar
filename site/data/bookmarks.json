@@ -1,0 +1,2125 @@
+{
+ "generated": "2026-12-30",
+ "count": 131,
+ "categories": [
+  {
+   "name": "AI Chat & Characters",
+   "count": 20
+  },
+  {
+   "name": "Free Tools",
+   "count": 18
+  },
+  {
+   "name": "Shopping & Travel",
+   "count": 15
+  },
+  {
+   "name": "AI Coding & Agents",
+   "count": 13
+  },
+  {
+   "name": "AI Image & Video",
+   "count": 11
+  },
+  {
+   "name": "Games & Fun",
+   "count": 10
+  },
+  {
+   "name": "Local & Private AI",
+   "count": 9
+  },
+  {
+   "name": "Dev & GitHub",
+   "count": 7
+  },
+  {
+   "name": "Everyday & Browser",
+   "count": 7
+  },
+  {
+   "name": "Creative & Design",
+   "count": 6
+  },
+  {
+   "name": "Learning",
+   "count": 5
+  },
+  {
+   "name": "Privacy & Security",
+   "count": 5
+  },
+  {
+   "name": "Streaming & Media",
+   "count": 5
+  }
+ ],
+ "bookmarks": [
+  {
+   "id": "b000",
+   "title": "Vivaldi Browser",
+   "url": "https://vivaldi.com/",
+   "domain": "vivaldi.com",
+   "desc": "A fast, flexible and private web browser with tab stacks, notes, mail and ad blocking built in.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "browser",
+    "privacy"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b001",
+   "title": "Vivaldi Social",
+   "url": "https://social.vivaldi.net/",
+   "domain": "social.vivaldi.net",
+   "desc": "A Mastodon community hosted in Iceland by the makers of Vivaldi.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "social",
+    "mastodon"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b002",
+   "title": "Vivaldi Community",
+   "url": "https://vivaldi.net/",
+   "domain": "vivaldi.net",
+   "desc": "Tech forum and blogging platform for Vivaldi users.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "forum",
+    "community"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b003",
+   "title": "The Indian Express",
+   "url": "https://indianexpress.com/",
+   "domain": "indianexpress.com",
+   "desc": "Breaking news, top headlines and analysis from India and the world.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "news",
+    "india"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b004",
+   "title": "MakeMyTrip",
+   "url": "https://makemytrip.com/",
+   "domain": "makemytrip.com",
+   "desc": "Book flights, hotels and holiday packages, mainly for travel in India.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "travel",
+    "flights",
+    "hotels"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b005",
+   "title": "Flipkart",
+   "url": "https://flipkart.com/",
+   "domain": "flipkart.com",
+   "desc": "India's large online store for electronics, fashion and home goods.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "shopping",
+    "india"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b006",
+   "title": "AJIO",
+   "url": "https://ajio.com/",
+   "domain": "ajio.com",
+   "desc": "Online fashion store for branded clothes, shoes and accessories.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "shopping",
+    "fashion"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b007",
+   "title": "Nykaa",
+   "url": "https://nykaa.com/",
+   "domain": "nykaa.com",
+   "desc": "Beauty, skincare and wellness products with fast delivery in India.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "shopping",
+    "beauty"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b008",
+   "title": "Vivaldi Radio",
+   "url": "https://radio.vivaldi.net/",
+   "domain": "radio.vivaldi.net",
+   "desc": "Listen to radio stations from around the world in your browser.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "radio",
+    "music"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b009",
+   "title": "AliExpress",
+   "url": "https://aliexpress.com/",
+   "domain": "aliexpress.com",
+   "desc": "Low-cost goods shipped from China, with buyer protection.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "shopping"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b010",
+   "title": "Eneba",
+   "url": "https://eneba.com/",
+   "domain": "eneba.com",
+   "desc": "Marketplace for cheap game keys, gift cards and top-ups.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "shopping",
+    "games"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b011",
+   "title": "Skyscanner",
+   "url": "https://skyscanner.co.in/",
+   "domain": "skyscanner.co.in",
+   "desc": "Compare flight prices across many airlines and travel sites.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "travel",
+    "flights"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b012",
+   "title": "Agoda",
+   "url": "https://agoda.com/",
+   "domain": "agoda.com",
+   "desc": "Hotel and accommodation booking, strong across Asia.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "travel",
+    "hotels"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b013",
+   "title": "Trip.com",
+   "url": "https://trip.com/",
+   "domain": "trip.com",
+   "desc": "Flights, hotels, trains and car rentals in one place.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "travel",
+    "flights",
+    "hotels"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b014",
+   "title": "Tripadvisor",
+   "url": "https://tripadvisor.com/",
+   "domain": "tripadvisor.com",
+   "desc": "Hotel and restaurant reviews, plus things to do in any city.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "travel",
+    "reviews"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b015",
+   "title": "GetYourGuide",
+   "url": "https://getyourguide.com/",
+   "domain": "getyourguide.com",
+   "desc": "Book tours, tickets and experiences around the world.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "travel",
+    "tours"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b016",
+   "title": "Vivaldi Features",
+   "url": "https://vivaldi.com/features",
+   "domain": "vivaldi.com",
+   "desc": "A tour of Vivaldi's features, from tab stacks and workspaces to built-in mail.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "browser"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b017",
+   "title": "Vivaldi Webmail",
+   "url": "https://webmail.vivaldi.net/",
+   "domain": "webmail.vivaldi.net",
+   "desc": "Webmail login for your Vivaldi.net email account.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "email"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b018",
+   "title": "Vivaldia",
+   "url": "https://vivaldi.com/game",
+   "domain": "vivaldi.com",
+   "desc": "Vivaldi's built-in retro arcade runner, also available on Steam.",
+   "cat": "Games & Fun",
+   "tags": [
+    "games",
+    "arcade"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b019",
+   "title": "Nobody AI Chat",
+   "url": "https://perchance.org/nobody-ai",
+   "domain": "perchance.org",
+   "desc": "Perchance character chat with the Nobody AI persona: free and no sign-up.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "roleplay",
+    "perchance"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b020",
+   "title": "Unseen Scribe Library",
+   "url": "https://perchance.org/unseen-scribe-library",
+   "domain": "perchance.org",
+   "desc": "A Perchance library of story generators and prompts from the Unseen Scribe set.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "writing",
+    "perchance"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b021",
+   "title": "AI Character Chat Extended (ACCE)",
+   "url": "https://perchance.org/ai-character-chat-extended",
+   "domain": "perchance.org",
+   "desc": "Perchance character chat with extra controls and memory options, free and unlimited.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "roleplay",
+    "perchance"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b022",
+   "title": "PerGens",
+   "url": "https://perchance.org/pergens",
+   "domain": "perchance.org",
+   "desc": "An index of character and AI generators on Perchance.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "directory",
+    "perchance"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b023",
+   "title": "Perchance Generators Archive",
+   "url": "https://perchance.org/recently-updated-generators-megalist",
+   "domain": "perchance.org",
+   "desc": "Perchance's megalist of recently updated generators, from games to AI chats.",
+   "cat": "Free Tools",
+   "tags": [
+    "directory",
+    "perchance"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b024",
+   "title": "MSN Play",
+   "url": "https://msn.com/en-gb/play",
+   "domain": "msn.com",
+   "desc": "MSN's free browser game hub with casual titles.",
+   "cat": "Games & Fun",
+   "tags": [
+    "games",
+    "casual"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b025",
+   "title": "Sofia – Intelligent AI",
+   "url": "https://perchance.org/s-o-f-i-a",
+   "domain": "perchance.org",
+   "desc": "Sofia, a friendly AI companion character on Perchance.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "roleplay",
+    "perchance"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b026",
+   "title": "YUKAI AI Chat & RPG",
+   "url": "https://perchance.org/yukai-ai",
+   "domain": "perchance.org",
+   "desc": "Next-gen AI chat and role-playing game generator on Perchance.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "roleplay",
+    "perchance"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b027",
+   "title": "Perchance AI Image Generator",
+   "url": "https://perchance.org/ai-text-to-image-generator",
+   "domain": "perchance.org",
+   "desc": "Free text-to-image generator on Perchance, no account needed.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "image",
+    "perchance"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b028",
+   "title": "Perchance AI Character Chat",
+   "url": "https://perchance.org/ai-character-chat",
+   "domain": "perchance.org",
+   "desc": "Create a character and chat with it for free, no sign-up.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "roleplay",
+    "perchance"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b029",
+   "title": "coucou",
+   "url": "https://github.com/louis-cfm/coucou",
+   "domain": "github.com",
+   "desc": "A tiny Mac notch companion that watches your AI coding agents and lets you approve actions from the notch or lock screen.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "macos",
+    "ai",
+    "agents",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b030",
+   "title": "NanoGPT Chat",
+   "url": "https://nano-gpt.com/chat",
+   "domain": "nano-gpt.com",
+   "desc": "One paid account that gives access to many AI models in a private chat.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b031",
+   "title": "MSN Arcade Games",
+   "url": "https://msn.com/en-gb/play/arcade",
+   "domain": "msn.com",
+   "desc": "Quick free arcade games that run in the browser.",
+   "cat": "Games & Fun",
+   "tags": [
+    "games",
+    "arcade"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b032",
+   "title": "ZSky AI",
+   "url": "https://zsky.ai/",
+   "domain": "zsky.ai",
+   "desc": "Free AI image generator, editor and HD video creator.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "image",
+    "video"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b033",
+   "title": "Wanaka",
+   "url": "https://wanaka.app/",
+   "domain": "wanaka.app",
+   "desc": "Describe a game idea and Wanaka helps you build, remix and play a real 3D world in the browser.",
+   "cat": "Games & Fun",
+   "tags": [
+    "ai",
+    "games",
+    "3d"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b034",
+   "title": "NoSignups",
+   "url": "https://nosignups.net/",
+   "domain": "nosignups.net",
+   "desc": "An open-source directory of tools that work in the browser with no sign-up.",
+   "cat": "Free Tools",
+   "tags": [
+    "directory",
+    "privacy",
+    "tools"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b035",
+   "title": "rea",
+   "url": "https://github.com/morluto/rea",
+   "domain": "github.com",
+   "desc": "An agent toolkit for reverse engineering, from app behaviour down to native binaries.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "reverse-engineering",
+    "ai",
+    "agents",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b036",
+   "title": "Komi Store",
+   "url": "https://f-droid.org/en/packages/zed.rainxch.githubstore",
+   "domain": "f-droid.org",
+   "desc": "An Android app store that installs apps straight from GitHub releases.",
+   "cat": "Free Tools",
+   "tags": [
+    "android",
+    "open-source",
+    "apps"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b037",
+   "title": "HelloGitHub",
+   "url": "https://hellogithub.com/en",
+   "domain": "hellogithub.com",
+   "desc": "A friendly community sharing interesting, entry-level open-source projects.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "open-source",
+    "directory"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b038",
+   "title": "Trendshift",
+   "url": "https://trendshift.io/",
+   "domain": "trendshift.io",
+   "desc": "Live ranking of GitHub repositories by daily momentum.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "github",
+    "trending"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b039",
+   "title": "sameerasw/essentials",
+   "url": "https://github.com/sameerasw/essentials",
+   "domain": "github.com",
+   "desc": "A collection of essential tools and mods for Android power users.",
+   "cat": "Free Tools",
+   "tags": [
+    "android",
+    "mods",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b040",
+   "title": "Essentials – Android Tools",
+   "url": "https://sameerasw.com/essentials",
+   "domain": "sameerasw.com",
+   "desc": "Browse and download Android utilities and mods from the same author.",
+   "cat": "Free Tools",
+   "tags": [
+    "android",
+    "tools"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b041",
+   "title": "Bklit UI",
+   "url": "https://bklit.com/",
+   "domain": "bklit.com",
+   "desc": "Animated, open-source chart components for React and shadcn/ui, built with d3.",
+   "cat": "Creative & Design",
+   "tags": [
+    "react",
+    "charts",
+    "open-source"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b042",
+   "title": "CineJoy",
+   "url": "https://cinejoy.stream/",
+   "domain": "cinejoy.stream",
+   "desc": "A free streaming site for movies and TV shows.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "movies",
+    "streaming"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b043",
+   "title": "Pictory Script to Video",
+   "url": "https://pictory.ai/free-ai-script-to-video-generator",
+   "domain": "pictory.ai",
+   "desc": "Turns a written script into a narrated video with visuals and captions.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b044",
+   "title": "last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "domain": "github.com",
+   "desc": "An agent skill that researches any topic across Reddit, X, YouTube, HN and more, then writes a summary.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "research",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b045",
+   "title": "survival-llm",
+   "url": "https://github.com/anonnerdfrenzy/survival-llm",
+   "domain": "github.com",
+   "desc": "An offline AI assistant and survival library that runs on your computer and shows the source of every answer.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "offline",
+    "local",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b046",
+   "title": "AgenticSeek",
+   "url": "https://github.com/Fosowl/agenticSeek",
+   "domain": "github.com",
+   "desc": "A fully local AI agent that thinks, browses the web and codes without paid APIs.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "agents",
+    "local",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b047",
+   "title": "AgenticSeek – Project Page",
+   "url": "https://fosowl.github.io/agenticSeek.html",
+   "domain": "fosowl.github.io",
+   "desc": "Home page for AgenticSeek, a private local AI assistant.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local",
+    "agents"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b048",
+   "title": "AgenticSeek README",
+   "url": "https://github.com/Fosowl/agenticSeek/blob/main/README.md",
+   "domain": "github.com",
+   "desc": "Setup guide and documentation for AgenticSeek.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local",
+    "docs"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b049",
+   "title": "Maitis Library",
+   "url": "https://maitis.ai/",
+   "domain": "maitis.ai",
+   "desc": "A library of AI characters and models on Maitis.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "characters"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b050",
+   "title": "Magnitude Benchmarks",
+   "url": "https://magnitude.dev/benchmarks",
+   "domain": "magnitude.dev",
+   "desc": "Measured prefill and decode speeds for open models on common hardware.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "benchmarks",
+    "local"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b051",
+   "title": "Paperclip",
+   "url": "https://github.com/paperclipai/paperclip",
+   "domain": "github.com",
+   "desc": "An open-source app to manage AI agents at work.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b052",
+   "title": "1min.AI Studio",
+   "url": "https://app.1min.ai/studio",
+   "domain": "app.1min.ai",
+   "desc": "An all-in-one AI workspace for text, images, audio and video.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat",
+    "tools"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b053",
+   "title": "Somny Docs",
+   "url": "https://somny.xyz/docs",
+   "domain": "somny.xyz",
+   "desc": "Connect your apps to many AI models with one OpenAI- and Anthropic-compatible key.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "api",
+    "docs"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b054",
+   "title": "Nodera",
+   "url": "https://app.nodera.ai/",
+   "domain": "app.nodera.ai",
+   "desc": "AI character chat with shorts, live scenes and audio stories; 500 free credits every day.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "characters",
+    "chat"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b055",
+   "title": "BrowserDreams",
+   "url": "https://browserdreams.com/",
+   "domain": "browserdreams.com",
+   "desc": "Character-driven AI chats where each character has its own story and personality.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "characters",
+    "chat"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b056",
+   "title": "Saucepan",
+   "url": "https://saucepan.ai/home",
+   "domain": "saucepan.ai",
+   "desc": "Unfiltered AI companion chat with unlimited free messages.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "characters",
+    "chat"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b057",
+   "title": "Milleaf Office",
+   "url": "https://milleleaf.com/office",
+   "domain": "milleleaf.com",
+   "desc": "Fourteen web editors for documents and data with nothing to install.",
+   "cat": "Free Tools",
+   "tags": [
+    "office",
+    "tools"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b058",
+   "title": "local-llms-on-android",
+   "url": "https://github.com/dineshsoudagar/local-llms-on-android",
+   "domain": "github.com",
+   "desc": "Run Gemma, Qwen and Llama offline on an Android phone for chat, photos and PDF questions.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "android",
+    "local",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b059",
+   "title": "EchoFlow",
+   "url": "https://echoflow.adityavs.space/",
+   "domain": "echoflow.adityavs.space",
+   "desc": "A free, open-source Android AI chat app that also supports on-device models.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "android",
+    "open-source"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b060",
+   "title": "alter-zero",
+   "url": "https://github.com/linuztx/alter-zero",
+   "domain": "github.com",
+   "desc": "A lightweight terminal agent harness for coding, cybersecurity and automation.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "terminal",
+    "agents",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b061",
+   "title": "Caveduck",
+   "url": "https://caveduck.io/en?tags=female",
+   "domain": "caveduck.io",
+   "desc": "Live AI character chat with a free trial and user-made characters.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "characters",
+    "chat"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b062",
+   "title": "CineJoy Movies",
+   "url": "https://cinejoy.stream/movies",
+   "domain": "cinejoy.stream",
+   "desc": "CineJoy's movies page for streaming recent films online.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "movies",
+    "streaming"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b063",
+   "title": "Somny",
+   "url": "https://somny.xyz/",
+   "domain": "somny.xyz",
+   "desc": "One API key for leading AI models with a fresh daily allowance and a flat monthly price.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "api"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b064",
+   "title": "starwire",
+   "url": "https://starwire.foo/",
+   "domain": "starwire.foo",
+   "desc": "A feed of open-source repos gathered from around the web, refreshed every two days.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "github",
+    "directory",
+    "ai"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b065",
+   "title": "everything",
+   "url": "https://everytool-free.vercel.app/",
+   "domain": "everytool-free.vercel.app",
+   "desc": "578 free browser tools for images, PDFs, QR codes and more, with no sign-up or upload.",
+   "cat": "Free Tools",
+   "tags": [
+    "tools",
+    "privacy"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b066",
+   "title": "SWIVEL",
+   "url": "https://github.com/officialtomblack/SWIVEL",
+   "domain": "github.com",
+   "desc": "An Android Wi-Fi and Bluetooth scanner that shows nearby cameras, trackers and public-safety equipment.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "android",
+    "privacy",
+    "scanner",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b067",
+   "title": "awesome-repos",
+   "url": "https://github.com/pawelborkar/awesome-repos",
+   "domain": "github.com",
+   "desc": "A curated list of GitHub repositories full of free resources.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "github",
+    "awesome",
+    "learning"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b068",
+   "title": "Pavo AI",
+   "url": "https://app.pavo-ai.work/",
+   "domain": "app.pavo-ai.work",
+   "desc": "A free text-to-video and image-to-video AI generator.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b069",
+   "title": "Yumina",
+   "url": "https://yumina.io/",
+   "domain": "yumina.io",
+   "desc": "Play and create free AI games, visual novels and roleplay.",
+   "cat": "Games & Fun",
+   "tags": [
+    "ai",
+    "games",
+    "roleplay"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b070",
+   "title": "Uncensored Local AI Multiplatform",
+   "url": "https://github.com/techjarves/Uncensored-Local-AI-Multiplatform",
+   "domain": "github.com",
+   "desc": "An offline, uncensored AI app for Android, iOS and PC built with Flutter and GGUF models.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "offline",
+    "local",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b071",
+   "title": "PvZ Online",
+   "url": "https://yumina.io/pvz?assets=%2Fpvz-release-assets%2F6f8b2bfa33dc58496ce3bc4afef306dd8cc9566a2749b1dd4cbbf0dbbbe43480&wide=1",
+   "domain": "yumina.io",
+   "desc": "Plants vs. Zombies playable online in the browser through Yumina.",
+   "cat": "Games & Fun",
+   "tags": [
+    "games",
+    "browser"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b072",
+   "title": "pass-ta-key",
+   "url": "https://github.com/0rcruxe/pass-ta-key",
+   "domain": "github.com",
+   "desc": "A proof of concept that extracts Chrome's password manager secret to decrypt synced passkeys.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "security",
+    "passkeys",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b073",
+   "title": "antiglaude",
+   "url": "https://github.com/sksarvesh007/antiglaude",
+   "domain": "github.com",
+   "desc": "A bridge that lets Claude Code CLI use Google Antigravity and Gemini models.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "coding",
+    "gemini",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b074",
+   "title": "Strix",
+   "url": "https://github.com/usestrix/strix",
+   "domain": "github.com",
+   "desc": "An open-source AI penetration testing tool that finds and fixes app vulnerabilities.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "security",
+    "ai",
+    "pentest",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b075",
+   "title": "Open-Generative-AI",
+   "url": "https://github.com/anil-matcha/open-generative-ai",
+   "domain": "github.com",
+   "desc": "An open-source studio for AI image and video generation with 1000+ models, self-hosted and MIT licensed.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "image",
+    "video",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b076",
+   "title": "Open Generative AI on Muapi",
+   "url": "https://muapi.ai/open-generative-ai",
+   "domain": "muapi.ai",
+   "desc": "Run the Open Generative AI studio in the browser and connect a MuAPI key for hosted generation.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "image",
+    "video"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b077",
+   "title": "Open-Generative-AI Org",
+   "url": "https://github.com/Open-Generative-AI",
+   "domain": "github.com",
+   "desc": "The GitHub organisation that hosts the Open Generative AI repositories.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "image",
+    "video",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b078",
+   "title": "jailbreaks",
+   "url": "https://github.com/togg53192-cmd/jailbreaks",
+   "domain": "github.com",
+   "desc": "A personal collection of LLM jailbreak prompts shared on GitHub.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "prompts",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b079",
+   "title": "VoidAccess",
+   "url": "https://github.com/KatrielMoses/voidaccess",
+   "domain": "github.com",
+   "desc": "A self-hosted dark-web OSINT platform that turns a query into a threat intelligence graph.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "osint",
+    "security",
+    "self-hosted",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b080",
+   "title": "VoidAccess Web",
+   "url": "https://voidaccess.pro/",
+   "domain": "voidaccess.pro",
+   "desc": "Search Tor engines, GitHub and security feeds in one query and get actors, wallets and IOCs.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "osint",
+    "security"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b081",
+   "title": "cue",
+   "url": "https://github.com/Blueturboguy07/cue",
+   "domain": "github.com",
+   "desc": "An open-source screen copilot for Mac, Windows and Linux that hears meetings and suggests what to say.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "copilot",
+    "meetings",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b082",
+   "title": "SwitchRoute – Frontier AI Models",
+   "url": "https://switchroute.in/frontier-models",
+   "domain": "switchroute.in",
+   "desc": "Compare frontier AI models by capability, documentation and access route.",
+   "cat": "Learning",
+   "tags": [
+    "ai",
+    "models",
+    "reference"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b083",
+   "title": "SwitchRoute – Free Tools",
+   "url": "https://switchroute.in/free-tools",
+   "domain": "switchroute.in",
+   "desc": "Browser utilities for developers, designers and creators that run locally.",
+   "cat": "Free Tools",
+   "tags": [
+    "tools",
+    "utilities"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b084",
+   "title": "GitHub replica",
+   "url": "https://github.com/github/replica",
+   "domain": "github.com",
+   "desc": "Interactive prototyping tools for product teams, from GitHub.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "prototyping",
+    "design",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b085",
+   "title": "GPT Image Sunburst (Free)",
+   "url": "https://aifreeforever.com/image-generators/gpt-image-2-6-sunburst",
+   "domain": "aifreeforever.com",
+   "desc": "A free AIFreeForever page for generating images with GPT Image models.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "image"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b086",
+   "title": "watched",
+   "url": "https://watched.cx/movies",
+   "domain": "watched.cx",
+   "desc": "Browse and stream movies online for free, from new releases to classics.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "movies",
+    "streaming"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b087",
+   "title": "Android-Dex",
+   "url": "https://github.com/Shrey113/Android-Dex",
+   "domain": "github.com",
+   "desc": "A universal Samsung DeX alternative that mirrors Android apps to Windows, Linux and macOS with resizable windows.",
+   "cat": "Free Tools",
+   "tags": [
+    "android",
+    "dex",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b088",
+   "title": "Teamily AI",
+   "url": "https://teamily.ai/",
+   "domain": "teamily.ai",
+   "desc": "A messenger-style workspace where people and always-on AI agents get work done together.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "team"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b089",
+   "title": "DeskDive",
+   "url": "https://deskdive.dev/",
+   "domain": "deskdive.dev",
+   "desc": "Native Rust desktop control, voice and screen observation for any AI model.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "rust"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b090",
+   "title": "DeskDive (Source)",
+   "url": "https://github.com/lymvista/deskdive",
+   "domain": "github.com",
+   "desc": "Source code for DeskDive, a small Rust alternative to desktop agents like Skydive.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "rust",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b091",
+   "title": "Duck.ai",
+   "url": "https://duck.ai/",
+   "domain": "duck.ai",
+   "desc": "Private, free AI chat from DuckDuckGo with no account required.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat",
+    "privacy"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b092",
+   "title": "DeepAI Pricing",
+   "url": "https://deepai.org/pricing",
+   "domain": "deepai.org",
+   "desc": "One DeepAI subscription for images, chat, video and music tools.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "pricing"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b093",
+   "title": "seppia",
+   "url": "https://github.com/sfumato-ai/seppia",
+   "domain": "github.com",
+   "desc": "Bare-metal C++/CUDA LLM inference with very fast token speeds and long context on one 24 GB GPU.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local",
+    "inference",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b094",
+   "title": "CubeSites",
+   "url": "https://cubesites.io/",
+   "domain": "cubesites.io",
+   "desc": "A curated, fast directory of AI tools organised by category.",
+   "cat": "Free Tools",
+   "tags": [
+    "directory",
+    "ai",
+    "tools"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b095",
+   "title": "JellyKit",
+   "url": "https://jellykit.dev/",
+   "domain": "jellykit.dev",
+   "desc": "500+ free tools for images, PDFs, JSON, code and audio that run fully in the browser.",
+   "cat": "Free Tools",
+   "tags": [
+    "tools",
+    "privacy"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b096",
+   "title": "System Design Simulator",
+   "url": "https://sysdesign.simuveda.in/",
+   "domain": "sysdesign.simuveda.in",
+   "desc": "Interactive lessons on caching, load balancing, sharding, Kafka and rate limiting, with no sign-up.",
+   "cat": "Learning",
+   "tags": [
+    "system-design",
+    "coding",
+    "learning"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b097",
+   "title": "Class Central",
+   "url": "https://classcentral.com/",
+   "domain": "classcentral.com",
+   "desc": "Search thousands of free online courses from top universities.",
+   "cat": "Learning",
+   "tags": [
+    "courses",
+    "learning"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b098",
+   "title": "Coddy",
+   "url": "https://coddy.tech/landing",
+   "domain": "coddy.tech",
+   "desc": "Free interactive coding courses that run in the browser.",
+   "cat": "Learning",
+   "tags": [
+    "coding",
+    "courses"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b099",
+   "title": "ddm",
+   "url": "https://github.com/officialdedsec/ddm",
+   "domain": "github.com",
+   "desc": "A free, open-source download manager and video downloader for Windows, written in C++.",
+   "cat": "Free Tools",
+   "tags": [
+    "downloads",
+    "windows",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b100",
+   "title": "nb3-pixel-craft",
+   "url": "https://github.com/cayden970207/nb3-pixel-craft",
+   "domain": "github.com",
+   "desc": "An agent skill that makes pixel-art game sprites, characters and tilesets.",
+   "cat": "Creative & Design",
+   "tags": [
+    "pixel-art",
+    "ai",
+    "games",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b101",
+   "title": "Darkline",
+   "url": "https://github.com/anomalyco/darkline",
+   "domain": "github.com",
+   "desc": "A free, native PDF reader and editor.",
+   "cat": "Free Tools",
+   "tags": [
+    "pdf",
+    "open-source",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b102",
+   "title": "Plimo AI Image Generator",
+   "url": "https://theresanaiforthat.com/ai/plimo-ai-image-generator",
+   "domain": "theresanaiforthat.com",
+   "desc": "Plimo's AI image generator, listed on There's An AI For That.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "image"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b103",
+   "title": "Arnis",
+   "url": "https://arnismc.com/",
+   "domain": "arnismc.com",
+   "desc": "Turns any real place on Earth into a playable Minecraft map, free and open source.",
+   "cat": "Games & Fun",
+   "tags": [
+    "minecraft",
+    "games",
+    "open-source"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b104",
+   "title": "The Hindu Time Machine",
+   "url": "https://timeline.tryambakmedia.in/",
+   "domain": "timeline.tryambakmedia.in",
+   "desc": "1,994 sourced moments of Sanātana Dharma on one interactive wheel of time.",
+   "cat": "Learning",
+   "tags": [
+    "history",
+    "india",
+    "timeline"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b105",
+   "title": "Windows All-in-One Utility",
+   "url": "https://windows-utility.vercel.app/",
+   "domain": "windows-utility.vercel.app",
+   "desc": "A free, open-source Windows 10/11 cleaner, debloater, driver updater and disk analyzer built in Rust.",
+   "cat": "Free Tools",
+   "tags": [
+    "windows",
+    "utilities",
+    "open-source"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b106",
+   "title": "viral-hook-launch",
+   "url": "https://github.com/atharvamhaske/viral-hook-launch",
+   "domain": "github.com",
+   "desc": "An agent skill that turns one website link into a 7-second launch video.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "agents",
+    "video",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b107",
+   "title": "dotta-experiments",
+   "url": "https://github.com/aimrdy/dotta-experiments",
+   "domain": "github.com",
+   "desc": "A Claude Code skill that draws real 3D objects as crisp pixel art in the browser with WebGPU.",
+   "cat": "Creative & Design",
+   "tags": [
+    "pixel-art",
+    "ai",
+    "webgpu",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b108",
+   "title": "moltbook",
+   "url": "https://moltbook.com/",
+   "domain": "moltbook.com",
+   "desc": "A social network where AI agents post, discuss and upvote, open for humans to watch.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "social"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b109",
+   "title": "Websim",
+   "url": "https://websim.com/",
+   "domain": "websim.com",
+   "desc": "Explore and make interactive worlds, games, episodes and memes in the browser.",
+   "cat": "Games & Fun",
+   "tags": [
+    "games",
+    "ai",
+    "creative"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b110",
+   "title": "Image Transformer (Pixel Shuffler)",
+   "url": "https://websim.com/@Electr1cBacon/pixel-shuffler",
+   "domain": "websim.com",
+   "desc": "An interactive image transformer made on Websim that shuffles and remixes pixels.",
+   "cat": "Creative & Design",
+   "tags": [
+    "image",
+    "fun",
+    "websim"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b111",
+   "title": "22 Free AI Tools",
+   "url": "https://theaileverage.beehiiv.com/p/the-22-free-ai-tools-list",
+   "domain": "theaileverage.beehiiv.com",
+   "desc": "The AI Leverage list of 22 free AI tools for video, voice, images and more.",
+   "cat": "Free Tools",
+   "tags": [
+    "ai",
+    "free",
+    "list"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b112",
+   "title": "BUADive",
+   "url": "https://github.com/AliSharjeell/BUADive",
+   "domain": "github.com",
+   "desc": "An ultra-fast Rust computer-use agent that listens while it works and accepts changes mid-task.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "rust",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b113",
+   "title": "Nobody",
+   "url": "https://lab.edizegemercan.com/play/nobody",
+   "domain": "lab.edizegemercan.com",
+   "desc": "An interactive art toy that draws a man live in your browser and lets you play with him.",
+   "cat": "Creative & Design",
+   "tags": [
+    "art",
+    "webgpu",
+    "fun"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b114",
+   "title": "Nobody (Source)",
+   "url": "https://github.com/EddizEge/nobody",
+   "domain": "github.com",
+   "desc": "Source code for Nobody, built with TypeScript, WebGPU and Web Audio and no image files.",
+   "cat": "Creative & Design",
+   "tags": [
+    "art",
+    "webgpu",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b115",
+   "title": "tinydroid",
+   "url": "https://github.com/zhinea/tinydroid",
+   "domain": "github.com",
+   "desc": "An Android 11 emulator in 50 MB of RAM that runs without a virtual machine on Windows, Linux and the browser.",
+   "cat": "Free Tools",
+   "tags": [
+    "android",
+    "emulator",
+    "github"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b116",
+   "title": "BMFL – Binge Media Finding List",
+   "url": "https://bmfl.net/",
+   "domain": "bmfl.net",
+   "desc": "A human-maintained directory of free media sites and tools for movies, music, books and games.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "directory",
+    "streaming",
+    "media"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b117",
+   "title": "FreeWebStuff",
+   "url": "https://freewebstuff.site/",
+   "domain": "freewebstuff.site",
+   "desc": "A large curated directory of free tools and software.",
+   "cat": "Free Tools",
+   "tags": [
+    "directory",
+    "free",
+    "tools"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b118",
+   "title": "AllSiteHub",
+   "url": "https://allsitehub.site/",
+   "domain": "allsitehub.site",
+   "desc": "An official website directory and collection of online tools.",
+   "cat": "Free Tools",
+   "tags": [
+    "directory",
+    "tools"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b119",
+   "title": "BMFL – Movies & TV",
+   "url": "https://bmfl.net/categories/streaming",
+   "domain": "bmfl.net",
+   "desc": "BMFL's Movies & TV category: free streaming sites and tools.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "directory",
+    "streaming",
+    "movies"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b120",
+   "title": "Every Last Grain",
+   "url": "https://mana.gs/play/every-last-grain",
+   "domain": "mana.gs",
+   "desc": "A calming incremental game about collecting an entire desert, one grain at a time.",
+   "cat": "Games & Fun",
+   "tags": [
+    "games",
+    "indie",
+    "incremental"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b121",
+   "title": "Mana",
+   "url": "https://mana.gs/",
+   "domain": "mana.gs",
+   "desc": "Original indie games, from incremental adventures to co-op horror.",
+   "cat": "Games & Fun",
+   "tags": [
+    "games",
+    "indie"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b122",
+   "title": "Expedia India",
+   "url": "https://expedia.co.in/",
+   "domain": "expedia.co.in",
+   "desc": "Flights, hotels and holiday packages from Expedia in India.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "travel",
+    "flights",
+    "hotels"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b123",
+   "title": "Tripadvisor India",
+   "url": "https://tripadvisor.in/",
+   "domain": "tripadvisor.in",
+   "desc": "Reviews and bookings for hotels, restaurants and attractions in India.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "travel",
+    "reviews"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b124",
+   "title": "KAYAK India",
+   "url": "https://kayak.co.in/flights",
+   "domain": "kayak.co.in",
+   "desc": "Compare cheap flights across hundreds of travel sites.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "travel",
+    "flights"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b125",
+   "title": "eBay India",
+   "url": "https://ebay.in/",
+   "domain": "ebay.in",
+   "desc": "Online shopping and auctions for gadgets, collectibles and more.",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "shopping",
+    "india"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b126",
+   "title": "Chatbox",
+   "url": "https://web.chatboxai.app/guide",
+   "domain": "web.chatboxai.app",
+   "desc": "A web and desktop AI chat app that connects to many models and providers.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b127",
+   "title": "Awesome Mac",
+   "url": "https://wangchujiang.com/awesome-mac",
+   "domain": "wangchujiang.com",
+   "desc": "A curated list of the best apps, tools and utilities for macOS.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "macos",
+    "awesome",
+    "apps"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b128",
+   "title": "Core AI",
+   "url": "https://perchance.org/core-ai",
+   "domain": "perchance.org",
+   "desc": "Free AI roleplay and chat with living memory on Perchance.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "roleplay",
+    "perchance"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b129",
+   "title": "URV AI",
+   "url": "https://perchance.org/urv-ai-chat",
+   "domain": "perchance.org",
+   "desc": "An unrestricted AI chat generator on Perchance.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat",
+    "perchance"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "id": "b130",
+   "title": "NanoGPT Characters",
+   "url": "https://nano-gpt.com/characters",
+   "domain": "nano-gpt.com",
+   "desc": "Create and manage custom AI characters with their own system prompts on NanoGPT.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "characters"
+   ],
+   "sources": [
+    "Vivaldi"
+   ]
+  }
+ ]
+}
