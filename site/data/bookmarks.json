@@ -1,58 +1,58 @@
 {
  "generated": "2026-12-30",
- "count": 225,
+ "count": 237,
  "categories": [
   {
    "name": "Free Tools",
-   "count": 31
+   "count": 32
   },
   {
    "name": "AI Coding & Agents",
-   "count": 29
+   "count": 31
   },
   {
    "name": "AI Chat & Characters",
-   "count": 25
+   "count": 26
   },
   {
    "name": "Local & Private AI",
-   "count": 21
+   "count": 22
   },
   {
    "name": "AI Image & Video",
-   "count": 18
+   "count": 19
   },
   {
    "name": "Dev & GitHub",
-   "count": 17
+   "count": 18
   },
   {
    "name": "Games & Fun",
    "count": 17
   },
   {
+   "name": "Privacy & Security",
+   "count": 15
+  },
+  {
    "name": "Shopping & Travel",
    "count": 15
   },
   {
-   "name": "Privacy & Security",
-   "count": 14
-  },
-  {
    "name": "Everyday & Browser",
-   "count": 11
+   "count": 12
   },
   {
    "name": "Streaming & Media",
-   "count": 10
+   "count": 11
   },
   {
    "name": "Creative & Design",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Learning",
-   "count": 8
+   "count": 9
   }
  ],
  "bookmarks": [
@@ -3043,6 +3043,175 @@
    "tags": [
     "browser",
     "games"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b225",
+   "title": "CherryHQ/cherry-studio",
+   "url": "https://github.com/CherryHQ/cherry-studio",
+   "domain": "github.com",
+   "desc": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b226",
+   "title": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "domain": "github.com",
+   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b227",
+   "title": "Snailclimb/JavaGuide",
+   "url": "https://github.com/Snailclimb/JavaGuide",
+   "domain": "github.com",
+   "desc": "Open-source project on GitHub with a focus on ai agents.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "agents",
+    "ai"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b228",
+   "title": "nexu-io/open-design",
+   "url": "https://github.com/nexu-io/open-design",
+   "domain": "github.com",
+   "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos…",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b229",
+   "title": "MobSF/Mobile-Security-Framework-MobSF",
+   "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+   "domain": "github.com",
+   "desc": "Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework…",
+   "cat": "Privacy & Security",
+   "tags": [
+    "android",
+    "security"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b230",
+   "title": "didi/DoKit",
+   "url": "https://github.com/didi/DoKit",
+   "domain": "github.com",
+   "desc": "Open-source project on GitHub with a focus on tools android.",
+   "cat": "Free Tools",
+   "tags": [
+    "android",
+    "tools"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b231",
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "url": "https://github.com/colombo-77/trapman",
+   "domain": "github.com",
+   "desc": "Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "agents",
+    "ai"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b232",
+   "title": "MengTo/Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "domain": "github.com",
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "cat": "Learning",
+   "tags": [
+    "coding",
+    "courses"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b233",
+   "title": "open-pencil/open-pencil",
+   "url": "https://github.com/open-pencil/open-pencil",
+   "domain": "github.com",
+   "desc": "AI-native design editor. Open-source Figma alternative.",
+   "cat": "Creative & Design",
+   "tags": [
+    "ai",
+    "webgpu"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b234",
+   "title": "anbeime/skill",
+   "url": "https://github.com/anbeime/skill",
+   "domain": "github.com",
+   "desc": "most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine…",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "developer",
+    "learning",
+    "tools"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b235",
+   "title": "PDFCraftTool/pdfcraft",
+   "url": "https://github.com/PDFCraftTool/pdfcraft",
+   "domain": "github.com",
+   "desc": "PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF…",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "browser",
+    "privacy"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b236",
+   "title": "truelockmc/streambert",
+   "url": "https://github.com/truelockmc/streambert",
+   "domain": "github.com",
+   "desc": "A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "movies",
+    "streaming"
    ],
    "radar": true,
    "found": "2026-12-30"

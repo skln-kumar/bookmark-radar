@@ -2991,5 +2991,223 @@
    "found": "2026-12-30",
    "stars": 14507
   }
+ },
+ {
+  "u": "https://github.com/CherryHQ/cherry-studio",
+  "t": "CherryHQ/cherry-studio",
+  "c": "AI Chat & Characters",
+  "d": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+  "g": [
+   "ai",
+   "chat"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 54981
+  }
+ },
+ {
+  "u": "https://github.com/heygen-com/hyperframes",
+  "t": "heygen-com/hyperframes",
+  "c": "AI Image & Video",
+  "d": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+  "g": [
+   "ai",
+   "video"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 116854
+  }
+ },
+ {
+  "u": "https://github.com/Snailclimb/JavaGuide",
+  "t": "Snailclimb/JavaGuide",
+  "c": "AI Coding & Agents",
+  "d": "Open-source project on GitHub with a focus on ai agents.",
+  "g": [
+   "agents",
+   "ai"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 160078
+  }
+ },
+ {
+  "u": "https://github.com/nexu-io/open-design",
+  "t": "nexu-io/open-design",
+  "c": "Local & Private AI",
+  "d": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos…",
+  "g": [
+   "ai",
+   "local"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 114125
+  }
+ },
+ {
+  "u": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+  "t": "MobSF/Mobile-Security-Framework-MobSF",
+  "c": "Privacy & Security",
+  "d": "Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework…",
+  "g": [
+   "android",
+   "security"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 22642
+  }
+ },
+ {
+  "u": "https://github.com/didi/DoKit",
+  "t": "didi/DoKit",
+  "c": "Free Tools",
+  "d": "Open-source project on GitHub with a focus on tools android.",
+  "g": [
+   "android",
+   "tools"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 20401
+  }
+ },
+ {
+  "u": "https://github.com/colombo-77/trapman",
+  "t": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+  "c": "AI Coding & Agents",
+  "d": "Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.",
+  "g": [
+   "agents",
+   "ai"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Hacker News",
+   "found": "2026-12-30",
+   "points": 166,
+   "comments": 45
+  }
+ },
+ {
+  "u": "https://github.com/MengTo/Skills",
+  "t": "MengTo/Skills",
+  "c": "Learning",
+  "d": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+  "g": [
+   "coding",
+   "courses"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 14708
+  }
+ },
+ {
+  "u": "https://github.com/open-pencil/open-pencil",
+  "t": "open-pencil/open-pencil",
+  "c": "Creative & Design",
+  "d": "AI-native design editor. Open-source Figma alternative.",
+  "g": [
+   "ai",
+   "webgpu"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 11824
+  }
+ },
+ {
+  "u": "https://github.com/anbeime/skill",
+  "t": "anbeime/skill",
+  "c": "Dev & GitHub",
+  "d": "most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine…",
+  "g": [
+   "developer",
+   "learning",
+   "tools"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 10887
+  }
+ },
+ {
+  "u": "https://github.com/PDFCraftTool/pdfcraft",
+  "t": "PDFCraftTool/pdfcraft",
+  "c": "Everyday & Browser",
+  "d": "PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF…",
+  "g": [
+   "browser",
+   "privacy"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 10068
+  }
+ },
+ {
+  "u": "https://github.com/truelockmc/streambert",
+  "t": "truelockmc/streambert",
+  "c": "Streaming & Media",
+  "d": "A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking.",
+  "g": [
+   "movies",
+   "streaming"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 7714
+  }
  }
 ]

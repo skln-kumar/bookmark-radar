@@ -1,9 +1,9 @@
 {
  "updated": "2026-12-30",
- "count": 47,
+ "count": 59,
  "last_run": {
   "date": "2026-12-30",
-  "added": 47
+  "added": 59
  },
  "note": "Links added by scripts/find_similar.py from Hacker News, GitHub and Dev.to, using the bookmark interests.",
  "findings": [
@@ -107,6 +107,15 @@
    "stars": 163989
   },
   {
+   "url": "https://github.com/Snailclimb/JavaGuide",
+   "title": "Snailclimb/JavaGuide",
+   "topic": "AI Coding & Agents",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Open-source project on GitHub with a focus on ai agents.",
+   "stars": 160078
+  },
+  {
    "url": "https://github.com/Comfy-Org/ComfyUI",
    "title": "Comfy-Org/ComfyUI",
    "topic": "Local & Private AI",
@@ -143,6 +152,24 @@
    "stars": 129556
   },
   {
+   "url": "https://github.com/heygen-com/hyperframes",
+   "title": "heygen-com/hyperframes",
+   "topic": "AI Image & Video",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+   "stars": 116854
+  },
+  {
+   "url": "https://github.com/nexu-io/open-design",
+   "title": "nexu-io/open-design",
+   "topic": "Local & Private AI",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos…",
+   "stars": 114125
+  },
+  {
    "url": "https://github.com/ChatGPTNextWeb/NextChat",
    "title": "ChatGPTNextWeb/NextChat",
    "topic": "AI Chat & Characters",
@@ -177,6 +204,15 @@
    "found": "2026-12-30",
    "desc": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more.",
    "stars": 67677
+  },
+  {
+   "url": "https://github.com/CherryHQ/cherry-studio",
+   "title": "CherryHQ/cherry-studio",
+   "topic": "AI Chat & Characters",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+   "stars": 54981
   },
   {
    "url": "https://github.com/mudler/LocalAI",
@@ -323,6 +359,15 @@
    "stars": 23293
   },
   {
+   "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+   "title": "MobSF/Mobile-Security-Framework-MobSF",
+   "topic": "Privacy & Security",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework…",
+   "stars": 22642
+  },
+  {
    "url": "https://github.com/allinurl/goaccess",
    "title": "allinurl/goaccess",
    "topic": "Everyday & Browser",
@@ -341,6 +386,24 @@
    "stars": 20762
   },
   {
+   "url": "https://github.com/didi/DoKit",
+   "title": "didi/DoKit",
+   "topic": "Free Tools",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Open-source project on GitHub with a focus on tools android.",
+   "stars": 20401
+  },
+  {
+   "url": "https://github.com/MengTo/Skills",
+   "title": "MengTo/Skills",
+   "topic": "Learning",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "stars": 14708
+  },
+  {
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "title": "0x0funky/agent-sprite-forge",
    "topic": "Games & Fun",
@@ -348,6 +411,42 @@
    "found": "2026-12-30",
    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "stars": 14507
+  },
+  {
+   "url": "https://github.com/open-pencil/open-pencil",
+   "title": "open-pencil/open-pencil",
+   "topic": "Creative & Design",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "AI-native design editor. Open-source Figma alternative.",
+   "stars": 11824
+  },
+  {
+   "url": "https://github.com/anbeime/skill",
+   "title": "anbeime/skill",
+   "topic": "Dev & GitHub",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine…",
+   "stars": 10887
+  },
+  {
+   "url": "https://github.com/PDFCraftTool/pdfcraft",
+   "title": "PDFCraftTool/pdfcraft",
+   "topic": "Everyday & Browser",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF…",
+   "stars": 10068
+  },
+  {
+   "url": "https://github.com/truelockmc/streambert",
+   "title": "truelockmc/streambert",
+   "topic": "Streaming & Media",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking.",
+   "stars": 7714
   },
   {
    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
@@ -438,6 +537,16 @@
    "desc": "A VS Code clone written in Rust.",
    "points": 188,
    "comments": 155
+  },
+  {
+   "url": "https://github.com/colombo-77/trapman",
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "topic": "AI Coding & Agents",
+   "source": "Hacker News",
+   "found": "2026-12-30",
+   "desc": "Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.",
+   "points": 166,
+   "comments": 45
   }
  ]
 }

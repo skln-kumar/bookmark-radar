@@ -140,6 +140,146 @@
    ],
    "found": "2026-12-30",
    "stars": 95203
+  },
+  {
+   "title": "upscayl/upscayl",
+   "url": "https://github.com/upscayl/upscayl",
+   "topic": "AI Image & Video",
+   "source": "GitHub",
+   "via": "ai image",
+   "desc": "Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
+   "tags": [
+    "ai",
+    "image"
+   ],
+   "found": "2026-12-30",
+   "stars": 55287
+  },
+  {
+   "title": "rohitg00/ai-engineering-from-scratch",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "topic": "AI Coding & Agents",
+   "source": "GitHub",
+   "via": "ai rust",
+   "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "tags": [
+    "ai",
+    "rust"
+   ],
+   "found": "2026-12-30",
+   "stars": 84704
+  },
+  {
+   "title": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "topic": "AI Coding & Agents",
+   "source": "GitHub",
+   "via": "ai rust",
+   "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging…",
+   "tags": [
+    "ai",
+    "rust"
+   ],
+   "found": "2026-12-30",
+   "stars": 66419
+  },
+  {
+   "title": "herdrdev/herdr",
+   "url": "https://github.com/herdrdev/herdr",
+   "topic": "AI Coding & Agents",
+   "source": "GitHub",
+   "via": "ai rust",
+   "desc": "the runtime your coding agents live on.",
+   "tags": [
+    "ai",
+    "rust"
+   ],
+   "found": "2026-12-30",
+   "stars": 56916
+  },
+  {
+   "title": "ClickHouse/ClickHouse",
+   "url": "https://github.com/ClickHouse/ClickHouse",
+   "topic": "AI Coding & Agents",
+   "source": "GitHub",
+   "via": "ai rust",
+   "desc": "is a real-time analytics database management system.",
+   "tags": [
+    "ai",
+    "rust"
+   ],
+   "found": "2026-12-30",
+   "stars": 51827
+  },
+  {
+   "title": "h4ckf0r0day/obscura",
+   "url": "https://github.com/h4ckf0r0day/obscura",
+   "topic": "AI Coding & Agents",
+   "source": "GitHub",
+   "via": "ai rust",
+   "desc": "The headless browser for AI agents and web scraping.",
+   "tags": [
+    "ai",
+    "rust"
+   ],
+   "found": "2026-12-30",
+   "stars": 46775
+  },
+  {
+   "title": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "topic": "AI Coding & Agents",
+   "source": "GitHub",
+   "via": "ai rust",
+   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server.",
+   "tags": [
+    "ai",
+    "rust"
+   ],
+   "found": "2026-12-30",
+   "stars": 42363
+  },
+  {
+   "title": "zylon-ai/private-gpt",
+   "url": "https://github.com/zylon-ai/private-gpt",
+   "topic": "Local & Private AI",
+   "source": "GitHub",
+   "via": "local ai",
+   "desc": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+   "tags": [
+    "ai",
+    "local"
+   ],
+   "found": "2026-12-30",
+   "stars": 57704
+  },
+  {
+   "title": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "topic": "Local & Private AI",
+   "source": "GitHub",
+   "via": "local ai",
+   "desc": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP…",
+   "tags": [
+    "ai",
+    "local"
+   ],
+   "found": "2026-12-30",
+   "stars": 55985
+  },
+  {
+   "title": "Crosstalk-Solutions/project-nomad",
+   "url": "https://github.com/Crosstalk-Solutions/project-nomad",
+   "topic": "Local & Private AI",
+   "source": "GitHub",
+   "via": "offline ai",
+   "desc": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own…",
+   "tags": [
+    "ai",
+    "offline"
+   ],
+   "found": "2026-12-30",
+   "stars": 46397
   }
  ]
 }
