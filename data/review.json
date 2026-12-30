@@ -1,0 +1,145 @@
+{
+ "updated": "2026-12-30",
+ "items": [
+  {
+   "title": "CherryHQ/cherry-studio",
+   "url": "https://github.com/CherryHQ/cherry-studio",
+   "topic": "AI Chat & Characters",
+   "source": "GitHub",
+   "via": "ai chat",
+   "desc": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "found": "2026-12-30",
+   "stars": 54981
+  },
+  {
+   "title": "moeru-ai/airi",
+   "url": "https://github.com/moeru-ai/airi",
+   "topic": "AI Chat & Characters",
+   "source": "GitHub",
+   "via": "ai chat",
+   "desc": "Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of…",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "found": "2026-12-30",
+   "stars": 52720
+  },
+  {
+   "title": "AstrBotDevs/AstrBot",
+   "url": "https://github.com/AstrBotDevs/AstrBot",
+   "topic": "AI Chat & Characters",
+   "source": "GitHub",
+   "via": "ai chat",
+   "desc": "AI The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins…",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "found": "2026-12-30",
+   "stars": 49018
+  },
+  {
+   "title": "agentscope-ai/QwenPaw",
+   "url": "https://github.com/agentscope-ai/QwenPaw",
+   "topic": "AI Chat & Characters",
+   "source": "GitHub",
+   "via": "ai chat",
+   "desc": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "found": "2026-12-30",
+   "stars": 38833
+  },
+  {
+   "title": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "topic": "AI Image & Video",
+   "source": "GitHub",
+   "via": "ai video",
+   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "found": "2026-12-30",
+   "stars": 116851
+  },
+  {
+   "title": "nexu-io/open-design",
+   "url": "https://github.com/nexu-io/open-design",
+   "topic": "AI Image & Video",
+   "source": "GitHub",
+   "via": "ai video",
+   "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos…",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "found": "2026-12-30",
+   "stars": 114124
+  },
+  {
+   "title": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "topic": "AI Image & Video",
+   "source": "GitHub",
+   "via": "ai video",
+   "desc": "real time face swap and one-click video deepfake with only a single image.",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "found": "2026-12-30",
+   "stars": 103488
+  },
+  {
+   "title": "OpenMontageInc/OpenMontage",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "topic": "AI Image & Video",
+   "source": "GitHub",
+   "via": "ai video",
+   "desc": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and…",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "found": "2026-12-30",
+   "stars": 92032
+  },
+  {
+   "title": "Leonxlnx/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "topic": "AI Image & Video",
+   "source": "GitHub",
+   "via": "ai image",
+   "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.",
+   "tags": [
+    "ai",
+    "image"
+   ],
+   "found": "2026-12-30",
+   "stars": 135343
+  },
+  {
+   "title": "PaddlePaddle/PaddleOCR",
+   "url": "https://github.com/PaddlePaddle/PaddleOCR",
+   "topic": "AI Image & Video",
+   "source": "GitHub",
+   "via": "ai image",
+   "desc": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+…",
+   "tags": [
+    "ai",
+    "image"
+   ],
+   "found": "2026-12-30",
+   "stars": 95203
+  }
+ ]
+}

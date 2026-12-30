@@ -1,9 +1,9 @@
 {
  "updated": "2026-12-30",
- "count": 35,
+ "count": 47,
  "last_run": {
   "date": "2026-12-30",
-  "added": 35
+  "added": 47
  },
  "note": "Links added by scripts/find_similar.py from Hacker News, GitHub and Dev.to, using the bookmark interests.",
  "findings": [
@@ -98,6 +98,15 @@
    "stars": 166924
   },
   {
+   "url": "https://github.com/langgenius/dify",
+   "title": "langgenius/dify",
+   "topic": "AI Coding & Agents",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from…",
+   "stars": 163989
+  },
+  {
    "url": "https://github.com/Comfy-Org/ComfyUI",
    "title": "Comfy-Org/ComfyUI",
    "topic": "Local & Private AI",
@@ -116,6 +125,15 @@
    "stars": 151448
   },
   {
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "title": "debpalash/VoiceStudio",
+   "topic": "AI Image & Video",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646…",
+   "stars": 138231
+  },
+  {
    "url": "https://github.com/JuliusBrussee/caveman",
    "title": "JuliusBrussee/caveman",
    "topic": "Local & Private AI",
@@ -125,6 +143,15 @@
    "stars": 129556
   },
   {
+   "url": "https://github.com/ChatGPTNextWeb/NextChat",
+   "title": "ChatGPTNextWeb/NextChat",
+   "topic": "AI Chat & Characters",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Zero-config AI chat assistant. No API key needed sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more.…",
+   "stars": 88966
+  },
+  {
    "url": "https://github.com/Mintplex-Labs/anything-llm",
    "title": "Mintplex-Labs/anything-llm",
    "topic": "Local & Private AI",
@@ -132,6 +159,15 @@
    "found": "2026-12-30",
    "desc": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience.",
    "stars": 69794
+  },
+  {
+   "url": "https://github.com/openinterpreter/openinterpreter",
+   "title": "openinterpreter/openinterpreter",
+   "topic": "Local & Private AI",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or…",
+   "stars": 69159
   },
   {
    "url": "https://github.com/bradtraversy/design-resources-for-developers",
@@ -177,6 +213,15 @@
    "found": "2026-12-30",
    "desc": "A collection of samples to discuss and showcase different architectural tools and patterns for Android apps.",
    "stars": 45939
+  },
+  {
+   "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+   "title": "JCodesMore/ai-website-cloner-template",
+   "topic": "Dev & GitHub",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Clone any website with one command using AI coding agents.",
+   "stars": 41675
   },
   {
    "url": "https://github.com/CorentinTh/it-tools",
@@ -242,6 +287,15 @@
    "stars": 32238
   },
   {
+   "url": "https://github.com/iBotPeaches/Apktool",
+   "title": "iBotPeaches/Apktool",
+   "topic": "Free Tools",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "A tool for reverse engineering Android apk files.",
+   "stars": 27757
+  },
+  {
    "url": "https://github.com/processing/p5.js",
    "title": "processing/p5.js",
    "topic": "Learning",
@@ -258,6 +312,42 @@
    "found": "2026-12-30",
    "desc": "Private, fast, and honest web browser.",
    "stars": 24479
+  },
+  {
+   "url": "https://github.com/ImranR98/Obtainium",
+   "title": "ImranR98/Obtainium",
+   "topic": "Privacy & Security",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Get Android app updates straight from the source.",
+   "stars": 23293
+  },
+  {
+   "url": "https://github.com/allinurl/goaccess",
+   "title": "allinurl/goaccess",
+   "topic": "Everyday & Browser",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser.",
+   "stars": 21248
+  },
+  {
+   "url": "https://github.com/datawhalechina/easy-vibe",
+   "title": "datawhalechina/easy-vibe",
+   "topic": "Learning",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Vibe Coding First Course For AI Product Builders.",
+   "stars": 20762
+  },
+  {
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "title": "0x0funky/agent-sprite-forge",
+   "topic": "Games & Fun",
+   "source": "GitHub",
+   "found": "2026-12-30",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "stars": 14507
   },
   {
    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
@@ -318,6 +408,26 @@
    "desc": "How to make real pixel art games with AI.",
    "points": 253,
    "comments": 172
+  },
+  {
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "topic": "AI Coding & Agents",
+   "source": "Hacker News",
+   "found": "2026-12-30",
+   "desc": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.",
+   "points": 221,
+   "comments": 110
+  },
+  {
+   "url": "https://cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+   "title": "London's facial recognition cameras blur the lines between security and privacy",
+   "topic": "Privacy & Security",
+   "source": "Hacker News",
+   "found": "2026-12-30",
+   "desc": "It seems like a typical winter day just before Christmas in West End. But amid the shoppers, the police are deploying controversial new technology.",
+   "points": 192,
+   "comments": 210
   },
   {
    "url": "https://github.com/rokartur/rscode",
