@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Radar job: find fresh links that match the bookmark interests.
+"""Radar job: read my interests from the bookmarks, find fresh links that match
+them on Hacker News and GitHub, and add the good ones to the bookmark store
+(data/curated.json). Links that are already saved (or close to one) are never
+added again.
 
-Sources: Hacker News (Algolia API) and GitHub search API. No API key is needed
-for HN; GITHUB_TOKEN is used for GitHub when present.
-Findings are appended to site/data/findings.json.
+Run with --dry-run to print what would be added without saving it.
 """
+import argparse
+import html
 import json
 import os
 import re
@@ -12,41 +15,36 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BOOKMARKS = os.path.join(ROOT, "site", "data", "bookmarks.json")
-FINDINGS = os.path.join(ROOT, "site", "data", "findings.json")
+CURATED = os.path.join(ROOT, "data", "curated.json")
 TODAY = datetime.now(timezone.utc)
-MAX_FINDINGS = 90
-MAX_NEW_PER_RUN = 14
-MAX_PER_TOPIC = 3
+DATE = TODAY.strftime("%Y-%m-%d")
+MAX_NEW_PER_RUN = 12
+MAX_PER_CAT = 2
+MAX_PER_CAT_SOURCE = 1
 
-TOPICS = [
-    {"name": "Local & Private AI", "hn": ["local llm", "offline ai", "on-device model"], "gh": ["local llm", "offline ai"]},
-    {"name": "AI Coding Agents", "hn": ["coding agent", "claude code", "agent skill"], "gh": ["ai agent", "coding agent"]},
-    {"name": "AI Image & Video", "hn": ["open source ai image", "text to video"], "gh": ["text to video", "image generation"]},
-    {"name": "Privacy & Security", "hn": ["privacy tool", "osint", "passkey"], "gh": ["privacy tools", "osint"]},
-    {"name": "Free Tools", "hn": ["browser tools", "free online tools", "no signup"], "gh": ["online tools", "self-hosted"]},
-    {"name": "Dev & GitHub", "hn": ["open source alternative", "developer tool", "rust cli"], "gh": ["developer tools", "cli"]},
-    {"name": "Games & Fun", "hn": ["browser game", "indie game", "pixel art"], "gh": ["browser game", "pixel art"]},
-    {"name": "Android", "hn": ["android app", "f-droid", "android emulator"], "gh": ["android app", "android mod"]},
-    {"name": "Learning", "hn": ["system design", "free course", "interactive tutorial"], "gh": ["awesome list", "learning resources"]},
-]
-
-UA = {"User-Agent": "bookmark-radar/1.0 (+https://github.com/skln-kumar/bookmark-radar)", "Accept": "application/json"}
-STOP = {"a", "an", "the", "to", "of", "for", "and", "or", "in", "on", "with", "how", "make"}
-
-
-def relevant(query, text):
-    """Keep a result only when enough words of the query appear in its title/description."""
-    words = [w.strip("s") for w in re.findall(r"[a-z0-9]+", query.lower()) if w not in STOP]
-    if not words:
-        return True
-    hay = re.sub(r"[^a-z0-9]+", " ", (text or "").lower())
-    hits = sum(1 for w in words if w and w in hay)
-    return hits >= (len(words) + 1) // 2
-TRACK = re.compile(r"^(utm_.*|fbclid|gclid|igshid|si|ref|ocid|cgfrom|mcp_token)$")
+# Tags that say nothing about an interest. They are skipped when the radar
+# builds search queries from the bookmarks.
+GENERIC_TAGS = {"github", "directory", "awesome", "open-source"}
+# Tags that make a weak search partner (too broad on their own).
+WEAK_PARTNERS = {"ai", "fun", "api", "trending", "startpages", "macos", "windows"}
+BAD_HOSTS = (
+    "youtube.com", "youtu.be", "x.com", "twitter.com", "facebook.com",
+    "instagram.com", "tiktok.com", "reddit.com",
+)
+JUNK_PATH = re.compile(r"(privacy|terms|legal|cookies?|login|signin|sign-in)", re.I)
+STOP = {
+    "a", "an", "the", "to", "of", "for", "and", "or", "in", "on", "with",
+    "how", "make", "your", "you", "is", "are", "it", "that", "this", "my",
+    "from", "by", "at", "as", "new", "best", "app", "apps",
+}
+UA = {
+    "User-Agent": "bookmark-radar/1.1 (+https://github.com/skln-kumar/bookmark-radar)",
+    "Accept": "application/json",
+}
 
 
 def norm_url(u):
@@ -57,7 +55,67 @@ def norm_url(u):
     path = p.path.rstrip("/")
     if host == "github.com":
         path = "/".join(path.split("/")[:3])
-    return urllib.parse.urlunsplit(("https" if p.scheme in ("http", "https") else p.scheme, host, path, "", ""))
+    return urllib.parse.urlunsplit(("https", host, path, "", ""))
+
+
+def title_tokens(title):
+    return {w for w in re.findall(r"[a-z0-9]+", (title or "").lower()) if w not in STOP and len(w) > 1}
+
+
+def similar_titles(a, b):
+    """True when two titles use mostly the same words (near-duplicates)."""
+    ta, tb = title_tokens(a), title_tokens(b)
+    if not ta or not tb:
+        return False
+    common = len(ta & tb)
+    return common >= 3 and common / min(len(ta), len(tb)) >= 0.65
+
+
+def matches(query, text):
+    """True only when every word of the query is in the title/description."""
+    words = [w for w in re.findall(r"[a-z0-9]+", query.lower()) if w not in STOP]
+    if not words:
+        return False
+    tokens = set(re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).split())
+
+    def has(w):
+        return w in tokens or (w + "s") in tokens or (w.endswith("s") and w[:-1] in tokens)
+
+    return all(has(w) for w in words)
+
+
+def build_interests(curated):
+    """Read the interests from the hand-picked bookmarks: for each category,
+    take the tags that appear most often and pair the top tag with the next
+    ones to make search queries."""
+    counters = {}
+    for e in curated:
+        if isinstance(e.get("radar"), dict):
+            continue  # interests come from my own bookmarks, not from radar finds
+        tags = [t.strip().lower() for t in e.get("g", []) if t.strip()]
+        tags = [t for t in tags if t not in GENERIC_TAGS]
+        if tags:
+            counters.setdefault(e["c"], Counter()).update(tags)
+    interests = []
+    for cat, cnt in counters.items():
+        ranked = [t for t, _ in cnt.most_common(8)]
+        if len(ranked) < 2:
+            continue
+        head = ranked[0]
+        partners = [t for t in ranked[1:] if t not in WEAK_PARTNERS and t != head][:3]
+        if not partners:
+            partners = ranked[1:4]
+        queries = []
+        for t in partners:
+            q = f"{head} {t}"
+            if head == "ai":
+                q = f"{t} ai" if t in {"local", "offline", "private"} else f"ai {t}"
+            key = tuple(sorted(q.split()))
+            if all(tuple(sorted(old.split())) != key for old in queries):
+                queries.append(q)
+        if len(queries) >= 2:
+            interests.append({"name": cat, "queries": queries})
+    return interests
 
 
 def get_json(url, headers=None, tries=2):
@@ -90,20 +148,19 @@ def hn_search(query, since):
         if not u or not h.get("title"):
             continue
         out.append({
-            "title": h["title"].strip(),
+            "title": html.unescape(h["title"]).strip(),
             "url": u,
             "source": "Hacker News",
             "points": int(h.get("points") or 0),
             "comments": int(h.get("num_comments") or 0),
-            "published": (h.get("created_at") or "")[:10],
-            "hn_url": f"https://news.ycombinator.com/item?id={h.get('objectID')}",
+            "text": h["title"],
         })
     return out
 
 
 def gh_search(query, since_date):
     token = os.environ.get("GITHUB_TOKEN")
-    q = urllib.parse.quote(f"{query} stars:>150 pushed:>{since_date}")
+    q = urllib.parse.quote(f"{query} stars:>200 pushed:>{since_date}")
     url = f"https://api.github.com/search/repositories?q={q}&sort=stars&order=desc&per_page=8"
     hdr = {"Accept": "application/vnd.github+json"}
     if token:
@@ -114,83 +171,178 @@ def gh_search(query, since_date):
         if r.get("archived") or r.get("fork"):
             continue
         desc = (r.get("description") or "").strip()
+        topics = " ".join(r.get("topics") or [])
         out.append({
             "title": r["full_name"],
             "url": r["html_url"],
             "source": "GitHub",
             "stars": int(r.get("stargazers_count") or 0),
-            "published": (r.get("pushed_at") or "")[:10],
-            "repo_desc": desc[:180],
+            "desc": desc,
+            "text": f"{r['full_name']} {desc} {topics}",
         })
     return out
 
 
-def main():
-    marks = json.load(open(BOOKMARKS, encoding="utf-8"))
-    known_urls = {norm_url(b["url"]) for b in marks["bookmarks"]}
-    known_titles = {b["title"].strip().lower() for b in marks["bookmarks"]}
+def meta_description(url):
+    """Best-effort read of the page description for a Hacker News link."""
+    try:
+        req = urllib.request.Request(url, headers={
+            "User-Agent": UA["User-Agent"],
+            "Accept": "text/html,application/xhtml+xml",
+        })
+        with urllib.request.urlopen(req, timeout=8) as r:
+            ctype = (r.headers.get("Content-Type") or "").lower()
+            if "html" not in ctype:
+                return ""
+            charset = r.headers.get_content_charset() or "utf-8"
+            body = r.read(300000).decode(charset, "ignore")
+    except Exception:
+        return ""
+    best = ""
+    for tag in re.findall(r"<meta\b[^>]*>", body, re.I | re.S):
+        if not re.search(
+            r"(?:name|property)\s*=\s*[\"'](?:og:description|twitter:description|description)[\"']",
+            tag, re.I,
+        ):
+            continue
+        m = re.search(r"content\s*=\s*(\"([^\"]*)\"|'([^']*)')", tag, re.I | re.S)
+        if not m:
+            continue
+        value = m.group(2) if m.group(2) is not None else m.group(3)
+        text = re.sub(r"\s+", " ", html.unescape(value)).strip()
+        if re.search(r"og:description|twitter:description", tag, re.I) and len(text) >= 25:
+            return text
+        if not best and len(text) >= 25:
+            best = text
+    return best
 
-    existing = []
-    if os.path.exists(FINDINGS):
-        try:
-            existing = json.load(open(FINDINGS, encoding="utf-8")).get("findings", [])
-        except Exception:
-            existing = []
-    known_urls |= {norm_url(f["url"]) for f in existing}
-    known_titles |= {f["title"].strip().lower() for f in existing}
+
+def tidy_desc(text, limit=170):
+    text = re.sub(r"\s+", " ", html.unescape(text or "")).strip()
+    text = re.sub(r"^[^\w(]+", "", text)
+    # drop words that are not written in Latin letters (mixed-language repos)
+    text = " ".join(w for w in text.split() if all(ord(ch) < 128 for ch in w))
+    text = re.sub(r"\s+", " ", text).strip(" ,;:-")
+    if len(text) > limit:
+        text = text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+    if text and text[-1] not in ".!?…":
+        text += "."
+    return text
+
+
+def make_desc(c):
+    """A one-line note for a new link: the page/repo description when there is
+    one, otherwise a short factual fallback."""
+    q = c["via"]
+    if c["source"] == "GitHub":
+        desc = tidy_desc(c.get("desc"))
+        return desc if len(desc) >= 20 else f"Open-source project on GitHub with a focus on {q}."
+    desc = tidy_desc(meta_description(c["url"]))
+    if len(desc) >= 25:
+        return desc
+    return f"Popular link on Hacker News about {q}, with {c['points']} points."
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--dry-run", action="store_true", help="print new links but do not save them")
+    args = ap.parse_args()
+
+    curated = json.load(open(CURATED, encoding="utf-8"))
+    interests = build_interests(curated)
+    if not interests:
+        print("Radar: no interests found in the bookmarks")
+        return
+
+    known_urls = {norm_url(e["u"]) for e in curated}
+    known_titles = [e["t"] for e in curated]
 
     since_ts = int((TODAY - timedelta(days=21)).timestamp())
     since_date = (TODAY - timedelta(days=45)).strftime("%Y-%m-%d")
 
     candidates = []
-    for topic in TOPICS:
-        for q in topic["hn"]:
+    seen_q = set()
+    for topic in interests:
+        for q in topic["queries"]:
+            key = "hn:" + q
+            if key in seen_q:
+                continue
+            seen_q.add(key)
             for h in hn_search(q, since_ts):
                 h["topic"] = topic["name"]
                 h["via"] = q
                 h["score"] = min(h["points"], 300) / 60.0 + h["comments"] / 80.0
                 candidates.append(h)
-        for q in topic["gh"]:
+        for q in topic["queries"][:2]:
+            key = "gh:" + q
+            if key in seen_q:
+                continue
+            seen_q.add(key)
             for g in gh_search(q, since_date):
                 g["topic"] = topic["name"]
                 g["via"] = q
                 g["score"] = min(g["stars"], 30000) / 8000.0 + 1.0
                 candidates.append(g)
+            time.sleep(1.2)  # stay under the GitHub search rate limit
 
     candidates.sort(key=lambda c: -c["score"])
-    new, seen, per_topic = [], set(), {}
+    new, seen_urls, per_topic = [], set(), {}
     for c in candidates:
-        if per_topic.get(c["topic"], 0) >= MAX_PER_TOPIC:
+        key = (c["topic"], c["source"])
+        if per_topic.get(c["topic"], 0) >= MAX_PER_CAT or per_topic.get(key, 0) >= MAX_PER_CAT_SOURCE:
             continue
         nu = norm_url(c["url"])
-        tl = c["title"].strip().lower()
-        if not nu or nu in known_urls or nu in seen or tl in known_titles:
+        if not nu or nu in known_urls or nu in seen_urls:
             continue
         host = urllib.parse.urlsplit(c["url"]).netloc.lower()
-        if host.endswith("youtube.com") or host.endswith("x.com") or host.endswith("twitter.com"):
+        if host.startswith("www."):
+            host = host[4:]
+        if any(host == b or host.endswith("." + b) for b in BAD_HOSTS):
             continue
-        if not relevant(c["via"], c["title"] + " " + c.get("repo_desc", "")):
+        if JUNK_PATH.search(urllib.parse.urlsplit(c["url"]).path or ""):
             continue
-        seen.add(nu)
+        if not matches(c["via"], c["text"]):
+            continue
+        if any(similar_titles(c["title"], t) for t in known_titles) or \
+                any(similar_titles(c["title"], n["title"]) for n in new):
+            continue
+        seen_urls.add(nu)
         per_topic[c["topic"]] = per_topic.get(c["topic"], 0) + 1
-        c["id"] = f"f{abs(hash(nu)) % 10**8:08d}"
-        c["found"] = TODAY.strftime("%Y-%m-%d")
+        per_topic[key] = per_topic.get(key, 0) + 1
+        c["tags"] = sorted(set(re.findall(r"[a-z0-9]+", c["via"].lower())))
+        c["desc"] = make_desc(c)
+        c["radar"] = {"src": c["source"], "found": DATE}
+        for k in ("points", "comments", "stars"):
+            if k in c:
+                c["radar"][k] = c[k]
         new.append(c)
         if len(new) >= MAX_NEW_PER_RUN:
             break
 
-    findings = existing + new
-    findings = findings[-MAX_FINDINGS:]
-    payload = {
-        "updated": TODAY.strftime("%Y-%m-%d"),
-        "note": "Links found automatically by scripts/find_similar.py from Hacker News and GitHub.",
-        "findings": findings,
-    }
-    os.makedirs(os.path.dirname(FINDINGS), exist_ok=True)
-    with open(FINDINGS, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=1)
+    if not new:
+        print(f"Radar: {len(candidates)} candidates, 0 new links")
+        return
+
+    if args.dry_run:
+        for c in new:
+            print(f"DRY [{c['topic']}] {c['via']} | {c['title']} | {c['url']}\n    {c['desc']}")
+        print(f"Radar: {len(candidates)} candidates, {len(new)} would be added")
+        return
+
+    for c in new:
+        curated.append({
+            "u": c["url"],
+            "t": c["title"],
+            "c": c["topic"],
+            "d": c["desc"],
+            "g": c["tags"],
+            "s": ["Radar"],
+            "radar": c["radar"],
+        })
+    with open(CURATED, "w", encoding="utf-8") as f:
+        json.dump(curated, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print(f"Radar: {len(candidates)} candidates, {len(new)} new findings, {len(findings)} kept")
+    print(f"Radar: {len(candidates)} candidates, {len(new)} new links added, {len(curated)} bookmarks now")
 
 
 if __name__ == "__main__":

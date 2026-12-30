@@ -1,58 +1,58 @@
 {
  "generated": "2026-12-30",
- "count": 178,
+ "count": 213,
  "categories": [
   {
    "name": "Free Tools",
-   "count": 26
-  },
-  {
-   "name": "AI Chat & Characters",
-   "count": 23
+   "count": 30
   },
   {
    "name": "AI Coding & Agents",
+   "count": 27
+  },
+  {
+   "name": "AI Chat & Characters",
+   "count": 24
+  },
+  {
+   "name": "Local & Private AI",
    "count": 20
   },
   {
    "name": "AI Image & Video",
-   "count": 15
+   "count": 17
+  },
+  {
+   "name": "Dev & GitHub",
+   "count": 16
+  },
+  {
+   "name": "Games & Fun",
+   "count": 16
   },
   {
    "name": "Shopping & Travel",
    "count": 15
   },
   {
-   "name": "Dev & GitHub",
-   "count": 13
+   "name": "Privacy & Security",
+   "count": 12
   },
   {
-   "name": "Games & Fun",
-   "count": 13
-  },
-  {
-   "name": "Local & Private AI",
-   "count": 13
+   "name": "Everyday & Browser",
+   "count": 10
   },
   {
    "name": "Streaming & Media",
    "count": 10
   },
   {
-   "name": "Everyday & Browser",
+   "name": "Creative & Design",
    "count": 9
   },
   {
-   "name": "Privacy & Security",
-   "count": 8
-  },
-  {
-   "name": "Creative & Design",
-   "count": 7
-  },
-  {
    "name": "Learning",
-   "count": 6
+   "count": 7
   }
  ],
  "bookmarks": [
@@ -66,9 +66,6 @@
    "tags": [
     "browser",
     "privacy"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -81,9 +78,6 @@
    "tags": [
     "social",
     "mastodon"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -96,9 +90,6 @@
    "tags": [
     "forum",
     "community"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -111,9 +102,6 @@
    "tags": [
     "news",
     "india"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -127,9 +115,6 @@
     "travel",
     "flights",
     "hotels"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -142,9 +127,6 @@
    "tags": [
     "shopping",
     "india"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -157,9 +139,6 @@
    "tags": [
     "shopping",
     "fashion"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -172,9 +151,6 @@
    "tags": [
     "shopping",
     "beauty"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -187,9 +163,6 @@
    "tags": [
     "radio",
     "music"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -201,9 +174,6 @@
    "cat": "Shopping & Travel",
    "tags": [
     "shopping"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -216,9 +186,6 @@
    "tags": [
     "shopping",
     "games"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -231,9 +198,6 @@
    "tags": [
     "travel",
     "flights"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -246,9 +210,6 @@
    "tags": [
     "travel",
     "hotels"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -262,9 +223,6 @@
     "travel",
     "flights",
     "hotels"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -277,9 +235,6 @@
    "tags": [
     "travel",
     "reviews"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -292,9 +247,6 @@
    "tags": [
     "travel",
     "tours"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -306,9 +258,6 @@
    "cat": "Everyday & Browser",
    "tags": [
     "browser"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -320,9 +269,6 @@
    "cat": "Everyday & Browser",
    "tags": [
     "email"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -335,9 +281,6 @@
    "tags": [
     "games",
     "arcade"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -351,9 +294,6 @@
     "ai",
     "roleplay",
     "perchance"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -367,9 +307,6 @@
     "ai",
     "writing",
     "perchance"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -383,9 +320,6 @@
     "ai",
     "roleplay",
     "perchance"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -399,9 +333,6 @@
     "ai",
     "directory",
     "perchance"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -414,9 +345,6 @@
    "tags": [
     "directory",
     "perchance"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -429,9 +357,6 @@
    "tags": [
     "games",
     "casual"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -445,10 +370,6 @@
     "ai",
     "roleplay",
     "perchance"
-   ],
-   "sources": [
-    "Vivaldi",
-    "Brave"
    ]
   },
   {
@@ -462,9 +383,6 @@
     "ai",
     "roleplay",
     "perchance"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -478,9 +396,6 @@
     "ai",
     "image",
     "perchance"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -494,9 +409,6 @@
     "ai",
     "roleplay",
     "perchance"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -511,9 +423,6 @@
     "ai",
     "agents",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -526,9 +435,6 @@
    "tags": [
     "ai",
     "chat"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -541,9 +447,6 @@
    "tags": [
     "games",
     "arcade"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -557,9 +460,6 @@
     "ai",
     "image",
     "video"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -573,9 +473,6 @@
     "ai",
     "games",
     "3d"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -589,9 +486,6 @@
     "directory",
     "privacy",
     "tools"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -606,9 +500,6 @@
     "ai",
     "agents",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -622,9 +513,6 @@
     "android",
     "open-source",
     "apps"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -637,9 +525,6 @@
    "tags": [
     "open-source",
     "directory"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -652,9 +537,6 @@
    "tags": [
     "github",
     "trending"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -668,9 +550,6 @@
     "android",
     "mods",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -683,9 +562,6 @@
    "tags": [
     "android",
     "tools"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -699,9 +575,6 @@
     "react",
     "charts",
     "open-source"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -714,9 +587,6 @@
    "tags": [
     "movies",
     "streaming"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -729,9 +599,6 @@
    "tags": [
     "ai",
     "video"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -746,9 +613,6 @@
     "agents",
     "research",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -763,9 +627,6 @@
     "offline",
     "local",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -780,9 +641,6 @@
     "agents",
     "local",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -796,9 +654,6 @@
     "ai",
     "local",
     "agents"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -812,9 +667,6 @@
     "ai",
     "local",
     "docs"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -827,9 +679,6 @@
    "tags": [
     "ai",
     "characters"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -843,9 +692,6 @@
     "ai",
     "benchmarks",
     "local"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -859,9 +705,6 @@
     "ai",
     "agents",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -875,9 +718,6 @@
     "ai",
     "chat",
     "tools"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -891,9 +731,6 @@
     "ai",
     "api",
     "docs"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -907,9 +744,6 @@
     "ai",
     "characters",
     "chat"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -923,9 +757,6 @@
     "ai",
     "characters",
     "chat"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -939,9 +770,6 @@
     "ai",
     "characters",
     "chat"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -954,9 +782,6 @@
    "tags": [
     "office",
     "tools"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -971,9 +796,6 @@
     "android",
     "local",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -987,9 +809,6 @@
     "ai",
     "android",
     "open-source"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1004,9 +823,6 @@
     "terminal",
     "agents",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1020,9 +836,6 @@
     "ai",
     "characters",
     "chat"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1035,9 +848,6 @@
    "tags": [
     "movies",
     "streaming"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1050,9 +860,6 @@
    "tags": [
     "ai",
     "api"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1066,9 +873,6 @@
     "github",
     "directory",
     "ai"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1081,9 +885,6 @@
    "tags": [
     "tools",
     "privacy"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1098,9 +899,6 @@
     "privacy",
     "scanner",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1114,9 +912,6 @@
     "github",
     "awesome",
     "learning"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1129,9 +924,6 @@
    "tags": [
     "ai",
     "video"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1145,9 +937,6 @@
     "ai",
     "games",
     "roleplay"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1162,9 +951,6 @@
     "offline",
     "local",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1177,9 +963,6 @@
    "tags": [
     "games",
     "browser"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1193,9 +976,6 @@
     "security",
     "passkeys",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1210,9 +990,6 @@
     "coding",
     "gemini",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1227,9 +1004,6 @@
     "ai",
     "pentest",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1244,9 +1018,6 @@
     "image",
     "video",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1260,9 +1031,6 @@
     "ai",
     "image",
     "video"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1277,9 +1045,6 @@
     "image",
     "video",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1293,9 +1058,6 @@
     "ai",
     "prompts",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1310,9 +1072,6 @@
     "security",
     "self-hosted",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1325,9 +1084,6 @@
    "tags": [
     "osint",
     "security"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1342,9 +1098,6 @@
     "copilot",
     "meetings",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1358,9 +1111,6 @@
     "ai",
     "models",
     "reference"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1373,9 +1123,6 @@
    "tags": [
     "tools",
     "utilities"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1389,9 +1136,6 @@
     "prototyping",
     "design",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1404,9 +1148,6 @@
    "tags": [
     "ai",
     "image"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1419,9 +1160,6 @@
    "tags": [
     "movies",
     "streaming"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1435,9 +1173,6 @@
     "android",
     "dex",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1451,9 +1186,6 @@
     "ai",
     "agents",
     "team"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1467,9 +1199,6 @@
     "ai",
     "agents",
     "rust"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1484,9 +1213,6 @@
     "agents",
     "rust",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1500,9 +1226,6 @@
     "ai",
     "chat",
     "privacy"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1515,9 +1238,6 @@
    "tags": [
     "ai",
     "pricing"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1532,9 +1252,6 @@
     "local",
     "inference",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1548,9 +1265,6 @@
     "directory",
     "ai",
     "tools"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1563,9 +1277,6 @@
    "tags": [
     "tools",
     "privacy"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1579,9 +1290,6 @@
     "system-design",
     "coding",
     "learning"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1594,9 +1302,6 @@
    "tags": [
     "courses",
     "learning"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1609,9 +1314,6 @@
    "tags": [
     "coding",
     "courses"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1625,9 +1327,6 @@
     "downloads",
     "windows",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1642,9 +1341,6 @@
     "ai",
     "games",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1658,9 +1354,6 @@
     "pdf",
     "open-source",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1673,9 +1366,6 @@
    "tags": [
     "ai",
     "image"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1689,9 +1379,6 @@
     "minecraft",
     "games",
     "open-source"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1705,9 +1392,6 @@
     "history",
     "india",
     "timeline"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1721,9 +1405,6 @@
     "windows",
     "utilities",
     "open-source"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1738,9 +1419,6 @@
     "agents",
     "video",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1755,9 +1433,6 @@
     "ai",
     "webgpu",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1771,9 +1446,6 @@
     "ai",
     "agents",
     "social"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1787,9 +1459,6 @@
     "games",
     "ai",
     "creative"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1803,9 +1472,6 @@
     "image",
     "fun",
     "websim"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1819,9 +1485,6 @@
     "ai",
     "free",
     "list"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1836,9 +1499,6 @@
     "agents",
     "rust",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1852,9 +1512,6 @@
     "art",
     "webgpu",
     "fun"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1868,9 +1525,6 @@
     "art",
     "webgpu",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1884,9 +1538,6 @@
     "android",
     "emulator",
     "github"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1900,9 +1551,6 @@
     "directory",
     "streaming",
     "media"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1916,9 +1564,6 @@
     "directory",
     "free",
     "tools"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1931,9 +1576,6 @@
    "tags": [
     "directory",
     "tools"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1947,9 +1589,6 @@
     "directory",
     "streaming",
     "movies"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1963,9 +1602,6 @@
     "games",
     "indie",
     "incremental"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1978,9 +1614,6 @@
    "tags": [
     "games",
     "indie"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -1994,9 +1627,6 @@
     "travel",
     "flights",
     "hotels"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -2009,9 +1639,6 @@
    "tags": [
     "travel",
     "reviews"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -2024,9 +1651,6 @@
    "tags": [
     "travel",
     "flights"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -2039,9 +1663,6 @@
    "tags": [
     "shopping",
     "india"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -2054,10 +1675,6 @@
    "tags": [
     "ai",
     "chat"
-   ],
-   "sources": [
-    "Vivaldi",
-    "Brave"
    ]
   },
   {
@@ -2071,10 +1688,6 @@
     "macos",
     "awesome",
     "apps"
-   ],
-   "sources": [
-    "Vivaldi",
-    "Brave"
    ]
   },
   {
@@ -2088,10 +1701,6 @@
     "ai",
     "roleplay",
     "perchance"
-   ],
-   "sources": [
-    "Vivaldi",
-    "Brave"
    ]
   },
   {
@@ -2105,10 +1714,6 @@
     "ai",
     "chat",
     "perchance"
-   ],
-   "sources": [
-    "Vivaldi",
-    "Brave"
    ]
   },
   {
@@ -2121,9 +1726,6 @@
    "tags": [
     "ai",
     "characters"
-   ],
-   "sources": [
-    "Vivaldi"
    ]
   },
   {
@@ -2138,9 +1740,6 @@
     "video",
     "macos",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2155,9 +1754,6 @@
     "local",
     "awesome",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2172,9 +1768,6 @@
     "agents",
     "cli",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2188,9 +1781,6 @@
     "data",
     "reading",
     "apps"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2205,9 +1795,6 @@
     "framework",
     "python",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2222,9 +1809,6 @@
     "coding",
     "agents",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2239,9 +1823,6 @@
     "offline",
     "editor",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2255,9 +1836,6 @@
     "ai",
     "video",
     "editor"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2271,9 +1849,6 @@
     "open-source",
     "community",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2287,9 +1862,6 @@
     "security",
     "hackers",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2304,9 +1876,6 @@
     "local",
     "memory",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2320,9 +1889,6 @@
     "downloads",
     "windows",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2337,9 +1903,6 @@
     "coding",
     "reverse-engineering",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2353,9 +1916,6 @@
     "github",
     "open-source",
     "beginners"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2370,9 +1930,6 @@
     "retro",
     "launcher",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2386,9 +1943,6 @@
     "osint",
     "directory",
     "startpages"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2402,9 +1956,6 @@
     "ai",
     "directory",
     "startpages"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2418,9 +1969,6 @@
     "tools",
     "directory",
     "startpages"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2434,9 +1982,6 @@
     "osint",
     "directory",
     "startpages"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2449,9 +1994,6 @@
    "tags": [
     "directory",
     "startpages"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2466,9 +2008,6 @@
     "awesome",
     "directory",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2483,9 +2022,6 @@
     "ai",
     "open-source",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2498,9 +2034,6 @@
    "tags": [
     "ai",
     "directory"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2515,9 +2048,6 @@
     "local",
     "training",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2530,9 +2060,6 @@
    "tags": [
     "games",
     "tower-defense"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2546,9 +2073,6 @@
     "awesome",
     "open-source",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2560,9 +2084,6 @@
    "cat": "Everyday & Browser",
    "tags": [
     "forum"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2575,9 +2096,6 @@
    "tags": [
     "media",
     "releases"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2591,9 +2109,6 @@
     "open-source",
     "directory",
     "alternatives"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2606,9 +2121,6 @@
    "tags": [
     "movies",
     "streaming"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2622,9 +2134,6 @@
     "movies",
     "streaming",
     "anime"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2638,9 +2147,6 @@
     "ai",
     "video",
     "playground"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2653,9 +2159,6 @@
    "tags": [
     "movies",
     "torrents"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2668,9 +2171,6 @@
    "tags": [
     "movies",
     "streaming"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2684,9 +2184,6 @@
     "github",
     "dev",
     "cloud"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2700,9 +2197,6 @@
     "ai",
     "api",
     "uncensored"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2715,9 +2209,6 @@
    "tags": [
     "games",
     "browser"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2731,9 +2222,6 @@
     "ai",
     "image",
     "video"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2747,9 +2235,6 @@
     "ai",
     "chat",
     "uncensored"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2762,9 +2247,6 @@
    "tags": [
     "reading",
     "tools"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2778,9 +2260,6 @@
     "ai",
     "api",
     "router"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2793,9 +2272,6 @@
    "tags": [
     "ai",
     "api"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2809,9 +2285,6 @@
     "github",
     "automation",
     "instagram"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2824,9 +2297,6 @@
    "tags": [
     "ai",
     "chat"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2841,9 +2311,6 @@
     "agents",
     "rust",
     "github"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2857,9 +2324,6 @@
     "map",
     "live",
     "data"
-   ],
-   "sources": [
-    "Brave"
    ]
   },
   {
@@ -2873,10 +2337,534 @@
     "reading",
     "books",
     "tools"
-   ],
-   "sources": [
-    "Brave"
    ]
+  },
+  {
+   "id": "b178",
+   "title": "Graphify-Labs/graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "domain": "github.com",
+   "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI…",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local",
+    "knowledge-graph",
+    "open-source"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b179",
+   "title": "JuliusBrussee/caveman",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "domain": "github.com",
+   "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local",
+    "llm",
+    "skills"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b180",
+   "title": "Mintplex-Labs/anything-llm",
+   "url": "https://github.com/Mintplex-Labs/anything-llm",
+   "domain": "github.com",
+   "desc": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local",
+    "self-hosted",
+    "chat"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b181",
+   "title": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "domain": "github.com",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "coding",
+    "skills"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b182",
+   "title": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "domain": "github.com",
+   "desc": "The agent that grows with you.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "coding"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b183",
+   "title": "mudler/LocalAI",
+   "url": "https://github.com/mudler/LocalAI",
+   "domain": "github.com",
+   "desc": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local",
+    "self-hosted",
+    "open-source"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b184",
+   "title": "LibreChat-AI/LibreChat",
+   "url": "https://github.com/LibreChat-AI/LibreChat",
+   "domain": "github.com",
+   "desc": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts…",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "chat",
+    "self-hosted",
+    "open-source"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b185",
+   "title": "khoj-ai/khoj",
+   "url": "https://github.com/khoj-ai/khoj",
+   "domain": "github.com",
+   "desc": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your…",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local",
+    "search",
+    "open-source"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b186",
+   "title": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "domain": "github.com",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "scraping",
+    "open-source"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b187",
+   "title": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "domain": "github.com",
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "coding"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b188",
+   "title": "msitarzewski/agency-agents",
+   "url": "https://github.com/msitarzewski/agency-agents",
+   "domain": "github.com",
+   "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert…",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "coding"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b189",
+   "title": "huggingface/diffusers",
+   "url": "https://github.com/huggingface/diffusers",
+   "domain": "github.com",
+   "desc": "Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "image",
+    "video",
+    "open-source"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b190",
+   "title": "lissy93/web-check",
+   "url": "https://github.com/lissy93/web-check",
+   "domain": "github.com",
+   "desc": "All-in-one OSINT tool for analysing any website.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "privacy",
+    "security",
+    "osint",
+    "tools"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b191",
+   "title": "jivoi/awesome-osint",
+   "url": "https://github.com/jivoi/awesome-osint",
+   "domain": "github.com",
+   "desc": "scream: A curated list of amazingly awesome OSINT.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "privacy",
+    "security",
+    "osint",
+    "awesome"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b192",
+   "title": "CorentinTh/it-tools",
+   "url": "https://github.com/CorentinTh/it-tools",
+   "domain": "github.com",
+   "desc": "Collection of handy online tools for developers, with great UX.",
+   "cat": "Free Tools",
+   "tags": [
+    "tools",
+    "github",
+    "utilities"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b193",
+   "title": "awesome-selfhosted/awesome-selfhosted",
+   "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+   "domain": "github.com",
+   "desc": "A list of Free Software network services and web applications which can be hosted on your own servers.",
+   "cat": "Free Tools",
+   "tags": [
+    "tools",
+    "self-hosted",
+    "open-source",
+    "awesome"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b194",
+   "title": "n8n-io/n8n",
+   "url": "https://github.com/n8n-io/n8n",
+   "domain": "github.com",
+   "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "cat": "Free Tools",
+   "tags": [
+    "tools",
+    "automation",
+    "ai",
+    "open-source"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b195",
+   "title": "bradtraversy/design-resources-for-developers",
+   "url": "https://github.com/bradtraversy/design-resources-for-developers",
+   "domain": "github.com",
+   "desc": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more.",
+   "cat": "Creative & Design",
+   "tags": [
+    "design",
+    "creative",
+    "github"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b196",
+   "title": "A proposal for a new KDE design system",
+   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system",
+   "domain": "thelibre.news",
+   "desc": "A proposal for a new KDE design system and styling refresh.",
+   "cat": "Creative & Design",
+   "tags": [
+    "design",
+    "kde",
+    "open-source"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b197",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "domain": "github.com",
+   "desc": "An open-source alternative to OpenAI Skydive.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "open-source",
+    "ai"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b198",
+   "title": "How to make real pixel art games with AI",
+   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+   "domain": "mopan.ai",
+   "desc": "How to make real pixel art games with AI.",
+   "cat": "Games & Fun",
+   "tags": [
+    "pixel-art",
+    "games",
+    "ai"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b199",
+   "title": "Pixel art for an incompetent artist",
+   "url": "https://jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist",
+   "domain": "jonashietala.se",
+   "desc": "A practical guide to pixel art for people who cannot draw.",
+   "cat": "Games & Fun",
+   "tags": [
+    "pixel-art",
+    "art",
+    "games"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b200",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+   "domain": "research.jfrog.com",
+   "desc": "Research on 4,000 malicious agent skills on skills.sh that install a Windows infostealer.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "security",
+    "agents",
+    "malware"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b201",
+   "title": "RScode: A VSCode Clone in Rust",
+   "url": "https://github.com/rokartur/rscode",
+   "domain": "github.com",
+   "desc": "A VS Code clone written in Rust.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "rust",
+    "editor",
+    "open-source"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b202",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+   "domain": "mlq.ai",
+   "desc": "Popular link on Hacker News about ai agents, with 707 points.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "agents",
+    "ai"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b203",
+   "title": "phaserjs/phaser",
+   "url": "https://github.com/phaserjs/phaser",
+   "domain": "github.com",
+   "desc": "Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.",
+   "cat": "Games & Fun",
+   "tags": [
+    "browser",
+    "games"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b204",
+   "title": "f/prompts.chat",
+   "url": "https://github.com/f/prompts.chat",
+   "domain": "github.com",
+   "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source self-host for your organization with complete privacy.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b205",
+   "title": "android/architecture-samples",
+   "url": "https://github.com/android/architecture-samples",
+   "domain": "github.com",
+   "desc": "A collection of samples to discuss and showcase different architectural tools and patterns for Android apps.",
+   "cat": "Free Tools",
+   "tags": [
+    "android",
+    "tools"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b206",
+   "title": "harry0703/MoneyPrinterTurbo",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "domain": "github.com",
+   "desc": "AI HD short videos from a topic or keyword with an automated AI workflow.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b207",
+   "title": "Significant-Gravitas/AutoGPT",
+   "url": "https://github.com/Significant-Gravitas/AutoGPT",
+   "domain": "github.com",
+   "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "agents",
+    "ai"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b208",
+   "title": "zhaoxuya520/reverse-skill",
+   "url": "https://github.com/zhaoxuya520/reverse-skill",
+   "domain": "github.com",
+   "desc": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving…",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "ai",
+    "engineering",
+    "reverse"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b209",
+   "title": "Comfy-Org/ComfyUI",
+   "url": "https://github.com/Comfy-Org/ComfyUI",
+   "domain": "github.com",
+   "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b210",
+   "title": "mukul975/Anthropic-Cybersecurity-Skills",
+   "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+   "domain": "github.com",
+   "desc": "817 structured cybersecurity skills for AI agents Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud)…",
+   "cat": "Privacy & Security",
+   "tags": [
+    "osint",
+    "security"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b211",
+   "title": "processing/p5.js",
+   "url": "https://github.com/processing/p5.js",
+   "domain": "github.com",
+   "desc": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on…",
+   "cat": "Learning",
+   "tags": [
+    "coding",
+    "learning"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
+  },
+  {
+   "id": "b212",
+   "title": "imputnet/helium",
+   "url": "https://github.com/imputnet/helium",
+   "domain": "github.com",
+   "desc": "Private, fast, and honest web browser.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "browser",
+    "privacy"
+   ],
+   "radar": true,
+   "found": "2026-12-30"
   }
  ]
 }

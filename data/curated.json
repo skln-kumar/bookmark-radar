@@ -2086,5 +2086,679 @@
   "s": [
    "Brave"
   ]
+ },
+ {
+  "u": "https://github.com/Graphify-Labs/graphify",
+  "t": "Graphify-Labs/graphify",
+  "c": "Local & Private AI",
+  "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI…",
+  "g": [
+   "ai",
+   "local",
+   "knowledge-graph",
+   "open-source"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 166924
+  }
+ },
+ {
+  "u": "https://github.com/JuliusBrussee/caveman",
+  "t": "JuliusBrussee/caveman",
+  "c": "Local & Private AI",
+  "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+  "g": [
+   "ai",
+   "local",
+   "llm",
+   "skills"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 129556
+  }
+ },
+ {
+  "u": "https://github.com/Mintplex-Labs/anything-llm",
+  "t": "Mintplex-Labs/anything-llm",
+  "c": "Local & Private AI",
+  "d": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience.",
+  "g": [
+   "ai",
+   "local",
+   "self-hosted",
+   "chat"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 69794
+  }
+ },
+ {
+  "u": "https://github.com/obra/superpowers",
+  "t": "obra/superpowers",
+  "c": "AI Coding & Agents",
+  "d": "An agentic skills framework & software development methodology that works.",
+  "g": [
+   "ai",
+   "agents",
+   "coding",
+   "skills"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 345868
+  }
+ },
+ {
+  "u": "https://github.com/NousResearch/hermes-agent",
+  "t": "NousResearch/hermes-agent",
+  "c": "AI Coding & Agents",
+  "d": "The agent that grows with you.",
+  "g": [
+   "ai",
+   "agents",
+   "coding"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 277921
+  }
+ },
+ {
+  "u": "https://github.com/mudler/LocalAI",
+  "t": "mudler/LocalAI",
+  "c": "Local & Private AI",
+  "d": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+  "g": [
+   "ai",
+   "local",
+   "self-hosted",
+   "open-source"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 51241
+  }
+ },
+ {
+  "u": "https://github.com/LibreChat-AI/LibreChat",
+  "t": "LibreChat-AI/LibreChat",
+  "c": "Local & Private AI",
+  "d": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts…",
+  "g": [
+   "ai",
+   "chat",
+   "self-hosted",
+   "open-source"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 48764
+  }
+ },
+ {
+  "u": "https://github.com/khoj-ai/khoj",
+  "t": "khoj-ai/khoj",
+  "c": "Local & Private AI",
+  "d": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your…",
+  "g": [
+   "ai",
+   "local",
+   "search",
+   "open-source"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 38572
+  }
+ },
+ {
+  "u": "https://github.com/firecrawl/firecrawl",
+  "t": "firecrawl/firecrawl",
+  "c": "AI Coding & Agents",
+  "d": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "g": [
+   "ai",
+   "agents",
+   "scraping",
+   "open-source"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 225900
+  }
+ },
+ {
+  "u": "https://github.com/DietrichGebert/ponytail",
+  "t": "DietrichGebert/ponytail",
+  "c": "AI Coding & Agents",
+  "d": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+  "g": [
+   "ai",
+   "agents",
+   "coding"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 222352
+  }
+ },
+ {
+  "u": "https://github.com/msitarzewski/agency-agents",
+  "t": "msitarzewski/agency-agents",
+  "c": "AI Coding & Agents",
+  "d": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert…",
+  "g": [
+   "ai",
+   "agents",
+   "coding"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 179089
+  }
+ },
+ {
+  "u": "https://github.com/huggingface/diffusers",
+  "t": "huggingface/diffusers",
+  "c": "AI Image & Video",
+  "d": "Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
+  "g": [
+   "ai",
+   "image",
+   "video",
+   "open-source"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 35212
+  }
+ },
+ {
+  "u": "https://github.com/lissy93/web-check",
+  "t": "lissy93/web-check",
+  "c": "Privacy & Security",
+  "d": "All-in-one OSINT tool for analysing any website.",
+  "g": [
+   "privacy",
+   "security",
+   "osint",
+   "tools"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 35968
+  }
+ },
+ {
+  "u": "https://github.com/jivoi/awesome-osint",
+  "t": "jivoi/awesome-osint",
+  "c": "Privacy & Security",
+  "d": "scream: A curated list of amazingly awesome OSINT.",
+  "g": [
+   "privacy",
+   "security",
+   "osint",
+   "awesome"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 32238
+  }
+ },
+ {
+  "u": "https://github.com/CorentinTh/it-tools",
+  "t": "CorentinTh/it-tools",
+  "c": "Free Tools",
+  "d": "Collection of handy online tools for developers, with great UX.",
+  "g": [
+   "tools",
+   "github",
+   "utilities"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 41632
+  }
+ },
+ {
+  "u": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+  "t": "awesome-selfhosted/awesome-selfhosted",
+  "c": "Free Tools",
+  "d": "A list of Free Software network services and web applications which can be hosted on your own servers.",
+  "g": [
+   "tools",
+   "self-hosted",
+   "open-source",
+   "awesome"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 351476
+  }
+ },
+ {
+  "u": "https://github.com/n8n-io/n8n",
+  "t": "n8n-io/n8n",
+  "c": "Free Tools",
+  "d": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+  "g": [
+   "tools",
+   "automation",
+   "ai",
+   "open-source"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 216039
+  }
+ },
+ {
+  "u": "https://github.com/bradtraversy/design-resources-for-developers",
+  "t": "bradtraversy/design-resources-for-developers",
+  "c": "Creative & Design",
+  "d": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more.",
+  "g": [
+   "design",
+   "creative",
+   "github"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 67677
+  }
+ },
+ {
+  "u": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+  "t": "A proposal for a new KDE design system",
+  "c": "Creative & Design",
+  "d": "A proposal for a new KDE design system and styling refresh.",
+  "g": [
+   "design",
+   "kde",
+   "open-source"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Hacker News",
+   "found": "2026-12-30",
+   "points": 382,
+   "comments": 192
+  }
+ },
+ {
+  "u": "https://github.com/saadkamal/opensky",
+  "t": "Opensky – Open-source alternative to OpenAI Skydive",
+  "c": "Dev & GitHub",
+  "d": "An open-source alternative to OpenAI Skydive.",
+  "g": [
+   "open-source",
+   "ai"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Hacker News",
+   "found": "2026-12-30",
+   "points": 615,
+   "comments": 158
+  }
+ },
+ {
+  "u": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+  "t": "How to make real pixel art games with AI",
+  "c": "Games & Fun",
+  "d": "How to make real pixel art games with AI.",
+  "g": [
+   "pixel-art",
+   "games",
+   "ai"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Hacker News",
+   "found": "2026-12-30",
+   "points": 253,
+   "comments": 172
+  }
+ },
+ {
+  "u": "https://jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist",
+  "t": "Pixel art for an incompetent artist",
+  "c": "Games & Fun",
+  "d": "A practical guide to pixel art for people who cannot draw.",
+  "g": [
+   "pixel-art",
+   "art",
+   "games"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Hacker News",
+   "found": "2026-12-30",
+   "points": 276,
+   "comments": 141
+  }
+ },
+ {
+  "u": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+  "t": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+  "c": "Privacy & Security",
+  "d": "Research on 4,000 malicious agent skills on skills.sh that install a Windows infostealer.",
+  "g": [
+   "security",
+   "agents",
+   "malware"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Hacker News",
+   "found": "2026-12-30",
+   "points": 334,
+   "comments": 101
+  }
+ },
+ {
+  "u": "https://github.com/rokartur/rscode",
+  "t": "RScode: A VSCode Clone in Rust",
+  "c": "Dev & GitHub",
+  "d": "A VS Code clone written in Rust.",
+  "g": [
+   "rust",
+   "editor",
+   "open-source"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Hacker News",
+   "found": "2026-12-30",
+   "points": 188,
+   "comments": 155
+  }
+ },
+ {
+  "u": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+  "t": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+  "c": "AI Coding & Agents",
+  "d": "Popular link on Hacker News about ai agents, with 707 points.",
+  "g": [
+   "agents",
+   "ai"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Hacker News",
+   "found": "2026-12-30",
+   "points": 707,
+   "comments": 269
+  }
+ },
+ {
+  "u": "https://github.com/phaserjs/phaser",
+  "t": "phaserjs/phaser",
+  "c": "Games & Fun",
+  "d": "Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.",
+  "g": [
+   "browser",
+   "games"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 41241
+  }
+ },
+ {
+  "u": "https://github.com/f/prompts.chat",
+  "t": "f/prompts.chat",
+  "c": "AI Chat & Characters",
+  "d": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source self-host for your organization with complete privacy.",
+  "g": [
+   "ai",
+   "chat"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 181839
+  }
+ },
+ {
+  "u": "https://github.com/android/architecture-samples",
+  "t": "android/architecture-samples",
+  "c": "Free Tools",
+  "d": "A collection of samples to discuss and showcase different architectural tools and patterns for Android apps.",
+  "g": [
+   "android",
+   "tools"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 45939
+  }
+ },
+ {
+  "u": "https://github.com/harry0703/MoneyPrinterTurbo",
+  "t": "harry0703/MoneyPrinterTurbo",
+  "c": "AI Image & Video",
+  "d": "AI HD short videos from a topic or keyword with an automated AI workflow.",
+  "g": [
+   "ai",
+   "video"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 151448
+  }
+ },
+ {
+  "u": "https://github.com/Significant-Gravitas/AutoGPT",
+  "t": "Significant-Gravitas/AutoGPT",
+  "c": "AI Coding & Agents",
+  "d": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+  "g": [
+   "agents",
+   "ai"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 188828
+  }
+ },
+ {
+  "u": "https://github.com/zhaoxuya520/reverse-skill",
+  "t": "zhaoxuya520/reverse-skill",
+  "c": "Dev & GitHub",
+  "d": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving…",
+  "g": [
+   "ai",
+   "engineering",
+   "reverse"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 47018
+  }
+ },
+ {
+  "u": "https://github.com/Comfy-Org/ComfyUI",
+  "t": "Comfy-Org/ComfyUI",
+  "c": "Local & Private AI",
+  "d": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+  "g": [
+   "ai",
+   "local"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 153927
+  }
+ },
+ {
+  "u": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+  "t": "mukul975/Anthropic-Cybersecurity-Skills",
+  "c": "Privacy & Security",
+  "d": "817 structured cybersecurity skills for AI agents Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud)…",
+  "g": [
+   "osint",
+   "security"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 38377
+  }
+ },
+ {
+  "u": "https://github.com/processing/p5.js",
+  "t": "processing/p5.js",
+  "c": "Learning",
+  "d": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on…",
+  "g": [
+   "coding",
+   "learning"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 24659
+  }
+ },
+ {
+  "u": "https://github.com/imputnet/helium",
+  "t": "imputnet/helium",
+  "c": "Everyday & Browser",
+  "d": "Private, fast, and honest web browser.",
+  "g": [
+   "browser",
+   "privacy"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-30",
+   "stars": 24479
+  }
  }
 ]

@@ -41,12 +41,13 @@
       <div>
         <p class="kicker"><span class="pulse" aria-hidden="true"></span> Radar finds</p>
         <h2>Found for me, <em>every day.</em></h2>
-        <p class="sub">A scheduled job reads my bookmark topics, searches Hacker News and GitHub for fresh pages with similar content, and drops the best ones here. It runs daily and never repeats a link.</p>
+        <p class="sub">A scheduled job reads my interests from the bookmarks below, searches Hacker News and GitHub for fresh pages with similar content, and adds the best ones to the list. It runs daily and never adds a link that is already saved.</p>
       </div>
     </div>
-    <div class="chips radar-chips" id="radar-chips" role="tablist" aria-label="Filter radar finds by topic"></div>
+    <div class="chips radar-chips" id="radar-chips" role="group" aria-label="Filter radar finds by topic"></div>
     <div class="grid radar-grid" id="radar-grid"></div>
     <p class="empty" id="radar-empty" hidden>No radar finds for this topic yet.</p>
+    <button class="more-btn" id="radar-more" type="button" hidden></button>
   </section>
 
   <section id="library" class="library">
@@ -67,10 +68,11 @@
         <option value="topic">Sort: by topic</option>
         <option value="az">Sort: title A–Z</option>
         <option value="za">Sort: title Z–A</option>
+        <option value="new">Sort: newest radar finds first</option>
       </select>
     </div>
 
-    <div class="chips" id="cat-chips" role="tablist" aria-label="Filter by category"></div>
+    <div class="chips" id="cat-chips" role="group" aria-label="Filter by category"></div>
 
     <p class="result-line"><span id="result-count"></span></p>
     <div class="grid" id="grid"></div>
@@ -79,7 +81,7 @@
 </main>
 
 <footer class="footer">
-  <p>Built from the bookmarks in Vivaldi and Brave. Curated by hand, kept fresh by <a href="https://github.com/skln-kumar/bookmark-radar" target="_blank" rel="noopener">bookmark-radar</a>.</p>
+  <p>My bookmarks, collected in one place and kept fresh by <a href="https://github.com/skln-kumar/bookmark-radar" target="_blank" rel="noopener">bookmark-radar</a>.</p>
 </footer>
 
 <script src="app.js"></script>

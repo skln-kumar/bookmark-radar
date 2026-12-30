@@ -31,26 +31,26 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build site data
-        if: github.event_name != 'push'
-        run: python scripts/build_site_data.py
-
-      - name: Find similar links
+      - name: Find new links from my interests and add them to the bookmarks
         if: github.event_name != 'push'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/find_similar.py
 
-      - name: Commit radar findings
+      - name: Build site data
+        if: github.event_name != 'push'
+        run: python scripts/build_site_data.py
+
+      - name: Commit new bookmarks
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data data
+          git add data site/data
           if git diff --cached --quiet; then
-            echo "No data changes"
+            echo "No new links today"
           else
-            git commit -m "Update radar findings"
+            git commit -m "Radar: add new bookmarks"
             git push
           fi
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build site/data/bookmarks.json from data/curated.json."""
+"""Build site/data/bookmarks.json and site/data/findings.json from data/curated.json."""
 import json
 import os
 import re
@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CURATED = os.path.join(ROOT, "data", "curated.json")
 OUT = os.path.join(ROOT, "site", "data", "bookmarks.json")
+OUT_FINDINGS = os.path.join(ROOT, "site", "data", "findings.json")
 
 TRACK = re.compile(r"^(utm_.*|fbclid|gclid|igshid|si|ref|ocid|cgfrom|mcp_token)$")
 
@@ -32,6 +33,7 @@ def domain_of(u):
 def main():
     curated = json.load(open(CURATED, encoding="utf-8"))
     bookmarks = []
+    findings = []
     seen = set()
     for i, e in enumerate(curated):
         url = clean_url(e["u"])
@@ -39,8 +41,8 @@ def main():
             continue
         seen.add(url)
         tags = [t.strip().lower() for t in e.get("g", []) if t.strip()]
-        sources = e.get("s", ["Vivaldi"])
-        bookmarks.append({
+        radar = e.get("radar") if isinstance(e.get("radar"), dict) else None
+        b = {
             "id": f"b{i:03d}",
             "title": e["t"],
             "url": url,
@@ -48,16 +50,33 @@ def main():
             "desc": e["d"],
             "cat": e["c"],
             "tags": tags,
-            "sources": sources,
-        })
+        }
+        if radar:
+            b["radar"] = True
+            b["found"] = radar.get("found", "")
+        bookmarks.append(b)
+        if radar:
+            f = {
+                "url": url,
+                "title": e["t"],
+                "topic": e["c"],
+                "source": radar.get("src", ""),
+                "found": radar.get("found", ""),
+                "desc": e["d"],
+            }
+            for k in ("points", "comments", "stars"):
+                if k in radar:
+                    f[k] = radar[k]
+            findings.append(f)
 
     counts = {}
     for b in bookmarks:
         counts[b["cat"]] = counts.get(b["cat"], 0) + 1
     categories = [{"name": k, "count": counts[k]} for k in sorted(counts, key=lambda k: (-counts[k], k))]
 
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     payload = {
-        "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        "generated": today,
         "count": len(bookmarks),
         "categories": categories,
         "bookmarks": bookmarks,
@@ -66,7 +85,24 @@ def main():
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print(f"Wrote {len(bookmarks)} bookmarks in {len(categories)} categories -> {OUT}")
+
+    findings.sort(
+        key=lambda x: (x.get("found") or "", x.get("points") or x.get("stars") or 0),
+        reverse=True,
+    )
+    fpayload = {
+        "updated": max([x.get("found") or "" for x in findings] + [today]),
+        "count": len(findings),
+        "note": "Links added by scripts/find_similar.py from Hacker News and GitHub, using the bookmark interests.",
+        "findings": findings,
+    }
+    with open(OUT_FINDINGS, "w", encoding="utf-8") as f:
+        json.dump(fpayload, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(
+        f"Wrote {len(bookmarks)} bookmarks in {len(categories)} categories "
+        f"({len(findings)} from the radar) -> {OUT}"
+    )
 
 
 if __name__ == "__main__":
