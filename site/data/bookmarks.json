@@ -1,58 +1,58 @@
 {
  "generated": "2026-12-30",
- "count": 131,
+ "count": 178,
  "categories": [
   {
+   "name": "Free Tools",
+   "count": 26
+  },
+  {
    "name": "AI Chat & Characters",
+   "count": 23
+  },
+  {
+   "name": "AI Coding & Agents",
    "count": 20
   },
   {
-   "name": "Free Tools",
-   "count": 18
+   "name": "AI Image & Video",
+   "count": 15
   },
   {
    "name": "Shopping & Travel",
    "count": 15
   },
   {
-   "name": "AI Coding & Agents",
+   "name": "Dev & GitHub",
    "count": 13
   },
   {
-   "name": "AI Image & Video",
-   "count": 11
-  },
-  {
    "name": "Games & Fun",
-   "count": 10
+   "count": 13
   },
   {
    "name": "Local & Private AI",
-   "count": 9
-  },
-  {
-   "name": "Dev & GitHub",
-   "count": 7
-  },
-  {
-   "name": "Everyday & Browser",
-   "count": 7
-  },
-  {
-   "name": "Creative & Design",
-   "count": 6
-  },
-  {
-   "name": "Learning",
-   "count": 5
-  },
-  {
-   "name": "Privacy & Security",
-   "count": 5
+   "count": 13
   },
   {
    "name": "Streaming & Media",
-   "count": 5
+   "count": 10
+  },
+  {
+   "name": "Everyday & Browser",
+   "count": 9
+  },
+  {
+   "name": "Privacy & Security",
+   "count": 8
+  },
+  {
+   "name": "Creative & Design",
+   "count": 7
+  },
+  {
+   "name": "Learning",
+   "count": 6
   }
  ],
  "bookmarks": [
@@ -447,7 +447,8 @@
     "perchance"
    ],
    "sources": [
-    "Vivaldi"
+    "Vivaldi",
+    "Brave"
    ]
   },
   {
@@ -2055,7 +2056,8 @@
     "chat"
    ],
    "sources": [
-    "Vivaldi"
+    "Vivaldi",
+    "Brave"
    ]
   },
   {
@@ -2071,7 +2073,8 @@
     "apps"
    ],
    "sources": [
-    "Vivaldi"
+    "Vivaldi",
+    "Brave"
    ]
   },
   {
@@ -2087,7 +2090,8 @@
     "perchance"
    ],
    "sources": [
-    "Vivaldi"
+    "Vivaldi",
+    "Brave"
    ]
   },
   {
@@ -2103,7 +2107,8 @@
     "perchance"
    ],
    "sources": [
-    "Vivaldi"
+    "Vivaldi",
+    "Brave"
    ]
   },
   {
@@ -2119,6 +2124,758 @@
    ],
    "sources": [
     "Vivaldi"
+   ]
+  },
+  {
+   "id": "b131",
+   "title": "aivs",
+   "url": "https://github.com/andrewarrow/aivs",
+   "domain": "github.com",
+   "desc": "An AI video studio for Apple Silicon Macs that runs LTX video models locally with MLX.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "video",
+    "macos",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b132",
+   "title": "awesome-llm-on-anything",
+   "url": "https://github.com/emrehangorgec/awesome-llm-on-anything",
+   "domain": "github.com",
+   "desc": "A list of language models that run locally on hardware nobody expected to run them.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local",
+    "awesome",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b133",
+   "title": "zeroagent-x",
+   "url": "https://github.com/harisazharir-boop/zeroagent-x",
+   "domain": "github.com",
+   "desc": "Local-first developer automation with policy-controlled AI execution, a CLI, a TUI and OpenCode integration.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "cli",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b134",
+   "title": "Freedom? Breaking free from paid apps",
+   "url": "https://sheets.works/data-viz/freedom",
+   "domain": "sheets.works",
+   "desc": "A data story about 701 people and teams who replaced the paid apps and devices they used, with links to how they did it.",
+   "cat": "Learning",
+   "tags": [
+    "data",
+    "reading",
+    "apps"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b135",
+   "title": "WorkAgentSDK",
+   "url": "https://github.com/nativefunc/WorkAgentSDK",
+   "domain": "github.com",
+   "desc": "An AI agent framework for Python.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "framework",
+    "python",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b136",
+   "title": "zeroshot",
+   "url": "https://github.com/the-open-engine/zeroshot",
+   "domain": "github.com",
+   "desc": "An open-source meta-harness for coding agents where you define workflows, reviewers and repair loops.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "coding",
+    "agents",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b137",
+   "title": "zero-egress",
+   "url": "https://github.com/sadayamuthu/zero-egress",
+   "domain": "github.com",
+   "desc": "An offline AI code editor for chat, agents and autocomplete with local models; nothing leaves your machine.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "offline",
+    "editor",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b138",
+   "title": "FableCut",
+   "url": "https://fablecut.space/",
+   "domain": "fablecut.space",
+   "desc": "A Premiere-style video editor that runs in the browser and exposes its timeline as JSON so AI agents can drive it.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "video",
+    "editor"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b139",
+   "title": "FOSSASIA",
+   "url": "https://github.com/fossasia",
+   "domain": "github.com",
+   "desc": "Open technology projects and communities across Asia and the world.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "open-source",
+    "community",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b140",
+   "title": "The Shield",
+   "url": "https://github.com/Th3-Shield",
+   "domain": "github.com",
+   "desc": "A collective of independent hackers and bug bounty hunters sharing security work on GitHub.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "security",
+    "hackers",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b141",
+   "title": "Hillock",
+   "url": "https://github.com/roandejager/Hillock",
+   "domain": "github.com",
+   "desc": "A local, gradient-free memory engine for offline AI that combines hyperdimensional computing and graph triples.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local",
+    "memory",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b142",
+   "title": "PullTube",
+   "url": "https://github.com/binit16-sudo/PullTube",
+   "domain": "github.com",
+   "desc": "A simple Windows GUI for yt-dlp that downloads media without typing commands.",
+   "cat": "Free Tools",
+   "tags": [
+    "downloads",
+    "windows",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b143",
+   "title": "cursor-reversed",
+   "url": "https://github.com/QuitCool/cursor-reversed",
+   "domain": "github.com",
+   "desc": "Cursor, reverse-engineered and rebuilt: study its client architecture, customise the interface and build it locally.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "coding",
+    "reverse-engineering",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b144",
+   "title": "awesome-easy-to-join-orgs",
+   "url": "https://github.com/Huerte/awesome-easy-to-join-orgs",
+   "domain": "github.com",
+   "desc": "A beginner-friendly list of GitHub organisations anyone can join, often with just one issue.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "github",
+    "open-source",
+    "beginners"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b145",
+   "title": "openretro (Lince)",
+   "url": "https://github.com/kauanbgs/openretro",
+   "domain": "github.com",
+   "desc": "An open-source launcher for classic and retro games.",
+   "cat": "Games & Fun",
+   "tags": [
+    "games",
+    "retro",
+    "launcher",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b146",
+   "title": "OSINT4ALL",
+   "url": "https://start.me/p/L1rEYQ/osint4all",
+   "domain": "start.me",
+   "desc": "A start page of open-source intelligence tools and resources.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "osint",
+    "directory",
+    "startpages"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b147",
+   "title": "AI Tools and Resources 2025",
+   "url": "https://start.me/p/wMy0kL/ai-tools-and-resources-2025",
+   "domain": "start.me",
+   "desc": "A start page collecting AI tools, models and guides.",
+   "cat": "Free Tools",
+   "tags": [
+    "ai",
+    "directory",
+    "startpages"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b148",
+   "title": "Tools (start.me)",
+   "url": "https://start.me/p/wMdQMQ/tools",
+   "domain": "start.me",
+   "desc": "A start page of useful online tools.",
+   "cat": "Free Tools",
+   "tags": [
+    "tools",
+    "directory",
+    "startpages"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b149",
+   "title": "The Ultimate OSINT Collection",
+   "url": "https://start.me/p/DPYPMz/the-ultimate-osint-collection",
+   "domain": "start.me",
+   "desc": "A large curated start page of OSINT sites and tools.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "osint",
+    "directory",
+    "startpages"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b150",
+   "title": "Community Start Pages",
+   "url": "https://start.me/pages",
+   "domain": "start.me",
+   "desc": "Browse thousands of themed start pages made by the start.me community.",
+   "cat": "Free Tools",
+   "tags": [
+    "directory",
+    "startpages"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b151",
+   "title": "awesome-ai-tools",
+   "url": "https://github.com/tankvn/awesome-ai-tools",
+   "domain": "github.com",
+   "desc": "A curated list of 7,766 AI tools on GitHub.",
+   "cat": "Free Tools",
+   "tags": [
+    "ai",
+    "awesome",
+    "directory",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b152",
+   "title": "ArtCraft",
+   "url": "https://github.com/storytold",
+   "domain": "github.com",
+   "desc": "Open-source tools and models for makers, builders and creatives.",
+   "cat": "Creative & Design",
+   "tags": [
+    "creative",
+    "ai",
+    "open-source",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b153",
+   "title": "Tools AI Online",
+   "url": "https://tools-ai.online/?price=free&category=creative-ideas&search=astro",
+   "domain": "tools-ai.online",
+   "desc": "A searchable directory of 5,000+ AI tools with pricing, features and reviews.",
+   "cat": "Free Tools",
+   "tags": [
+    "ai",
+    "directory"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b154",
+   "title": "Unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "domain": "github.com",
+   "desc": "Run and train LLMs and diffusion models locally, with a UI and support for GGUF, MLX and popular model families.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local",
+    "training",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b155",
+   "title": "Plants vs Zombies 2: Gardendless",
+   "url": "https://en.gameslol.net/plants-vs-zombies-2-gardendless-1904.html",
+   "domain": "en.gameslol.net",
+   "desc": "A free fan-made tower defence game playable online.",
+   "cat": "Games & Fun",
+   "tags": [
+    "games",
+    "tower-defense"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b156",
+   "title": "awesome-software-clones",
+   "url": "https://github.com/rinturaj/awesome-software-clones",
+   "domain": "github.com",
+   "desc": "A curated list of commercial software and their open-source alternatives.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "awesome",
+    "open-source",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b157",
+   "title": "celebforum",
+   "url": "https://celebforum.cc/",
+   "domain": "celebforum.cc",
+   "desc": "An online community forum.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "forum"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b158",
+   "title": "Scnlog.me",
+   "url": "https://scnlog.me/",
+   "domain": "scnlog.me",
+   "desc": "A listing site for scene releases of movies, TV, music and games.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "media",
+    "releases"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b159",
+   "title": "LibHunt",
+   "url": "https://libhunt.com/",
+   "domain": "libhunt.com",
+   "desc": "Trending open-source projects and their commercial alternatives.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "open-source",
+    "directory",
+    "alternatives"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b160",
+   "title": "HydraHD",
+   "url": "https://hydrahd.gd/",
+   "domain": "hydrahd.gd",
+   "desc": "A site to watch movies and series in high definition.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "movies",
+    "streaming"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b161",
+   "title": "Nexa",
+   "url": "https://nexa.mov/",
+   "domain": "nexa.mov",
+   "desc": "A streaming site for films, series and anime with a library, resume and watch parties.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "movies",
+    "streaming",
+    "anime"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b162",
+   "title": "OctopusX Playground",
+   "url": "https://octopusx.ai/external/playground?model=seedance-2.0&type=video",
+   "domain": "octopusx.ai",
+   "desc": "Try chat, coding, image and video AI models through one API playground.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "video",
+    "playground"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b163",
+   "title": "RarBg Movies (mirror)",
+   "url": "https://rarbg.unblockninja.st/get-posts/category:Movies:time:10D",
+   "domain": "rarbg.unblockninja.st",
+   "desc": "Browse recent movie torrent releases.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "movies",
+    "torrents"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b164",
+   "title": "Nexa Movies",
+   "url": "https://nexa.mov/movies",
+   "domain": "nexa.mov",
+   "desc": "Trending, acclaimed and upcoming films on Nexa, sorted by genre.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "movies",
+    "streaming"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b165",
+   "title": "Pyrovue",
+   "url": "https://pyrovue.com/",
+   "domain": "pyrovue.com",
+   "desc": "Paste a GitHub or GitLab link and run the repo in an isolated cloud box with a terminal, live preview and code map.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "github",
+    "dev",
+    "cloud"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b166",
+   "title": "OpenUncensored",
+   "url": "https://openuncensored.com/",
+   "domain": "openuncensored.com",
+   "desc": "An OpenRouter-style API for uncensored models, scored on refusals, speed and breakage.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "api",
+    "uncensored"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b167",
+   "title": "Yandex Games",
+   "url": "https://yandex.com/games",
+   "domain": "yandex.com",
+   "desc": "Free browser games for desktop and mobile, with no downloads.",
+   "cat": "Games & Fun",
+   "tags": [
+    "games",
+    "browser"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b168",
+   "title": "UncensoredArt.ai",
+   "url": "https://uncensoredart.ai/",
+   "domain": "uncensoredart.ai",
+   "desc": "An AI studio for uncensored image, video and music generation.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "image",
+    "video"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b169",
+   "title": "Uncensored AI",
+   "url": "https://uncensored-llm.vercel.app/",
+   "domain": "uncensored-llm.vercel.app",
+   "desc": "Free AI chat with no login, no signup and no logs, powered by GPT-OSS 120B.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat",
+    "uncensored"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b170",
+   "title": "wallhop",
+   "url": "https://wallhop.io/",
+   "domain": "wallhop.io",
+   "desc": "A free paywall bypass that shows articles without popups or ads; a 12ft.io alternative.",
+   "cat": "Free Tools",
+   "tags": [
+    "reading",
+    "tools"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b171",
+   "title": "Malibu",
+   "url": "https://malibu.tech/",
+   "domain": "malibu.tech",
+   "desc": "An AI router with cheaper tokens, uncensored models and one OpenAI- and Anthropic-compatible API.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "api",
+    "router"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b172",
+   "title": "Inferway",
+   "url": "https://inferway.ai/",
+   "domain": "inferway.ai",
+   "desc": "Multimodal model APIs for AI workflows with one OpenAI- and Anthropic-compatible key.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "api"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b173",
+   "title": "insta-link-extractor",
+   "url": "https://github.com/skln-kumar/insta-link-extractor",
+   "domain": "github.com",
+   "desc": "My own GitHub Action that extracts website links from Instagram captions and saves them to Google Drive daily.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "github",
+    "automation",
+    "instagram"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b174",
+   "title": "FreeAI Chat",
+   "url": "https://freeai.com/chat",
+   "domain": "freeai.com",
+   "desc": "A free AI chat that runs in the browser.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b175",
+   "title": "OpenSkyDrive",
+   "url": "https://github.com/OpenSkyDrive/openskydrive",
+   "domain": "github.com",
+   "desc": "A light, open-source Rust desktop assistant that shares your Mac with any AI model and acts in under a second.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "agents",
+    "rust",
+    "github"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b176",
+   "title": "ARGOS ATLAS",
+   "url": "https://argosatlas.com/map",
+   "domain": "argosatlas.com",
+   "desc": "200,000+ live public cameras on one world map, plus flights, ships and satellites in real time.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "map",
+    "live",
+    "data"
+   ],
+   "sources": [
+    "Brave"
+   ]
+  },
+  {
+   "id": "b177",
+   "title": "Bookworm",
+   "url": "https://resarytrew.github.io/bookworm/read?id=6b70d622-a504-4e76-856a-1b5f102e1d8d",
+   "domain": "resarytrew.github.io",
+   "desc": "A browser reader that shows PDF, EPUB, FB2 and CBZ books in 3D with bookmarks and notes.",
+   "cat": "Free Tools",
+   "tags": [
+    "reading",
+    "books",
+    "tools"
+   ],
+   "sources": [
+    "Brave"
    ]
   }
  ]
