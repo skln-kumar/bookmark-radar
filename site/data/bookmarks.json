@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-30",
- "count": 237,
+ "generated": "2026-12-31",
+ "count": 249,
  "categories": [
   {
-   "name": "Free Tools",
-   "count": 32
+   "name": "AI Coding & Agents",
+   "count": 33
   },
   {
-   "name": "AI Coding & Agents",
-   "count": 31
+   "name": "Free Tools",
+   "count": 33
   },
   {
    "name": "AI Chat & Characters",
-   "count": 26
+   "count": 27
   },
   {
    "name": "Local & Private AI",
-   "count": 22
+   "count": 23
   },
   {
    "name": "AI Image & Video",
-   "count": 19
+   "count": 20
   },
   {
    "name": "Dev & GitHub",
-   "count": 18
+   "count": 19
   },
   {
    "name": "Games & Fun",
@@ -32,7 +32,7 @@
   },
   {
    "name": "Privacy & Security",
-   "count": 15
+   "count": 17
   },
   {
    "name": "Shopping & Travel",
@@ -40,15 +40,15 @@
   },
   {
    "name": "Everyday & Browser",
-   "count": 12
+   "count": 13
   },
   {
    "name": "Streaming & Media",
-   "count": 11
+   "count": 12
   },
   {
    "name": "Creative & Design",
-   "count": 10
+   "count": 11
   },
   {
    "name": "Learning",
@@ -3215,6 +3215,175 @@
    ],
    "radar": true,
    "found": "2026-12-30"
+  },
+  {
+   "id": "b237",
+   "title": "moeru-ai/airi",
+   "url": "https://github.com/moeru-ai/airi",
+   "domain": "github.com",
+   "desc": "Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of…",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
+  },
+  {
+   "id": "b238",
+   "title": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "domain": "github.com",
+   "desc": "real time face swap and one-click video deepfake with only a single image.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
+  },
+  {
+   "id": "b239",
+   "title": "rohitg00/ai-engineering-from-scratch",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "domain": "github.com",
+   "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "rust"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
+  },
+  {
+   "id": "b240",
+   "title": "zylon-ai/private-gpt",
+   "url": "https://github.com/zylon-ai/private-gpt",
+   "domain": "github.com",
+   "desc": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
+  },
+  {
+   "id": "b241",
+   "title": "simplex-chat/simplex-chat",
+   "url": "https://github.com/simplex-chat/simplex-chat",
+   "domain": "github.com",
+   "desc": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "android",
+    "security"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
+  },
+  {
+   "id": "b242",
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "domain": "nu-mcp.nubank.com.br",
+   "desc": "Conecte sua IA ao Nubank para pagar e organizar suas com a e autonomia de sempre.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "agents",
+    "ai"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
+  },
+  {
+   "id": "b243",
+   "title": "T8RIN/ImageToolbox",
+   "url": "https://github.com/T8RIN/ImageToolbox",
+   "domain": "github.com",
+   "desc": "Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of…",
+   "cat": "Free Tools",
+   "tags": [
+    "android",
+    "tools"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
+  },
+  {
+   "id": "b244",
+   "title": "pixel-agents-hq/pixel-agents",
+   "url": "https://github.com/pixel-agents-hq/pixel-agents",
+   "domain": "github.com",
+   "desc": "A playful way to manage your AI workforce.",
+   "cat": "Creative & Design",
+   "tags": [
+    "ai",
+    "art",
+    "pixel"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
+  },
+  {
+   "id": "b245",
+   "title": "minbrowser/min",
+   "url": "https://github.com/minbrowser/min",
+   "domain": "github.com",
+   "desc": "A fast, minimal browser that protects your privacy.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "browser",
+    "privacy"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
+  },
+  {
+   "id": "b246",
+   "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+   "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+   "domain": "dev.to",
+   "desc": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No...",
+   "cat": "Privacy & Security",
+   "tags": [
+    "security"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
+  },
+  {
+   "id": "b247",
+   "title": "alexellis/arkade",
+   "url": "https://github.com/alexellis/arkade",
+   "domain": "github.com",
+   "desc": "Open Source Marketplace For Developer Tools.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "developer",
+    "learning",
+    "tools"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
+  },
+  {
+   "id": "b248",
+   "title": "HolyArrs/HolyArrs",
+   "url": "https://github.com/HolyArrs/HolyArrs",
+   "domain": "github.com",
+   "desc": "One self-hosted app replaces your entire media stack: shows, movies, music, subtitles, requests and downloads in one container.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "media",
+    "movies"
+   ],
+   "radar": true,
+   "found": "2026-12-31"
   }
  ]
 }

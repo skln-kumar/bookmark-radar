@@ -1,12 +1,121 @@
 {
- "updated": "2026-12-30",
- "count": 59,
+ "updated": "2026-12-31",
+ "count": 71,
  "last_run": {
-  "date": "2026-12-30",
-  "added": 59
+  "date": "2026-12-31",
+  "added": 12
  },
  "note": "Links added by scripts/find_similar.py from Hacker News, GitHub and Dev.to, using the bookmark interests.",
  "findings": [
+  {
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "title": "hacksider/Deep-Live-Cam",
+   "topic": "AI Image & Video",
+   "source": "GitHub",
+   "found": "2026-12-31",
+   "desc": "real time face swap and one-click video deepfake with only a single image.",
+   "stars": 103661
+  },
+  {
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "title": "rohitg00/ai-engineering-from-scratch",
+   "topic": "AI Coding & Agents",
+   "source": "GitHub",
+   "found": "2026-12-31",
+   "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "stars": 84767
+  },
+  {
+   "url": "https://github.com/zylon-ai/private-gpt",
+   "title": "zylon-ai/private-gpt",
+   "topic": "Local & Private AI",
+   "source": "GitHub",
+   "found": "2026-12-31",
+   "desc": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+   "stars": 57706
+  },
+  {
+   "url": "https://github.com/moeru-ai/airi",
+   "title": "moeru-ai/airi",
+   "topic": "AI Chat & Characters",
+   "source": "GitHub",
+   "found": "2026-12-31",
+   "desc": "Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of…",
+   "stars": 52739
+  },
+  {
+   "url": "https://github.com/simplex-chat/simplex-chat",
+   "title": "simplex-chat/simplex-chat",
+   "topic": "Privacy & Security",
+   "source": "GitHub",
+   "found": "2026-12-31",
+   "desc": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps.",
+   "stars": 19983
+  },
+  {
+   "url": "https://github.com/T8RIN/ImageToolbox",
+   "title": "T8RIN/ImageToolbox",
+   "topic": "Free Tools",
+   "source": "GitHub",
+   "found": "2026-12-31",
+   "desc": "Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of…",
+   "stars": 16385
+  },
+  {
+   "url": "https://github.com/pixel-agents-hq/pixel-agents",
+   "title": "pixel-agents-hq/pixel-agents",
+   "topic": "Creative & Design",
+   "source": "GitHub",
+   "found": "2026-12-31",
+   "desc": "A playful way to manage your AI workforce.",
+   "stars": 10842
+  },
+  {
+   "url": "https://github.com/minbrowser/min",
+   "title": "minbrowser/min",
+   "topic": "Everyday & Browser",
+   "source": "GitHub",
+   "found": "2026-12-31",
+   "desc": "A fast, minimal browser that protects your privacy.",
+   "stars": 9309
+  },
+  {
+   "url": "https://github.com/alexellis/arkade",
+   "title": "alexellis/arkade",
+   "topic": "Dev & GitHub",
+   "source": "GitHub",
+   "found": "2026-12-31",
+   "desc": "Open Source Marketplace For Developer Tools.",
+   "stars": 4628
+  },
+  {
+   "url": "https://github.com/HolyArrs/HolyArrs",
+   "title": "HolyArrs/HolyArrs",
+   "topic": "Streaming & Media",
+   "source": "GitHub",
+   "found": "2026-12-31",
+   "desc": "One self-hosted app replaces your entire media stack: shows, movies, music, subtitles, requests and downloads in one container.",
+   "stars": 4520
+  },
+  {
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "topic": "AI Coding & Agents",
+   "source": "Hacker News",
+   "found": "2026-12-31",
+   "desc": "Conecte sua IA ao Nubank para pagar e organizar suas com a e autonomia de sempre.",
+   "points": 133,
+   "comments": 67
+  },
+  {
+   "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+   "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+   "topic": "Privacy & Security",
+   "source": "Dev.to",
+   "found": "2026-12-31",
+   "desc": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No...",
+   "reactions": 159
+  },
   {
    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
    "title": "awesome-selfhosted/awesome-selfhosted",

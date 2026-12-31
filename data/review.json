@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "title": "CherryHQ/cherry-studio",
@@ -280,6 +280,148 @@
    ],
    "found": "2026-12-30",
    "stars": 46397
+  },
+  {
+   "title": "Evil0ctal/Douyin_TikTok_Download_API",
+   "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+   "topic": "Local & Private AI",
+   "source": "GitHub",
+   "via": "offline ai",
+   "desc": "AI agent MCP Self-hosted TikTok & Douyin scraper and no-watermark video downloader async REST API, MCP server for AI agents, CLI and web console, plus offline…",
+   "tags": [
+    "ai",
+    "offline"
+   ],
+   "found": "2026-12-31",
+   "stars": 22222
+  },
+  {
+   "title": "leon-ai/leon",
+   "url": "https://github.com/leon-ai/leon",
+   "topic": "Local & Private AI",
+   "source": "GitHub",
+   "via": "offline ai",
+   "desc": "Leon is your open-source personal assistant.",
+   "tags": [
+    "ai",
+    "offline"
+   ],
+   "found": "2026-12-31",
+   "stars": 17804
+  },
+  {
+   "title": "MODSetter/SurfSense",
+   "url": "https://github.com/MODSetter/SurfSense",
+   "topic": "Local & Private AI",
+   "source": "GitHub",
+   "via": "offline ai",
+   "desc": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9.",
+   "tags": [
+    "ai",
+    "offline"
+   ],
+   "found": "2026-12-31",
+   "stars": 17732
+  },
+  {
+   "title": "liketrek/TREK",
+   "url": "https://github.com/liketrek/TREK",
+   "topic": "Local & Private AI",
+   "source": "GitHub",
+   "via": "offline ai",
+   "desc": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with…",
+   "tags": [
+    "ai",
+    "offline"
+   ],
+   "found": "2026-12-31",
+   "stars": 16698
+  },
+  {
+   "title": "mvt-project/mvt",
+   "url": "https://github.com/mvt-project/mvt",
+   "topic": "Privacy & Security",
+   "source": "GitHub",
+   "via": "security android",
+   "desc": "MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise.",
+   "tags": [
+    "android",
+    "security"
+   ],
+   "found": "2026-12-31",
+   "stars": 16593
+  },
+  {
+   "title": "txthinking/brook",
+   "url": "https://github.com/txthinking/brook",
+   "topic": "Free Tools",
+   "source": "GitHub",
+   "via": "tools android",
+   "desc": "A cross-platform programmable network tool.",
+   "tags": [
+    "android",
+    "tools"
+   ],
+   "found": "2026-12-31",
+   "stars": 15226
+  },
+  {
+   "title": "itsfatduck/optimizerDuck",
+   "url": "https://github.com/itsfatduck/optimizerDuck",
+   "topic": "Free Tools",
+   "source": "GitHub",
+   "via": "tools privacy",
+   "desc": "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
+   "tags": [
+    "privacy",
+    "tools"
+   ],
+   "found": "2026-12-31",
+   "stars": 15190
+  },
+  {
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "topic": "AI Coding & Agents",
+   "source": "Hacker News",
+   "via": "ai agents",
+   "desc": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of…",
+   "tags": [
+    "agents",
+    "ai"
+   ],
+   "found": "2026-12-31",
+   "points": 102,
+   "comments": 93
+  },
+  {
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "topic": "AI Coding & Agents",
+   "source": "Hacker News",
+   "via": "ai agents",
+   "desc": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and…",
+   "tags": [
+    "agents",
+    "ai"
+   ],
+   "found": "2026-12-31",
+   "points": 109,
+   "comments": 77
+  },
+  {
+   "title": "OWASP/mastg",
+   "url": "https://github.com/OWASP/mastg",
+   "topic": "Privacy & Security",
+   "source": "GitHub",
+   "via": "security android",
+   "desc": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical…",
+   "tags": [
+    "android",
+    "security"
+   ],
+   "found": "2026-12-31",
+   "stars": 13449
   }
  ]
 }

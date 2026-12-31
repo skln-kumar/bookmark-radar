@@ -3209,5 +3209,223 @@
    "found": "2026-12-30",
    "stars": 7714
   }
+ },
+ {
+  "u": "https://github.com/moeru-ai/airi",
+  "t": "moeru-ai/airi",
+  "c": "AI Chat & Characters",
+  "d": "Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of…",
+  "g": [
+   "ai",
+   "chat"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-31",
+   "stars": 52739
+  }
+ },
+ {
+  "u": "https://github.com/hacksider/Deep-Live-Cam",
+  "t": "hacksider/Deep-Live-Cam",
+  "c": "AI Image & Video",
+  "d": "real time face swap and one-click video deepfake with only a single image.",
+  "g": [
+   "ai",
+   "video"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-31",
+   "stars": 103661
+  }
+ },
+ {
+  "u": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "t": "rohitg00/ai-engineering-from-scratch",
+  "c": "AI Coding & Agents",
+  "d": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+  "g": [
+   "ai",
+   "rust"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-31",
+   "stars": 84767
+  }
+ },
+ {
+  "u": "https://github.com/zylon-ai/private-gpt",
+  "t": "zylon-ai/private-gpt",
+  "c": "Local & Private AI",
+  "d": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+  "g": [
+   "ai",
+   "local"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-31",
+   "stars": 57706
+  }
+ },
+ {
+  "u": "https://github.com/simplex-chat/simplex-chat",
+  "t": "simplex-chat/simplex-chat",
+  "c": "Privacy & Security",
+  "d": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps.",
+  "g": [
+   "android",
+   "security"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-31",
+   "stars": 19983
+  }
+ },
+ {
+  "u": "https://nu-mcp.nubank.com.br/?lang=en",
+  "t": "Brazil's Nubank will provide an MCP server for AI agents",
+  "c": "AI Coding & Agents",
+  "d": "Conecte sua IA ao Nubank para pagar e organizar suas com a e autonomia de sempre.",
+  "g": [
+   "agents",
+   "ai"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Hacker News",
+   "found": "2026-12-31",
+   "points": 133,
+   "comments": 67
+  }
+ },
+ {
+  "u": "https://github.com/T8RIN/ImageToolbox",
+  "t": "T8RIN/ImageToolbox",
+  "c": "Free Tools",
+  "d": "Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of…",
+  "g": [
+   "android",
+   "tools"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-31",
+   "stars": 16385
+  }
+ },
+ {
+  "u": "https://github.com/pixel-agents-hq/pixel-agents",
+  "t": "pixel-agents-hq/pixel-agents",
+  "c": "Creative & Design",
+  "d": "A playful way to manage your AI workforce.",
+  "g": [
+   "ai",
+   "art",
+   "pixel"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-31",
+   "stars": 10842
+  }
+ },
+ {
+  "u": "https://github.com/minbrowser/min",
+  "t": "minbrowser/min",
+  "c": "Everyday & Browser",
+  "d": "A fast, minimal browser that protects your privacy.",
+  "g": [
+   "browser",
+   "privacy"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-31",
+   "stars": 9309
+  }
+ },
+ {
+  "u": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+  "t": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+  "c": "Privacy & Security",
+  "d": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No...",
+  "g": [
+   "security"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Dev.to",
+   "found": "2026-12-31",
+   "reactions": 159
+  }
+ },
+ {
+  "u": "https://github.com/alexellis/arkade",
+  "t": "alexellis/arkade",
+  "c": "Dev & GitHub",
+  "d": "Open Source Marketplace For Developer Tools.",
+  "g": [
+   "developer",
+   "learning",
+   "tools"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-31",
+   "stars": 4628
+  }
+ },
+ {
+  "u": "https://github.com/HolyArrs/HolyArrs",
+  "t": "HolyArrs/HolyArrs",
+  "c": "Streaming & Media",
+  "d": "One self-hosted app replaces your entire media stack: shows, movies, music, subtitles, requests and downloads in one container.",
+  "g": [
+   "media",
+   "movies"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2026-12-31",
+   "stars": 4520
+  }
  }
 ]
