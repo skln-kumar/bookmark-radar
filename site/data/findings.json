@@ -1,10 +1,7 @@
 {
  "updated": "2027-01-01",
  "count": 83,
- "last_run": {
-  "date": "2027-01-01",
-  "added": 12
- },
+ "last_run": {},
  "note": "Links added by scripts/find_similar.py from Hacker News, GitHub and Dev.to, using the bookmark interests.",
  "findings": [
   {

@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CURATED = os.path.join(ROOT, "data", "curated.json")
+LAST_RUN = os.path.join(ROOT, "data", "last_run.json")
 OUT = os.path.join(ROOT, "site", "data", "bookmarks.json")
 OUT_FINDINGS = os.path.join(ROOT, "site", "data", "findings.json")
 
@@ -91,11 +92,14 @@ def main():
         reverse=True,
     )
     newest = max([x.get("found") or "" for x in findings] or [today])
-    added_last = sum(1 for x in findings if (x.get("found") or "") == newest)
+    try:
+        last_run = json.load(open(LAST_RUN, encoding="utf-8"))
+    except Exception:
+        last_run = {}
     fpayload = {
         "updated": newest,
         "count": len(findings),
-        "last_run": {"date": newest, "added": added_last},
+        "last_run": last_run,
         "note": "Links added by scripts/find_similar.py from Hacker News, GitHub and Dev.to, using the bookmark interests.",
         "findings": findings,
     }

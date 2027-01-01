@@ -27,6 +27,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CURATED = os.path.join(ROOT, "data", "curated.json")
 SKIPPED = os.path.join(ROOT, "data", "skipped.json")
 REVIEW = os.path.join(ROOT, "data", "review.json")
+LAST_RUN = os.path.join(ROOT, "data", "last_run.json")
 TODAY = datetime.now(timezone.utc)
 DATE = TODAY.strftime("%Y-%m-%d")
 MAX_NEW_PER_RUN = 12
@@ -467,6 +468,9 @@ def main():
     keep += review_new
     with open(REVIEW, "w", encoding="utf-8") as f:
         json.dump({"updated": DATE, "items": keep}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    with open(LAST_RUN, "w", encoding="utf-8") as f:
+        json.dump({"date": DATE, "added": len(new), "review": len(review_new), "total": len(curated)}, f, indent=1)
         f.write("\n")
 
     print(
