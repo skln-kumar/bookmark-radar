@@ -1,58 +1,58 @@
 {
  "generated": "2027-01-01",
- "count": 261,
+ "count": 273,
  "categories": [
   {
    "name": "AI Coding & Agents",
-   "count": 35
+   "count": 37
   },
   {
    "name": "Free Tools",
-   "count": 34
+   "count": 35
   },
   {
    "name": "AI Chat & Characters",
-   "count": 28
+   "count": 29
   },
   {
    "name": "Local & Private AI",
-   "count": 24
+   "count": 25
   },
   {
    "name": "AI Image & Video",
-   "count": 21
+   "count": 22
   },
   {
    "name": "Dev & GitHub",
-   "count": 19
+   "count": 20
   },
   {
    "name": "Games & Fun",
-   "count": 18
+   "count": 19
   },
   {
    "name": "Privacy & Security",
-   "count": 18
+   "count": 19
+  },
+  {
+   "name": "Everyday & Browser",
+   "count": 15
   },
   {
    "name": "Shopping & Travel",
    "count": 15
   },
   {
-   "name": "Everyday & Browser",
-   "count": 14
+   "name": "Creative & Design",
+   "count": 13
   },
   {
    "name": "Streaming & Media",
    "count": 13
   },
   {
-   "name": "Creative & Design",
-   "count": 12
-  },
-  {
    "name": "Learning",
-   "count": 10
+   "count": 11
   }
  ],
  "bookmarks": [
@@ -3549,6 +3549,175 @@
    "tags": [
     "movies",
     "streaming"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b261",
+   "title": "agentscope-ai/QwenPaw",
+   "url": "https://github.com/agentscope-ai/QwenPaw",
+   "domain": "github.com",
+   "desc": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b262",
+   "title": "Leonxlnx/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "domain": "github.com",
+   "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "image"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b263",
+   "title": "herdrdev/herdr",
+   "url": "https://github.com/herdrdev/herdr",
+   "domain": "github.com",
+   "desc": "the runtime your coding agents live on.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "rust"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b264",
+   "title": "babysor/UniThroat",
+   "url": "https://github.com/babysor/UniThroat",
+   "domain": "github.com",
+   "desc": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
+   "cat": "Creative & Design",
+   "tags": [
+    "ai",
+    "webgpu"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b265",
+   "title": "Crosstalk-Solutions/project-nomad",
+   "url": "https://github.com/Crosstalk-Solutions/project-nomad",
+   "domain": "github.com",
+   "desc": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own…",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "offline"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b266",
+   "title": "txthinking/brook",
+   "url": "https://github.com/txthinking/brook",
+   "domain": "github.com",
+   "desc": "A cross-platform programmable network tool.",
+   "cat": "Free Tools",
+   "tags": [
+    "android",
+    "tools"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b267",
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://air.security/blog-posts/ai-hulud",
+   "domain": "air.security",
+   "desc": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and…",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "agents",
+    "ai"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b268",
+   "title": "OWASP/mastg",
+   "url": "https://github.com/OWASP/mastg",
+   "domain": "github.com",
+   "desc": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical…",
+   "cat": "Privacy & Security",
+   "tags": [
+    "android",
+    "security"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b269",
+   "title": "donutbrowser/donutbrowser",
+   "url": "https://github.com/donutbrowser/donutbrowser",
+   "domain": "github.com",
+   "desc": "The most private anti-detect browser for macOS, Windows and Linux. Open source, no account, no telemetry. Each profile has its own fingerprint, cookies and proxy or VPN.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "browser",
+    "privacy"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b270",
+   "title": "SubmitGame/awesome-decomp-games",
+   "url": "https://github.com/SubmitGame/awesome-decomp-games",
+   "domain": "github.com",
+   "desc": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.",
+   "cat": "Games & Fun",
+   "tags": [
+    "browser",
+    "games"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b271",
+   "title": "agentrhq/webcmd",
+   "url": "https://github.com/agentrhq/webcmd",
+   "domain": "github.com",
+   "desc": "Self-learning agent browser.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "developer",
+    "learning",
+    "tools"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b272",
+   "title": "FurkanGozukara/Stable-Diffusion",
+   "url": "https://github.com/FurkanGozukara/Stable-Diffusion",
+   "domain": "github.com",
+   "desc": "FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials…",
+   "cat": "Learning",
+   "tags": [
+    "coding",
+    "courses"
    ],
    "radar": true,
    "found": "2027-01-01"

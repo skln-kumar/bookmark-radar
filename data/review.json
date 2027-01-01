@@ -562,6 +562,147 @@
    ],
    "found": "2027-01-01",
    "stars": 8857
+  },
+  {
+   "title": "six2dez/reconftw",
+   "url": "https://github.com/six2dez/reconftw",
+   "topic": "Privacy & Security",
+   "source": "GitHub",
+   "via": "security osint",
+   "desc": "reconFTW is a tool designed to perform automated recon on a target domain by running the best set of tools to perform scanning and finding out vulnerabilities.",
+   "tags": [
+    "osint",
+    "security"
+   ],
+   "found": "2027-01-01",
+   "stars": 8503
+  },
+  {
+   "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+   "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+   "topic": "AI Coding & Agents",
+   "source": "Dev.to",
+   "via": "agents",
+   "desc": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
+   "tags": [
+    "agents"
+   ],
+   "found": "2027-01-01",
+   "reactions": 196
+  },
+  {
+   "title": "wix/react-native-ui-lib",
+   "url": "https://github.com/wix/react-native-ui-lib",
+   "topic": "Free Tools",
+   "source": "GitHub",
+   "via": "tools android",
+   "desc": "UI Components Library for React Native.",
+   "tags": [
+    "android",
+    "tools"
+   ],
+   "found": "2027-01-01",
+   "stars": 7145
+  },
+  {
+   "title": "rullerzhou-afk/clawd-on-desk",
+   "url": "https://github.com/rullerzhou-afk/clawd-on-desk",
+   "topic": "Creative & Design",
+   "source": "GitHub",
+   "via": "ai pixel-art",
+   "desc": "A pixel desktop pet that watches Claude Code, Codex, Cursor & other AI coding agents so you don't have to.",
+   "tags": [
+    "ai",
+    "art",
+    "pixel"
+   ],
+   "found": "2027-01-01",
+   "stars": 7000
+  },
+  {
+   "title": "j3ssie/osmedeus",
+   "url": "https://github.com/j3ssie/osmedeus",
+   "topic": "Privacy & Security",
+   "source": "GitHub",
+   "via": "security osint",
+   "desc": "A Modern Orchestration Engine for Security.",
+   "tags": [
+    "osint",
+    "security"
+   ],
+   "found": "2027-01-01",
+   "stars": 6715
+  },
+  {
+   "title": "kaifcodec/user-scanner",
+   "url": "https://github.com/kaifcodec/user-scanner",
+   "topic": "Privacy & Security",
+   "source": "GitHub",
+   "via": "security osint",
+   "desc": "(2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyzes 2720+ actively maintained scan…",
+   "tags": [
+    "osint",
+    "security"
+   ],
+   "found": "2027-01-01",
+   "stars": 6189
+  },
+  {
+   "title": "DedSecInside/TorBot",
+   "url": "https://github.com/DedSecInside/TorBot",
+   "topic": "Privacy & Security",
+   "source": "GitHub",
+   "via": "security osint",
+   "desc": "Dark Web OSINT Tool.",
+   "tags": [
+    "osint",
+    "security"
+   ],
+   "found": "2027-01-01",
+   "stars": 5383
+  },
+  {
+   "title": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "topic": "Creative & Design",
+   "source": "GitHub",
+   "via": "ai pixel-art",
+   "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "tags": [
+    "ai",
+    "art",
+    "pixel"
+   ],
+   "found": "2027-01-01",
+   "stars": 5039
+  },
+  {
+   "title": "iDescriptor/iDescriptor",
+   "url": "https://github.com/iDescriptor/iDescriptor",
+   "topic": "Free Tools",
+   "source": "GitHub",
+   "via": "tools privacy",
+   "desc": "privacy-first, open-source and free idevice management tool written in Rust and Qt.",
+   "tags": [
+    "privacy",
+    "tools"
+   ],
+   "found": "2027-01-01",
+   "stars": 4884
+  },
+  {
+   "title": "electerious/Ackee",
+   "url": "https://github.com/electerious/Ackee",
+   "topic": "Free Tools",
+   "source": "GitHub",
+   "via": "tools privacy",
+   "desc": "Self-hosted, Node.js based analytics tool for those who care about privacy.",
+   "tags": [
+    "privacy",
+    "tools"
+   ],
+   "found": "2027-01-01",
+   "stars": 4740
   }
  ]
 }

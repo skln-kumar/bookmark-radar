@@ -3644,5 +3644,223 @@
    "found": "2027-01-01",
    "stars": 3090
   }
+ },
+ {
+  "u": "https://github.com/agentscope-ai/QwenPaw",
+  "t": "agentscope-ai/QwenPaw",
+  "c": "AI Chat & Characters",
+  "d": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
+  "g": [
+   "ai",
+   "chat"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 38863
+  }
+ },
+ {
+  "u": "https://github.com/Leonxlnx/taste-skill",
+  "t": "Leonxlnx/taste-skill",
+  "c": "AI Image & Video",
+  "d": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.",
+  "g": [
+   "ai",
+   "image"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 136196
+  }
+ },
+ {
+  "u": "https://github.com/herdrdev/herdr",
+  "t": "herdrdev/herdr",
+  "c": "AI Coding & Agents",
+  "d": "the runtime your coding agents live on.",
+  "g": [
+   "ai",
+   "rust"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 57118
+  }
+ },
+ {
+  "u": "https://github.com/babysor/UniThroat",
+  "t": "babysor/UniThroat",
+  "c": "Creative & Design",
+  "d": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
+  "g": [
+   "ai",
+   "webgpu"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 36849
+  }
+ },
+ {
+  "u": "https://github.com/Crosstalk-Solutions/project-nomad",
+  "t": "Crosstalk-Solutions/project-nomad",
+  "c": "Local & Private AI",
+  "d": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own…",
+  "g": [
+   "ai",
+   "offline"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 46491
+  }
+ },
+ {
+  "u": "https://github.com/txthinking/brook",
+  "t": "txthinking/brook",
+  "c": "Free Tools",
+  "d": "A cross-platform programmable network tool.",
+  "g": [
+   "android",
+   "tools"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 15226
+  }
+ },
+ {
+  "u": "https://www.air.security/blog-posts/ai-hulud",
+  "t": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+  "c": "AI Coding & Agents",
+  "d": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and…",
+  "g": [
+   "agents",
+   "ai"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Hacker News",
+   "found": "2027-01-01",
+   "points": 109,
+   "comments": 77
+  }
+ },
+ {
+  "u": "https://github.com/OWASP/mastg",
+  "t": "OWASP/mastg",
+  "c": "Privacy & Security",
+  "d": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical…",
+  "g": [
+   "android",
+   "security"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 13451
+  }
+ },
+ {
+  "u": "https://github.com/donutbrowser/donutbrowser",
+  "t": "donutbrowser/donutbrowser",
+  "c": "Everyday & Browser",
+  "d": "The most private anti-detect browser for macOS, Windows and Linux. Open source, no account, no telemetry. Each profile has its own fingerprint, cookies and proxy or VPN.",
+  "g": [
+   "browser",
+   "privacy"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 5204
+  }
+ },
+ {
+  "u": "https://github.com/SubmitGame/awesome-decomp-games",
+  "t": "SubmitGame/awesome-decomp-games",
+  "c": "Games & Fun",
+  "d": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.",
+  "g": [
+   "browser",
+   "games"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 3491
+  }
+ },
+ {
+  "u": "https://github.com/agentrhq/webcmd",
+  "t": "agentrhq/webcmd",
+  "c": "Dev & GitHub",
+  "d": "Self-learning agent browser.",
+  "g": [
+   "developer",
+   "learning",
+   "tools"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 2821
+  }
+ },
+ {
+  "u": "https://github.com/FurkanGozukara/Stable-Diffusion",
+  "t": "FurkanGozukara/Stable-Diffusion",
+  "c": "Learning",
+  "d": "FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials…",
+  "g": [
+   "coding",
+   "courses"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 2800
+  }
  }
 ]

@@ -1,9 +1,23 @@
 {
  "updated": "2027-01-01",
- "count": 83,
- "last_run": {},
+ "count": 95,
+ "last_run": {
+  "date": "2027-01-01",
+  "added": 12,
+  "review": 10,
+  "total": 273
+ },
  "note": "Links added by scripts/find_similar.py from Hacker News, GitHub and Dev.to, using the bookmark interests.",
  "findings": [
+  {
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "title": "Leonxlnx/taste-skill",
+   "topic": "AI Image & Video",
+   "source": "GitHub",
+   "found": "2027-01-01",
+   "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.",
+   "stars": 136196
+  },
   {
    "url": "https://github.com/OpenMontageInc/OpenMontage",
    "title": "OpenMontageInc/OpenMontage",
@@ -21,6 +35,15 @@
    "found": "2027-01-01",
    "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging…",
    "stars": 66500
+  },
+  {
+   "url": "https://github.com/herdrdev/herdr",
+   "title": "herdrdev/herdr",
+   "topic": "AI Coding & Agents",
+   "source": "GitHub",
+   "found": "2027-01-01",
+   "desc": "the runtime your coding agents live on.",
+   "stars": 57118
   },
   {
    "url": "https://github.com/sickn33/agentic-awesome-skills",
@@ -41,6 +64,33 @@
    "stars": 49063
   },
   {
+   "url": "https://github.com/Crosstalk-Solutions/project-nomad",
+   "title": "Crosstalk-Solutions/project-nomad",
+   "topic": "Local & Private AI",
+   "source": "GitHub",
+   "found": "2027-01-01",
+   "desc": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own…",
+   "stars": 46491
+  },
+  {
+   "url": "https://github.com/agentscope-ai/QwenPaw",
+   "title": "agentscope-ai/QwenPaw",
+   "topic": "AI Chat & Characters",
+   "source": "GitHub",
+   "found": "2027-01-01",
+   "desc": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
+   "stars": 38863
+  },
+  {
+   "url": "https://github.com/babysor/UniThroat",
+   "title": "babysor/UniThroat",
+   "topic": "Creative & Design",
+   "source": "GitHub",
+   "found": "2027-01-01",
+   "desc": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
+   "stars": 36849
+  },
+  {
    "url": "https://github.com/mvt-project/mvt",
    "title": "mvt-project/mvt",
    "topic": "Privacy & Security",
@@ -57,6 +107,24 @@
    "found": "2027-01-01",
    "desc": "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
    "stars": 15236
+  },
+  {
+   "url": "https://github.com/txthinking/brook",
+   "title": "txthinking/brook",
+   "topic": "Free Tools",
+   "source": "GitHub",
+   "found": "2027-01-01",
+   "desc": "A cross-platform programmable network tool.",
+   "stars": 15226
+  },
+  {
+   "url": "https://github.com/OWASP/mastg",
+   "title": "OWASP/mastg",
+   "topic": "Privacy & Security",
+   "source": "GitHub",
+   "found": "2027-01-01",
+   "desc": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical…",
+   "stars": 13451
   },
   {
    "url": "https://github.com/crynta/terax-ai",
@@ -77,6 +145,15 @@
    "stars": 7417
   },
   {
+   "url": "https://github.com/donutbrowser/donutbrowser",
+   "title": "donutbrowser/donutbrowser",
+   "topic": "Everyday & Browser",
+   "source": "GitHub",
+   "found": "2027-01-01",
+   "desc": "The most private anti-detect browser for macOS, Windows and Linux. Open source, no account, no telemetry. Each profile has its own fingerprint, cookies and proxy or VPN.",
+   "stars": 5204
+  },
+  {
    "url": "https://github.com/flypythoncom/python",
    "title": "flypythoncom/python",
    "topic": "Learning",
@@ -95,6 +172,15 @@
    "stars": 4148
   },
   {
+   "url": "https://github.com/SubmitGame/awesome-decomp-games",
+   "title": "SubmitGame/awesome-decomp-games",
+   "topic": "Games & Fun",
+   "source": "GitHub",
+   "found": "2027-01-01",
+   "desc": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.",
+   "stars": 3491
+  },
+  {
    "url": "https://github.com/mesamirh/MovieBox-Tui",
    "title": "mesamirh/MovieBox-Tui",
    "topic": "Streaming & Media",
@@ -102,6 +188,34 @@
    "found": "2027-01-01",
    "desc": "Terminal interface to find, download, and stream movies, TV shows, and live TV using local media players.",
    "stars": 3090
+  },
+  {
+   "url": "https://github.com/agentrhq/webcmd",
+   "title": "agentrhq/webcmd",
+   "topic": "Dev & GitHub",
+   "source": "GitHub",
+   "found": "2027-01-01",
+   "desc": "Self-learning agent browser.",
+   "stars": 2821
+  },
+  {
+   "url": "https://github.com/FurkanGozukara/Stable-Diffusion",
+   "title": "FurkanGozukara/Stable-Diffusion",
+   "topic": "Learning",
+   "source": "GitHub",
+   "found": "2027-01-01",
+   "desc": "FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials…",
+   "stars": 2800
+  },
+  {
+   "url": "https://air.security/blog-posts/ai-hulud",
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "topic": "AI Coding & Agents",
+   "source": "Hacker News",
+   "found": "2027-01-01",
+   "desc": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and…",
+   "points": 109,
+   "comments": 77
   },
   {
    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
