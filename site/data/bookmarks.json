@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-31",
- "count": 249,
+ "generated": "2027-01-01",
+ "count": 261,
  "categories": [
   {
    "name": "AI Coding & Agents",
-   "count": 33
+   "count": 35
   },
   {
    "name": "Free Tools",
-   "count": 33
+   "count": 34
   },
   {
    "name": "AI Chat & Characters",
-   "count": 27
+   "count": 28
   },
   {
    "name": "Local & Private AI",
-   "count": 23
+   "count": 24
   },
   {
    "name": "AI Image & Video",
-   "count": 20
+   "count": 21
   },
   {
    "name": "Dev & GitHub",
@@ -28,11 +28,11 @@
   },
   {
    "name": "Games & Fun",
-   "count": 17
+   "count": 18
   },
   {
    "name": "Privacy & Security",
-   "count": 17
+   "count": 18
   },
   {
    "name": "Shopping & Travel",
@@ -40,19 +40,19 @@
   },
   {
    "name": "Everyday & Browser",
-   "count": 13
+   "count": 14
   },
   {
    "name": "Streaming & Media",
-   "count": 12
+   "count": 13
   },
   {
    "name": "Creative & Design",
-   "count": 11
+   "count": 12
   },
   {
    "name": "Learning",
-   "count": 9
+   "count": 10
   }
  ],
  "bookmarks": [
@@ -3384,6 +3384,174 @@
    ],
    "radar": true,
    "found": "2026-12-31"
+  },
+  {
+   "id": "b249",
+   "title": "AstrBotDevs/AstrBot",
+   "url": "https://github.com/AstrBotDevs/AstrBot",
+   "domain": "github.com",
+   "desc": "AI The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins…",
+   "cat": "AI Chat & Characters",
+   "tags": [
+    "ai",
+    "chat"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b250",
+   "title": "OpenMontageInc/OpenMontage",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "domain": "github.com",
+   "desc": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and…",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b251",
+   "title": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "domain": "github.com",
+   "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging…",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "rust"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b252",
+   "title": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "domain": "github.com",
+   "desc": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP…",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "local"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b253",
+   "title": "mvt-project/mvt",
+   "url": "https://github.com/mvt-project/mvt",
+   "domain": "github.com",
+   "desc": "MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "android",
+    "security"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b254",
+   "title": "itsfatduck/optimizerDuck",
+   "url": "https://github.com/itsfatduck/optimizerDuck",
+   "domain": "github.com",
+   "desc": "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
+   "cat": "Free Tools",
+   "tags": [
+    "privacy",
+    "tools"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b255",
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+   "domain": "the-decoder.com",
+   "desc": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of…",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "agents",
+    "ai"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b256",
+   "title": "crynta/terax-ai",
+   "url": "https://github.com/crynta/terax-ai",
+   "domain": "github.com",
+   "desc": "Lightweight (15MB) terminal-first agentic development environment.",
+   "cat": "Creative & Design",
+   "tags": [
+    "ai",
+    "webgpu"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b257",
+   "title": "imgly/background-removal-js",
+   "url": "https://github.com/imgly/background-removal-js",
+   "domain": "github.com",
+   "desc": "Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "browser",
+    "privacy"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b258",
+   "title": "flypythoncom/python",
+   "url": "https://github.com/flypythoncom/python",
+   "domain": "github.com",
+   "desc": "Open-source Python challenge courses your AI coding agent teaches, verify.py decides when you're done.",
+   "cat": "Learning",
+   "tags": [
+    "coding",
+    "courses"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b259",
+   "title": "majidmanzarpour/threejs-game-skills",
+   "url": "https://github.com/majidmanzarpour/threejs-game-skills",
+   "domain": "github.com",
+   "desc": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
+   "cat": "Games & Fun",
+   "tags": [
+    "browser",
+    "games"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
+  },
+  {
+   "id": "b260",
+   "title": "mesamirh/MovieBox-Tui",
+   "url": "https://github.com/mesamirh/MovieBox-Tui",
+   "domain": "github.com",
+   "desc": "Terminal interface to find, download, and stream movies, TV shows, and live TV using local media players.",
+   "cat": "Streaming & Media",
+   "tags": [
+    "movies",
+    "streaming"
+   ],
+   "radar": true,
+   "found": "2027-01-01"
   }
  ]
 }

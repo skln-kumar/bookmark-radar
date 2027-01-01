@@ -3427,5 +3427,222 @@
    "found": "2026-12-31",
    "stars": 4520
   }
+ },
+ {
+  "u": "https://github.com/AstrBotDevs/AstrBot",
+  "t": "AstrBotDevs/AstrBot",
+  "c": "AI Chat & Characters",
+  "d": "AI The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins…",
+  "g": [
+   "ai",
+   "chat"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 49063
+  }
+ },
+ {
+  "u": "https://github.com/OpenMontageInc/OpenMontage",
+  "t": "OpenMontageInc/OpenMontage",
+  "c": "AI Image & Video",
+  "d": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and…",
+  "g": [
+   "ai",
+   "video"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 92392
+  }
+ },
+ {
+  "u": "https://github.com/BerriAI/litellm",
+  "t": "BerriAI/litellm",
+  "c": "AI Coding & Agents",
+  "d": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging…",
+  "g": [
+   "ai",
+   "rust"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 66500
+  }
+ },
+ {
+  "u": "https://github.com/sickn33/agentic-awesome-skills",
+  "t": "sickn33/agentic-awesome-skills",
+  "c": "Local & Private AI",
+  "d": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP…",
+  "g": [
+   "ai",
+   "local"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 56219
+  }
+ },
+ {
+  "u": "https://github.com/mvt-project/mvt",
+  "t": "mvt-project/mvt",
+  "c": "Privacy & Security",
+  "d": "MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise.",
+  "g": [
+   "android",
+   "security"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 16602
+  }
+ },
+ {
+  "u": "https://github.com/itsfatduck/optimizerDuck",
+  "t": "itsfatduck/optimizerDuck",
+  "c": "Free Tools",
+  "d": "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
+  "g": [
+   "privacy",
+   "tools"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 15236
+  }
+ },
+ {
+  "u": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+  "t": "Anthropic's \"shadow company\" of AI agents",
+  "c": "AI Coding & Agents",
+  "d": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of…",
+  "g": [
+   "agents",
+   "ai"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "Hacker News",
+   "found": "2027-01-01",
+   "points": 102,
+   "comments": 93
+  }
+ },
+ {
+  "u": "https://github.com/crynta/terax-ai",
+  "t": "crynta/terax-ai",
+  "c": "Creative & Design",
+  "d": "Lightweight (15MB) terminal-first agentic development environment.",
+  "g": [
+   "ai",
+   "webgpu"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 9541
+  }
+ },
+ {
+  "u": "https://github.com/imgly/background-removal-js",
+  "t": "imgly/background-removal-js",
+  "c": "Everyday & Browser",
+  "d": "Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo.",
+  "g": [
+   "browser",
+   "privacy"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 7417
+  }
+ },
+ {
+  "u": "https://github.com/flypythoncom/python",
+  "t": "flypythoncom/python",
+  "c": "Learning",
+  "d": "Open-source Python challenge courses your AI coding agent teaches, verify.py decides when you're done.",
+  "g": [
+   "coding",
+   "courses"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 4238
+  }
+ },
+ {
+  "u": "https://github.com/majidmanzarpour/threejs-game-skills",
+  "t": "majidmanzarpour/threejs-game-skills",
+  "c": "Games & Fun",
+  "d": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
+  "g": [
+   "browser",
+   "games"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 4148
+  }
+ },
+ {
+  "u": "https://github.com/mesamirh/MovieBox-Tui",
+  "t": "mesamirh/MovieBox-Tui",
+  "c": "Streaming & Media",
+  "d": "Terminal interface to find, download, and stream movies, TV shows, and live TV using local media players.",
+  "g": [
+   "movies",
+   "streaming"
+  ],
+  "s": [
+   "Radar"
+  ],
+  "radar": {
+   "src": "GitHub",
+   "found": "2027-01-01",
+   "stars": 3090
+  }
  }
 ]
