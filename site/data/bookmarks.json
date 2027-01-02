@@ -1,14 +1,14 @@
 {
- "generated": "2027-01-01",
- "count": 273,
+ "generated": "2027-01-02",
+ "count": 285,
  "categories": [
   {
    "name": "AI Coding & Agents",
-   "count": 37
+   "count": 39
   },
   {
    "name": "Free Tools",
-   "count": 35
+   "count": 36
   },
   {
    "name": "AI Chat & Characters",
@@ -16,35 +16,35 @@
   },
   {
    "name": "Local & Private AI",
-   "count": 25
+   "count": 26
   },
   {
    "name": "AI Image & Video",
-   "count": 22
+   "count": 23
   },
   {
    "name": "Dev & GitHub",
-   "count": 20
+   "count": 22
   },
   {
    "name": "Games & Fun",
-   "count": 19
+   "count": 20
   },
   {
    "name": "Privacy & Security",
-   "count": 19
+   "count": 20
   },
   {
    "name": "Everyday & Browser",
-   "count": 15
+   "count": 16
   },
   {
    "name": "Shopping & Travel",
-   "count": 15
+   "count": 16
   },
   {
    "name": "Creative & Design",
-   "count": 13
+   "count": 14
   },
   {
    "name": "Streaming & Media",
@@ -3721,6 +3721,174 @@
    ],
    "radar": true,
    "found": "2027-01-01"
+  },
+  {
+   "id": "b273",
+   "title": "PaddlePaddle/PaddleOCR",
+   "url": "https://github.com/PaddlePaddle/PaddleOCR",
+   "domain": "github.com",
+   "desc": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+…",
+   "cat": "AI Image & Video",
+   "tags": [
+    "ai",
+    "image"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
+  },
+  {
+   "id": "b274",
+   "title": "ClickHouse/ClickHouse",
+   "url": "https://github.com/ClickHouse/ClickHouse",
+   "domain": "github.com",
+   "desc": "is a real-time analytics database management system.",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "ai",
+    "rust"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
+  },
+  {
+   "id": "b275",
+   "title": "Evil0ctal/Douyin_TikTok_Download_API",
+   "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+   "domain": "github.com",
+   "desc": "AI agent MCP Self-hosted TikTok & Douyin scraper and no-watermark video downloader async REST API, MCP server for AI agents, CLI and web console, plus offline…",
+   "cat": "Local & Private AI",
+   "tags": [
+    "ai",
+    "offline"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
+  },
+  {
+   "id": "b276",
+   "title": "edoardottt/awesome-hacker-search-engines",
+   "url": "https://github.com/edoardottt/awesome-hacker-search-engines",
+   "domain": "github.com",
+   "desc": "A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more.",
+   "cat": "Privacy & Security",
+   "tags": [
+    "osint",
+    "security"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
+  },
+  {
+   "id": "b277",
+   "title": "blinkospace/blinko",
+   "url": "https://github.com/blinkospace/blinko",
+   "domain": "github.com",
+   "desc": "An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .",
+   "cat": "Free Tools",
+   "tags": [
+    "privacy",
+    "tools"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
+  },
+  {
+   "id": "b278",
+   "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+   "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+   "domain": "dev.to",
+   "desc": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
+   "cat": "AI Coding & Agents",
+   "tags": [
+    "agents"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
+  },
+  {
+   "id": "b279",
+   "title": "rullerzhou-afk/clawd-on-desk",
+   "url": "https://github.com/rullerzhou-afk/clawd-on-desk",
+   "domain": "github.com",
+   "desc": "A pixel desktop pet that watches Claude Code, Codex, Cursor & other AI coding agents so you don't have to.",
+   "cat": "Creative & Design",
+   "tags": [
+    "ai",
+    "art",
+    "pixel"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
+  },
+  {
+   "id": "b280",
+   "title": "AdguardTeam/AdguardBrowserExtension",
+   "url": "https://github.com/AdguardTeam/AdguardBrowserExtension",
+   "domain": "github.com",
+   "desc": "AdGuard browser extension.",
+   "cat": "Everyday & Browser",
+   "tags": [
+    "browser",
+    "privacy"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
+  },
+  {
+   "id": "b281",
+   "title": "spin311/epic-free-games-claim",
+   "url": "https://github.com/spin311/epic-free-games-claim",
+   "domain": "github.com",
+   "desc": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox &…",
+   "cat": "Games & Fun",
+   "tags": [
+    "browser",
+    "games"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
+  },
+  {
+   "id": "b282",
+   "title": "LetsFG/LetsFG",
+   "url": "https://github.com/LetsFG/LetsFG",
+   "domain": "github.com",
+   "desc": "Search and book flights and hotels from ChatGPT, Claude, Perplexity or any AI agent. Live fares from more than 200 airlines, hotels to reserve now and pay later, price…",
+   "cat": "Shopping & Travel",
+   "tags": [
+    "flights",
+    "travel"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
+  },
+  {
+   "id": "b283",
+   "title": "inferstep/ATLAS",
+   "url": "https://github.com/inferstep/ATLAS",
+   "domain": "github.com",
+   "desc": "Adaptive Test-time Learning and Autonomous Specialization.",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "developer",
+    "learning",
+    "tools"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
+  },
+  {
+   "id": "b284",
+   "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
+   "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i",
+   "domain": "dev.to",
+   "desc": "Hoi hoi! Let's learn another tiny bit of Rust! Last time, we learned who owns the cat and how...",
+   "cat": "Dev & GitHub",
+   "tags": [
+    "learning"
+   ],
+   "radar": true,
+   "found": "2027-01-02"
   }
  ]
 }

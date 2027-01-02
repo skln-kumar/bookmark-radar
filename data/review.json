@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "title": "CherryHQ/cherry-studio",
@@ -703,6 +703,146 @@
    ],
    "found": "2027-01-01",
    "stars": 4740
+  },
+  {
+   "title": "flick9000/winscript",
+   "url": "https://github.com/flick9000/winscript",
+   "topic": "Free Tools",
+   "source": "GitHub",
+   "via": "tools privacy",
+   "desc": "Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installing scripts.",
+   "tags": [
+    "privacy",
+    "tools"
+   ],
+   "found": "2027-01-02",
+   "stars": 3203
+  },
+  {
+   "title": "kylecorry31/Trail-Sense",
+   "url": "https://github.com/kylecorry31/Trail-Sense",
+   "topic": "Free Tools",
+   "source": "GitHub",
+   "via": "tools privacy",
+   "desc": "An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.",
+   "tags": [
+    "privacy",
+    "tools"
+   ],
+   "found": "2027-01-02",
+   "stars": 3161
+  },
+  {
+   "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+   "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+   "topic": "AI Coding & Agents",
+   "source": "Dev.to",
+   "via": "agents",
+   "desc": "Here's a simplified look at what happens behind the scenes when an AI agent works: You type a...",
+   "tags": [
+    "agents"
+   ],
+   "found": "2027-01-02",
+   "reactions": 137
+  },
+  {
+   "title": "gridaco/grida",
+   "url": "https://github.com/gridaco/grida",
+   "topic": "Creative & Design",
+   "source": "GitHub",
+   "via": "ai webgpu",
+   "desc": "Open-source project on GitHub with a focus on ai webgpu.",
+   "tags": [
+    "ai",
+    "webgpu"
+   ],
+   "found": "2027-01-02",
+   "stars": 2760
+  },
+  {
+   "title": "hawk86104/three-vue-tres",
+   "url": "https://github.com/hawk86104/three-vue-tres",
+   "topic": "Creative & Design",
+   "source": "GitHub",
+   "via": "ai webgpu",
+   "desc": "/ / App / WebGPU / three.js / tres.js / AI /.",
+   "tags": [
+    "ai",
+    "webgpu"
+   ],
+   "found": "2027-01-02",
+   "stars": 2497
+  },
+  {
+   "title": "Farama-Foundation/Arcade-Learning-Environment",
+   "url": "https://github.com/Farama-Foundation/Arcade-Learning-Environment",
+   "topic": "Games & Fun",
+   "source": "GitHub",
+   "via": "games arcade",
+   "desc": "A simple framework that allows researchers and hobbyists to develop AI agents for Atari 2600 games.",
+   "tags": [
+    "arcade",
+    "games"
+   ],
+   "found": "2027-01-02",
+   "stars": 2465
+  },
+  {
+   "title": "phantomptr/ps5upload",
+   "url": "https://github.com/phantomptr/ps5upload",
+   "topic": "Games & Fun",
+   "source": "GitHub",
+   "via": "games browser",
+   "desc": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+   "tags": [
+    "browser",
+    "games"
+   ],
+   "found": "2027-01-02",
+   "stars": 2311
+  },
+  {
+   "title": "androoAGI/starnet",
+   "url": "https://github.com/androoAGI/starnet",
+   "topic": "Creative & Design",
+   "source": "GitHub",
+   "via": "ai pixel-art",
+   "desc": "A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key, watch your crew actually run.",
+   "tags": [
+    "ai",
+    "art",
+    "pixel"
+   ],
+   "found": "2027-01-02",
+   "stars": 2169
+  },
+  {
+   "title": "pythonarcade/arcade",
+   "url": "https://github.com/pythonarcade/arcade",
+   "topic": "Games & Fun",
+   "source": "GitHub",
+   "via": "games arcade",
+   "desc": "Easy to use Python library for creating 2D arcade games.",
+   "tags": [
+    "arcade",
+    "games"
+   ],
+   "found": "2027-01-02",
+   "stars": 2113
+  },
+  {
+   "title": "ranuts/document",
+   "url": "https://github.com/ranuts/document",
+   "topic": "Creative & Design",
+   "source": "GitHub",
+   "via": "ai webgpu",
+   "desc": "Local-first browser editor for Word, Excel, PowerPoint and PDF, with an experimental AI assistant. No Office installation or account required.",
+   "tags": [
+    "ai",
+    "webgpu"
+   ],
+   "found": "2027-01-02",
+   "stars": 2082
   }
  ]
 }
